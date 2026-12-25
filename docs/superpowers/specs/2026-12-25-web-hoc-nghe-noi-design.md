@@ -125,7 +125,7 @@ Giới hạn: chuyển động không che chữ, không làm chậm thao tác, k
 
 ## Kỹ thuật [tự quyết]
 
-- React, TypeScript, Vite, Tailwind, shadcn/ui; web tĩnh cài được (PWA).
+- React, TypeScript, Vite, Tailwind, thành phần tự viết; web tĩnh cài được (PWA).
 - Mỗi bài là một file dữ liệu có kiểu cố định; thêm bài không phải sửa giao diện. Có kiểm tra tự động: đủ phần, đủ nghĩa Việt, mốc audio khớp.
 - Giao diện web lưu sẵn khi mở lần đầu. Audio tải theo từng bài bằng nút "Tải bài", có nút xóa. Phải tua được khi phát từ bản đã tải.
 - Tiến độ và cài đặt lưu trên máy. Bản thu âm chỉ giữ tạm, rời màn hình là xóa.
