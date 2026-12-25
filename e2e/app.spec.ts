@@ -74,6 +74,24 @@ test('hỏi đáp: tới lượt mình, chế độ chờ dừng đến khi bấ
   await expect(page.getByText('Was he calm or nervous?')).toBeVisible({ timeout: 8000 })
 })
 
+test('chế độ chờ vẫn được tích xong phần hỏi đáp', async ({ page }) => {
+  await page.goto('/#/bai/01/hoi-dap')
+  await page.evaluate(() => {
+    const d = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, 'playbackRate')!
+    Object.defineProperty(HTMLMediaElement.prototype, 'playbackRate', { ...d, set(this: HTMLMediaElement) { d.set!.call(this, 8) } })
+  })
+  await page.getByRole('button', { name: /Tốc độ/ }).click()
+  await page.getByRole('button', { name: 'Chờ tôi đáp' }).click()
+  await page.getByRole('button', { name: 'Phát', exact: true }).click()
+  const next = page.getByRole('button', { name: 'Đáp rồi, nghe đáp án' })
+  const done = page.getByText('Xong phần: Hỏi đáp nhanh')
+  for (let i = 0; i < 38 && !(await done.isVisible()); i++) {
+    await expect(next.or(done).first()).toBeVisible()
+    if (await next.isVisible()) await next.click()
+  }
+  await expect(done).toBeVisible()
+})
+
 test('tải bài rồi ngắt mạng: mở lại, phát và tua được; bài chưa tải thì báo', async ({ page, context }) => {
   await page.goto('/#/bai/01/truyen')
   await page.evaluate(() => navigator.serviceWorker.ready)

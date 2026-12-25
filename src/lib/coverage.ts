@@ -7,11 +7,14 @@ export function cueAt(cues: Cue[], t: number): number {
   return i
 }
 
-/** Ghi lại những giây đã thật sự được phát. Tua qua thì không tính. */
+/** Ghi lại những giây có lời đã thật sự được phát. Tua qua thì không tính; khoảng lặng không cần nghe. */
 export class Coverage {
   private heard = new Set<number>()
   private last: number | null = null
-  constructor(private duration: number) {}
+  private spoken = new Set<number>()
+  constructor(cues: Cue[]) {
+    for (const [from, to] of cues) for (let s = Math.floor(from); s < to; s++) this.spoken.add(s)
+  }
 
   tick(t: number) {
     const from = this.last
@@ -24,6 +27,8 @@ export class Coverage {
     this.last = null
   }
   ratio() {
-    return Math.min(1, this.heard.size / Math.max(1, Math.floor(this.duration)))
+    let n = 0
+    for (const s of this.spoken) if (this.heard.has(s)) n++
+    return this.spoken.size ? n / this.spoken.size : 0
   }
 }

@@ -16,6 +16,17 @@ export const canRecognize = () => Boolean(Ctor())
 
 export type HearError = 'denied' | 'failed'
 
+/** Ghép các đoạn nghe được. Chrome trên Android gửi lại cả câu mỗi lần dài thêm, nên thay chứ không nối. */
+export function joinHeard(parts: string[]): string {
+  let out = ''
+  for (const raw of parts) {
+    const p = raw.trim()
+    if (!p) continue
+    out = !out || `${p} `.toLowerCase().startsWith(`${out} `.toLowerCase()) ? p : `${out} ${p}`
+  }
+  return out
+}
+
 /** Nghe đến khi gọi `stop()`. Trả chữ nghe được, hoặc lỗi. */
 export function listen(onText: (text: string) => void, onDone: (text: string, error?: HearError) => void) {
   const rec = new (Ctor()!)()
@@ -25,7 +36,7 @@ export function listen(onText: (text: string) => void, onDone: (text: string, er
   let text = ''
   let error: HearError | undefined
   rec.onresult = (e) => {
-    text = Array.from(e.results as ArrayLike<ArrayLike<{ transcript: string }>>, (r) => r[0].transcript.trim()).join(' ').trim()
+    text = joinHeard(Array.from(e.results as ArrayLike<ArrayLike<{ transcript: string }>>, (r) => r[0].transcript))
     onText(text)
   }
   rec.onerror = (e) => {

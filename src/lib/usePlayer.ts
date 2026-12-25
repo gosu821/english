@@ -64,8 +64,7 @@ export function usePlayer(url: string, track: { duration: number; cues: Cue[] },
   }, [audio, rate])
 
   useEffect(() => {
-    if (!heard.has(url)) heard.set(url, new Coverage(track.duration))
-    const cov = () => heard.get(url) ?? heard.set(url, new Coverage(track.duration)).get(url)!
+    const cov = () => heard.get(url) ?? heard.set(url, new Coverage(track.cues)).get(url)!
     let frame = 0
     let shown = -1
 
@@ -126,7 +125,7 @@ export function usePlayer(url: string, track: { duration: number; cues: Cue[] },
       cancelAnimationFrame(frame)
       for (const [k, f] of Object.entries(on)) audio.removeEventListener(k, f)
     }
-  }, [audio, url, track.duration])
+  }, [audio, url, track.cues])
 
   const play = useCallback(() => {
     if (audio.error) audio.load()

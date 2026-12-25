@@ -33,28 +33,33 @@ export function QaPart({ lesson }: { lesson: Lesson }) {
   const [, end] = cues[n * 2]
   const gap = cues[n * 2 + 1][0] - end
   const yourTurn = started && asking && p.time >= end
-  const left = p.waiting ? 1 : Math.max(0, 1 - (p.time - end) / gap)
+  const left = Math.max(0, 1 - (p.time - end) / gap)
   const { q, a } = lesson.qa[n]
 
   return (
     <>
-      <p className="mb-3 text-muted">Nghe câu hỏi rồi đáp to ngay, một hai từ cũng được. Đừng dịch trong đầu.</p>
-      <div className="mb-4 flex flex-wrap gap-2">
+      {!started && <p className="mb-3 text-muted">Nghe câu hỏi rồi đáp to ngay, một hai từ cũng được. Đừng dịch trong đầu.</p>}
+      <div className="mb-3 flex flex-wrap gap-2">
         <Chip on={wait} onClick={() => waitStore.set(!wait)}>Chờ tôi đáp</Chip>
         <Chip on={text} onClick={() => textStore.set(!text)}>Hiện câu hỏi</Chip>
       </div>
-      <section className={`card grid min-h-88 grid-rows-[auto_1fr_auto] p-6 text-center transition-colors duration-200 ${yourTurn ? '!border-speak !bg-speak-soft' : ''}`}>
+      <section className={`card flex min-h-60 flex-col p-4 text-center md:min-h-88 md:p-6 transition-colors duration-200 ${yourTurn ? '!border-speak !bg-speak-soft' : ''}`}>
         <p className="text-sm font-semibold text-muted">Câu {n + 1} / {lesson.qa.length}</p>
-        <div className="flex flex-col items-center justify-center gap-4 py-3">
+        <div className="flex flex-1 flex-col items-center justify-center gap-3 pt-1">
           <AnimatePresence mode="wait" initial={false}>
-            <motion.h2 key={n} lang="en" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10, transition: { duration: 0.1 } }} transition={{ duration: 0.22 }} className="text-[1.75rem] font-bold">
+            <motion.h2 key={n} lang="en" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10, transition: { duration: 0.1 } }} transition={{ duration: 0.22 }} className="text-[1.6rem] font-bold md:text-3xl">
               {!started ? 'Bấm phát để bắt đầu' : text ? q : <span aria-label="Câu hỏi đang ẩn" className="tracking-widest text-muted">? ? ?</span>}
             </motion.h2>
           </AnimatePresence>
-          <div className="grid h-32 place-items-center">
+          <div className="grid min-h-28 w-full place-items-center">
             <AnimatePresence mode="wait" initial={false}>
-              {yourTurn ? (
-                <motion.div key="you" className="relative grid size-32 place-items-center" initial={{ scale: 0.7, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.9, opacity: 0, transition: { duration: 0.1 } }} transition={{ type: 'spring', stiffness: 420, damping: 20 }}>
+              {p.waiting ? (
+                <motion.div key="wait" className="w-full" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, transition: { duration: 0.1 } }}>
+                  <p className="mb-2 font-display text-xl font-bold text-speak-ink">Đáp to lên!</p>
+                  <Button tone="speak" className="w-full" onClick={() => { p.goCue(cue + 1); p.play() }}>Đáp rồi, nghe đáp án</Button>
+                </motion.div>
+              ) : yourTurn ? (
+                <motion.div key="you" className="relative grid size-28 place-items-center" initial={{ scale: 0.7, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.9, opacity: 0, transition: { duration: 0.1 } }} transition={{ type: 'spring', stiffness: 420, damping: 20 }}>
                   <svg viewBox="0 0 120 120" aria-hidden className="absolute inset-0 -rotate-90">
                     <circle cx="60" cy="60" r="53" className="fill-card stroke-line" strokeWidth="9" />
                     <circle cx="60" cy="60" r="53" pathLength="1" strokeDasharray="1" strokeDashoffset={1 - left} className="fill-none stroke-speak" strokeWidth="9" strokeLinecap="round" style={{ transition: 'stroke-dashoffset 100ms linear' }} />
@@ -68,9 +73,6 @@ export function QaPart({ lesson }: { lesson: Lesson }) {
               ) : null}
             </AnimatePresence>
           </div>
-        </div>
-        <div className="min-h-12">
-          {p.waiting && <Button tone="speak" className="w-full" onClick={() => { p.goCue(cue + 1); p.play() }}>Đáp rồi, nghe đáp án</Button>}
         </div>
       </section>
       <PlayerBar p={p} step={2} noLoop />

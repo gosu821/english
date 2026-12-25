@@ -1,0 +1,1167 @@
+{
+ "id": "08",
+ "title": "The Doctor's Strange Advice",
+ "titleVi": "Lời khuyên lạ của bác sĩ",
+ "summaryVi": "Ông Bình cáu kỉnh suốt ngày. Bác sĩ kê cho ông một toa thuốc khác thường.",
+ "story": [
+  {
+   "en": "Mr. Binh was angry all the time.",
+   "vi": "Ông Bình lúc nào cũng cáu kỉnh."
+  },
+  {
+   "en": "He was angry at the traffic, the weather, and even his breakfast.",
+   "vi": "Ông cáu với giao thông, thời tiết, và cả bữa sáng của mình."
+  },
+  {
+   "en": "He had a headache every day.",
+   "vi": "Ngày nào ông cũng đau đầu."
+  },
+  {
+   "en": "Finally, his wife made him go to the doctor.",
+   "vi": "Cuối cùng, vợ ông bắt ông đi bác sĩ."
+  },
+  {
+   "en": "\"What's the matter?\" asked the doctor.",
+   "vi": "\"Ông bị sao thế?\" bác sĩ hỏi."
+  },
+  {
+   "en": "\"My head hurts, and I can't sleep,\" said Mr. Binh.",
+   "vi": "\"Tôi đau đầu, và tôi không ngủ được,\" ông Bình nói."
+  },
+  {
+   "en": "The doctor checked his eyes, his heart, and his ears.",
+   "vi": "Bác sĩ khám mắt, tim và tai của ông."
+  },
+  {
+   "en": "\"There is nothing wrong with your body,\" she said.",
+   "vi": "\"Cơ thể ông không có vấn đề gì,\" cô nói."
+  },
+  {
+   "en": "Then she wrote something on a piece of paper.",
+   "vi": "Rồi cô viết gì đó lên một mảnh giấy."
+  },
+  {
+   "en": "Mr. Binh read it out loud.",
+   "vi": "Ông Bình đọc to lên."
+  },
+  {
+   "en": "\"Say one nice thing to three strangers every day.\"",
+   "vi": "\"Mỗi ngày nói một điều tử tế với ba người lạ.\""
+  },
+  {
+   "en": "\"Are you kidding?\" he said.",
+   "vi": "\"Cô đùa đấy à?\" ông nói."
+  },
+  {
+   "en": "\"I'm serious,\" said the doctor. \"Come back in two weeks.\"",
+   "vi": "\"Tôi nói nghiêm túc,\" bác sĩ đáp. \"Hai tuần nữa ông quay lại.\""
+  },
+  {
+   "en": "The next day, Mr. Binh got on the bus.",
+   "vi": "Hôm sau, ông Bình lên xe buýt."
+  },
+  {
+   "en": "He looked at the driver and said, \"Nice driving.\"",
+   "vi": "Ông nhìn bác tài và nói: \"Lái giỏi đấy.\""
+  },
+  {
+   "en": "It sounded angry, but the driver was so happy that he began to sing.",
+   "vi": "Nghe như đang cáu, nhưng bác tài vui đến mức bắt đầu hát."
+  },
+  {
+   "en": "Then he told a young man, \"I like your hat.\"",
+   "vi": "Rồi ông bảo một anh thanh niên: \"Tôi thích cái mũ của cậu.\""
+  },
+  {
+   "en": "The young man gave him the hat.",
+   "vi": "Anh thanh niên tặng ông luôn cái mũ."
+  },
+  {
+   "en": "It was a big purple hat with a feather.",
+   "vi": "Đó là một cái mũ tím to có gắn lông chim."
+  },
+  {
+   "en": "Mr. Binh wore it home, and his wife laughed until she cried.",
+   "vi": "Ông Bình đội nó về nhà, và vợ ông cười đến chảy nước mắt."
+  },
+  {
+   "en": "Little by little, things changed.",
+   "vi": "Từng chút một, mọi thứ thay đổi."
+  },
+  {
+   "en": "People on the street began to say hello to him.",
+   "vi": "Mọi người trên phố bắt đầu chào ông."
+  },
+  {
+   "en": "He slept like a baby.",
+   "vi": "Ông ngủ ngon như em bé."
+  },
+  {
+   "en": "Two weeks later, he went back to the doctor.",
+   "vi": "Hai tuần sau, ông quay lại gặp bác sĩ."
+  },
+  {
+   "en": "\"How is your headache?\" she asked.",
+   "vi": "\"Cơn đau đầu của ông sao rồi?\" cô hỏi."
+  },
+  {
+   "en": "\"What headache?\" said Mr. Binh.",
+   "vi": "\"Đau đầu nào cơ?\" ông Bình nói."
+  },
+  {
+   "en": "Then he took off his purple hat and gave it to her.",
+   "vi": "Rồi ông bỏ chiếc mũ tím ra và tặng cô."
+  },
+  {
+   "en": "\"You look tired, doctor,\" he said. \"Now it's your turn.\"",
+   "vi": "\"Bác sĩ trông mệt đấy,\" ông nói. \"Giờ đến lượt cô.\""
+  }
+ ],
+ "now": [
+  "Mr. Binh is angry all the time.",
+  "He is angry at the traffic, the weather, and even his breakfast.",
+  "He has a headache every day.",
+  "Finally, his wife makes him go to the doctor.",
+  "\"What's the matter?\" asks the doctor.",
+  "\"My head hurts, and I can't sleep,\" says Mr. Binh.",
+  "The doctor checks his eyes, his heart, and his ears.",
+  "\"There is nothing wrong with your body,\" she says.",
+  "Then she writes something on a piece of paper.",
+  "Mr. Binh reads it out loud.",
+  "\"Say one nice thing to three strangers every day.\"",
+  "\"Are you kidding?\" he says.",
+  "\"I'm serious,\" says the doctor. \"Come back in two weeks.\"",
+  "The next day, Mr. Binh gets on the bus.",
+  "He looks at the driver and says, \"Nice driving.\"",
+  "It sounds angry, but the driver is so happy that he begins to sing.",
+  "Then he tells a young man, \"I like your hat.\"",
+  "The young man gives him the hat.",
+  "It is a big purple hat with a feather.",
+  "Mr. Binh wears it home, and his wife laughs until she cries.",
+  "Little by little, things change.",
+  "People on the street begin to say hello to him.",
+  "He sleeps like a baby.",
+  "Two weeks later, he goes back to the doctor.",
+  "\"How is your headache?\" she asks.",
+  "\"What headache?\" says Mr. Binh.",
+  "Then he takes off his purple hat and gives it to her.",
+  "\"You look tired, doctor,\" he says. \"Now it's your turn.\""
+ ],
+ "future": [
+  "Next month, Mr. Binh will be angry all the time.",
+  "He will be angry at the traffic, the weather, and even his breakfast.",
+  "He will have a headache every day.",
+  "Finally, his wife will make him go to the doctor.",
+  "\"What's the matter?\" the doctor will ask.",
+  "\"My head hurts, and I can't sleep,\" Mr. Binh will say.",
+  "The doctor will check his eyes, his heart, and his ears.",
+  "\"There is nothing wrong with your body,\" she will say.",
+  "Then she will write something on a piece of paper.",
+  "Mr. Binh will read it out loud.",
+  "\"Say one nice thing to three strangers every day.\"",
+  "\"Are you kidding?\" he will say.",
+  "\"I'm serious,\" the doctor will say. \"Come back in two weeks.\"",
+  "The next day, Mr. Binh will get on the bus.",
+  "He will look at the driver and say, \"Nice driving.\"",
+  "It will sound angry, but the driver will be so happy that he will begin to sing.",
+  "Then he will tell a young man, \"I like your hat.\"",
+  "The young man will give him the hat.",
+  "It will be a big purple hat with a feather.",
+  "Mr. Binh will wear it home, and his wife will laugh until she cries.",
+  "Little by little, things will change.",
+  "People on the street will begin to say hello to him.",
+  "He will sleep like a baby.",
+  "Two weeks later, he will go back to the doctor.",
+  "\"How is your headache?\" she will ask.",
+  "\"What headache?\" Mr. Binh will say.",
+  "Then he will take off his purple hat and give it to her.",
+  "\"You look tired, doctor,\" he will say. \"Now it's your turn.\""
+ ],
+ "phrases": [
+  {
+   "en": "all the time",
+   "vi": "suốt, lúc nào cũng",
+   "examples": [
+    "She talks about food all the time.",
+    "It rains here all the time."
+   ]
+  },
+  {
+   "en": "What's the matter?",
+   "vi": "Có chuyện gì thế?",
+   "examples": [
+    "You look sad. What's the matter?",
+    "What's the matter with your car?"
+   ]
+  },
+  {
+   "en": "My head hurts",
+   "vi": "tôi đau đầu",
+   "examples": [
+    "My head hurts, so I'm going home.",
+    "Turn it down, please. My head hurts."
+   ]
+  },
+  {
+   "en": "nothing wrong with",
+   "vi": "không có vấn đề gì",
+   "examples": [
+    "There is nothing wrong with my phone.",
+    "There is nothing wrong with this food."
+   ]
+  },
+  {
+   "en": "out loud",
+   "vi": "thành tiếng",
+   "examples": [
+    "Read the story out loud.",
+    "Say it out loud!"
+   ]
+  },
+  {
+   "en": "Are you kidding?",
+   "vi": "Bạn đùa à?",
+   "examples": [
+    "Ten dollars for water? Are you kidding?",
+    "Are you kidding? I love this song!"
+   ]
+  },
+  {
+   "en": "get on the bus",
+   "vi": "lên xe buýt",
+   "examples": [
+    "We got on the bus at six.",
+    "Hurry! Get on the bus!"
+   ]
+  },
+  {
+   "en": "little by little",
+   "vi": "từng chút một",
+   "examples": [
+    "Little by little, my English got better.",
+    "He learned to swim little by little."
+   ]
+  },
+  {
+   "en": "sleep like a baby",
+   "vi": "ngủ ngon như em bé",
+   "examples": [
+    "I slept like a baby last night.",
+    "After the long walk, she slept like a baby."
+   ]
+  },
+  {
+   "en": "It's your turn",
+   "vi": "đến lượt bạn",
+   "examples": [
+    "I washed the dishes. Now it's your turn.",
+    "It's your turn to speak."
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Was Mr. Binh happy or angry?",
+   "a": "Angry. He was angry all the time."
+  },
+  {
+   "q": "Was he angry at the weather?",
+   "a": "Yes. He was angry at the weather."
+  },
+  {
+   "q": "Was he angry at his breakfast too?",
+   "a": "Yes. He was even angry at his breakfast."
+  },
+  {
+   "q": "What did he have every day?",
+   "a": "A headache. He had a headache every day."
+  },
+  {
+   "q": "Who made him go to the doctor?",
+   "a": "His wife. His wife made him go."
+  },
+  {
+   "q": "What did the doctor ask first?",
+   "a": "What's the matter? She asked, what's the matter?"
+  },
+  {
+   "q": "What hurt, his head or his leg?",
+   "a": "His head. His head hurt."
+  },
+  {
+   "q": "Could he sleep well?",
+   "a": "No. He couldn't sleep."
+  },
+  {
+   "q": "What did the doctor check?",
+   "a": "His eyes, his heart, and his ears."
+  },
+  {
+   "q": "Was there something wrong with his body?",
+   "a": "No. There was nothing wrong with his body."
+  },
+  {
+   "q": "What did she write on?",
+   "a": "A piece of paper. She wrote on a piece of paper."
+  },
+  {
+   "q": "Did he read it quietly or out loud?",
+   "a": "Out loud. He read it out loud."
+  },
+  {
+   "q": "How many strangers did he have to talk to every day?",
+   "a": "Three. Three strangers every day."
+  },
+  {
+   "q": "Did he have to say something nice or something bad?",
+   "a": "Something nice. He had to say one nice thing."
+  },
+  {
+   "q": "Was the doctor kidding?",
+   "a": "No. She was serious."
+  },
+  {
+   "q": "When did he have to come back?",
+   "a": "In two weeks. He had to come back in two weeks."
+  },
+  {
+   "q": "What did he get on the next day?",
+   "a": "The bus. He got on the bus."
+  },
+  {
+   "q": "Who did he talk to first?",
+   "a": "The driver. He talked to the driver first."
+  },
+  {
+   "q": "What did he say to the driver?",
+   "a": "Nice driving. He said, nice driving."
+  },
+  {
+   "q": "Did the driver begin to cry or sing?",
+   "a": "Sing. He began to sing."
+  },
+  {
+   "q": "What did Mr. Binh like?",
+   "a": "The hat. He liked the young man's hat."
+  },
+  {
+   "q": "Who gave him the hat?",
+   "a": "The young man. The young man gave him the hat."
+  },
+  {
+   "q": "What color was the hat?",
+   "a": "Purple. It was a big purple hat."
+  },
+  {
+   "q": "What was on the hat?",
+   "a": "A feather. There was a feather on the hat."
+  },
+  {
+   "q": "Did his wife get angry?",
+   "a": "No. She laughed until she cried."
+  },
+  {
+   "q": "Did things change fast or little by little?",
+   "a": "Little by little. Things changed little by little."
+  },
+  {
+   "q": "What did people on the street say to him?",
+   "a": "Hello. They said hello to him."
+  },
+  {
+   "q": "How did he sleep?",
+   "a": "Like a baby. He slept like a baby."
+  },
+  {
+   "q": "Where did he go two weeks later?",
+   "a": "Back to the doctor. He went back to the doctor."
+  },
+  {
+   "q": "Did he still have a headache?",
+   "a": "No. His headache was gone."
+  },
+  {
+   "q": "What did he take off?",
+   "a": "His hat. He took off his purple hat."
+  },
+  {
+   "q": "Who did he give the hat to?",
+   "a": "The doctor. He gave it to the doctor."
+  },
+  {
+   "q": "How did the doctor look?",
+   "a": "Tired. She looked tired."
+  },
+  {
+   "q": "Whose turn was it?",
+   "a": "The doctor's. It was the doctor's turn."
+  },
+  {
+   "q": "How about you? What makes you feel better?",
+   "a": "Say your own answer. Any answer is good!"
+  }
+ ],
+ "audio": {
+  "story": {
+   "duration": 82.81,
+   "cues": [
+    [
+     0.4,
+     2.32
+    ],
+    [
+     2.87,
+     6.43
+    ],
+    [
+     6.98,
+     8.45
+    ],
+    [
+     9.0,
+     11.52
+    ],
+    [
+     12.07,
+     13.99
+    ],
+    [
+     14.54,
+     17.46
+    ],
+    [
+     18.01,
+     20.85
+    ],
+    [
+     21.4,
+     23.83
+    ],
+    [
+     24.38,
+     26.69
+    ],
+    [
+     27.24,
+     28.9
+    ],
+    [
+     29.45,
+     32.48
+    ],
+    [
+     33.03,
+     34.46
+    ],
+    [
+     35.01,
+     38.13
+    ],
+    [
+     38.68,
+     40.94
+    ],
+    [
+     41.49,
+     44.05
+    ],
+    [
+     44.6,
+     48.71
+    ],
+    [
+     49.26,
+     51.63
+    ],
+    [
+     52.18,
+     53.72
+    ],
+    [
+     54.27,
+     56.27
+    ],
+    [
+     56.82,
+     60.39
+    ],
+    [
+     60.94,
+     62.66
+    ],
+    [
+     63.21,
+     65.82
+    ],
+    [
+     66.37,
+     67.67
+    ],
+    [
+     68.22,
+     70.61
+    ],
+    [
+     71.16,
+     72.91
+    ],
+    [
+     73.46,
+     75.16
+    ],
+    [
+     75.71,
+     78.38
+    ],
+    [
+     78.93,
+     82.26
+    ]
+   ]
+  },
+  "now": {
+   "duration": 83.49,
+   "cues": [
+    [
+     0.4,
+     2.3
+    ],
+    [
+     2.85,
+     6.3
+    ],
+    [
+     6.85,
+     8.39
+    ],
+    [
+     8.94,
+     11.59
+    ],
+    [
+     12.14,
+     14.1
+    ],
+    [
+     14.65,
+     17.57
+    ],
+    [
+     18.12,
+     20.96
+    ],
+    [
+     21.51,
+     23.94
+    ],
+    [
+     24.49,
+     26.79
+    ],
+    [
+     27.34,
+     29.12
+    ],
+    [
+     29.67,
+     32.69
+    ],
+    [
+     33.24,
+     34.65
+    ],
+    [
+     35.2,
+     38.32
+    ],
+    [
+     38.87,
+     41.19
+    ],
+    [
+     41.74,
+     44.3
+    ],
+    [
+     44.85,
+     48.93
+    ],
+    [
+     49.48,
+     51.78
+    ],
+    [
+     52.33,
+     53.87
+    ],
+    [
+     54.42,
+     56.44
+    ],
+    [
+     56.99,
+     60.81
+    ],
+    [
+     61.36,
+     63.03
+    ],
+    [
+     63.58,
+     66.2
+    ],
+    [
+     66.75,
+     68.09
+    ],
+    [
+     68.64,
+     71.08
+    ],
+    [
+     71.63,
+     73.38
+    ],
+    [
+     73.93,
+     75.68
+    ],
+    [
+     76.23,
+     79.02
+    ],
+    [
+     79.57,
+     82.94
+    ]
+   ]
+  },
+  "future": {
+   "duration": 88.63,
+   "cues": [
+    [
+     0.4,
+     3.39
+    ],
+    [
+     3.94,
+     7.67
+    ],
+    [
+     8.22,
+     9.84
+    ],
+    [
+     10.39,
+     13.21
+    ],
+    [
+     13.76,
+     15.72
+    ],
+    [
+     16.27,
+     19.41
+    ],
+    [
+     19.96,
+     22.96
+    ],
+    [
+     23.51,
+     26.1
+    ],
+    [
+     26.65,
+     29.12
+    ],
+    [
+     29.67,
+     31.5
+    ],
+    [
+     32.05,
+     35.08
+    ],
+    [
+     35.63,
+     37.15
+    ],
+    [
+     37.7,
+     41.05
+    ],
+    [
+     41.6,
+     43.97
+    ],
+    [
+     44.52,
+     47.16
+    ],
+    [
+     47.71,
+     52.45
+    ],
+    [
+     53.0,
+     55.45
+    ],
+    [
+     56.0,
+     57.64
+    ],
+    [
+     58.19,
+     60.33
+    ],
+    [
+     60.88,
+     64.91
+    ],
+    [
+     65.46,
+     67.23
+    ],
+    [
+     67.78,
+     70.7
+    ],
+    [
+     71.25,
+     72.7
+    ],
+    [
+     73.25,
+     75.77
+    ],
+    [
+     76.32,
+     78.15
+    ],
+    [
+     78.7,
+     80.54
+    ],
+    [
+     81.09,
+     83.97
+    ],
+    [
+     84.52,
+     88.08
+    ]
+   ]
+  },
+  "phrases": {
+   "duration": 122.18,
+   "cues": [
+    [
+     0.4,
+     1.3
+    ],
+    [
+     3.19,
+     5.15
+    ],
+    [
+     8.12,
+     9.63
+    ],
+    [
+     12.15,
+     13.17
+    ],
+    [
+     15.19,
+     17.03
+    ],
+    [
+     19.86,
+     21.29
+    ],
+    [
+     23.72,
+     24.7
+    ],
+    [
+     26.69,
+     28.61
+    ],
+    [
+     31.53,
+     33.38
+    ],
+    [
+     36.24,
+     37.33
+    ],
+    [
+     39.41,
+     41.31
+    ],
+    [
+     44.21,
+     45.98
+    ],
+    [
+     48.75,
+     49.56
+    ],
+    [
+     51.37,
+     52.87
+    ],
+    [
+     55.36,
+     56.34
+    ],
+    [
+     58.32,
+     59.26
+    ],
+    [
+     61.2,
+     63.57
+    ],
+    [
+     66.94,
+     68.73
+    ],
+    [
+     71.52,
+     72.39
+    ],
+    [
+     74.27,
+     75.87
+    ],
+    [
+     78.47,
+     79.75
+    ],
+    [
+     82.03,
+     83.07
+    ],
+    [
+     85.12,
+     87.47
+    ],
+    [
+     90.81,
+     92.56
+    ],
+    [
+     95.31,
+     96.66
+    ],
+    [
+     99.0,
+     100.92
+    ],
+    [
+     103.84,
+     106.25
+    ],
+    [
+     109.66,
+     110.66
+    ],
+    [
+     112.67,
+     115.23
+    ],
+    [
+     118.79,
+     119.98
+    ]
+   ]
+  },
+  "qa": {
+   "duration": 303.97,
+   "cues": [
+    [
+     0.4,
+     2.32
+    ],
+    [
+     6.42,
+     8.47
+    ],
+    [
+     9.37,
+     10.73
+    ],
+    [
+     14.83,
+     16.75
+    ],
+    [
+     17.65,
+     19.47
+    ],
+    [
+     23.57,
+     25.98
+    ],
+    [
+     26.88,
+     28.29
+    ],
+    [
+     32.39,
+     34.65
+    ],
+    [
+     35.55,
+     37.08
+    ],
+    [
+     41.18,
+     43.19
+    ],
+    [
+     44.09,
+     45.65
+    ],
+    [
+     49.75,
+     52.07
+    ],
+    [
+     52.97,
+     54.51
+    ],
+    [
+     58.61,
+     60.16
+    ],
+    [
+     61.06,
+     62.09
+    ],
+    [
+     66.19,
+     67.53
+    ],
+    [
+     68.43,
+     69.71
+    ],
+    [
+     73.81,
+     75.95
+    ],
+    [
+     76.85,
+     78.68
+    ],
+    [
+     82.78,
+     85.02
+    ],
+    [
+     85.92,
+     87.03
+    ],
+    [
+     91.13,
+     93.9
+    ],
+    [
+     94.8,
+     96.7
+    ],
+    [
+     100.8,
+     102.79
+    ],
+    [
+     103.69,
+     106.63
+    ],
+    [
+     110.73,
+     112.86
+    ],
+    [
+     113.76,
+     116.47
+    ],
+    [
+     120.57,
+     123.26
+    ],
+    [
+     124.16,
+     125.38
+    ],
+    [
+     129.48,
+     130.8
+    ],
+    [
+     131.7,
+     133.19
+    ],
+    [
+     137.29,
+     139.87
+    ],
+    [
+     140.77,
+     142.31
+    ],
+    [
+     146.41,
+     148.07
+    ],
+    [
+     148.97,
+     150.32
+    ],
+    [
+     154.42,
+     156.87
+    ],
+    [
+     157.77,
+     159.26
+    ],
+    [
+     163.36,
+     165.8
+    ],
+    [
+     166.7,
+     168.66
+    ],
+    [
+     172.76,
+     174.36
+    ],
+    [
+     175.26,
+     176.69
+    ],
+    [
+     180.79,
+     182.9
+    ],
+    [
+     183.8,
+     184.89
+    ],
+    [
+     188.99,
+     191.59
+    ],
+    [
+     192.49,
+     193.69
+    ],
+    [
+     197.79,
+     199.75
+    ],
+    [
+     200.65,
+     201.65
+    ],
+    [
+     205.75,
+     207.86
+    ],
+    [
+     208.76,
+     210.06
+    ],
+    [
+     214.16,
+     216.08
+    ],
+    [
+     216.98,
+     219.25
+    ],
+    [
+     223.35,
+     226.16
+    ],
+    [
+     227.06,
+     229.05
+    ],
+    [
+     233.15,
+     234.98
+    ],
+    [
+     235.88,
+     236.88
+    ],
+    [
+     240.98,
+     243.31
+    ],
+    [
+     244.21,
+     245.81
+    ],
+    [
+     249.91,
+     252.6
+    ],
+    [
+     253.5,
+     254.88
+    ],
+    [
+     258.98,
+     260.67
+    ],
+    [
+     261.57,
+     262.68
+    ],
+    [
+     266.78,
+     268.97
+    ],
+    [
+     269.87,
+     271.22
+    ],
+    [
+     275.32,
+     277.47
+    ],
+    [
+     278.37,
+     279.63
+    ],
+    [
+     283.73,
+     285.4
+    ],
+    [
+     286.3,
+     287.36
+    ],
+    [
+     291.46,
+     293.68
+    ],
+    [
+     294.58,
+     296.71
+    ],
+    [
+     300.81,
+     303.08
+    ]
+   ]
+  }
+ }
+}

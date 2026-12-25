@@ -53,20 +53,30 @@ describe('chuỗi ngày', () => {
 
 describe('độ phủ khi nghe', () => {
   it('nghe hết thì gần 1', () => {
-    const c = new Coverage(60)
+    const c = new Coverage([[0, 60]])
     for (let t = 0; t <= 60; t += 0.25) c.tick(t)
     expect(c.ratio()).toBeGreaterThan(0.95)
   })
   it('kéo tua đến cuối không tính là đã nghe', () => {
-    const c = new Coverage(60)
+    const c = new Coverage([[0, 60]])
     c.tick(0); c.tick(1); c.tick(58); c.tick(60)
     expect(c.ratio()).toBeLessThan(0.1)
   })
   it('tắt màn hình, nhịp báo thưa 1 giây vẫn tính đủ', () => {
-    const c = new Coverage(60)
+    const c = new Coverage([[0, 60]])
     for (let t = 0; t <= 60; t += 1.25) c.tick(t)
     expect(c.ratio()).toBeGreaterThan(0.95)
   })
+})
+
+it('bỏ qua khoảng lặng vẫn được tính là nghe đủ (chế độ chờ tôi đáp)', () => {
+  const cues: [number, number][] = Array.from({ length: 20 }, (_, i) => [i * 6 + 0.4, i * 6 + 2.1])
+  const c = new Coverage(cues)
+  for (const [s, e] of cues) {
+    for (let t = s; t < e + 0.1; t += 0.1) c.tick(t)
+    c.break()
+  }
+  expect(c.ratio()).toBeGreaterThan(0.95)
 })
 
 it('cueAt trả câu đang đọc, giữ nguyên trong khoảng lặng', () => {
