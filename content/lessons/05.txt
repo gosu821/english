@@ -1,0 +1,138 @@
+title: Turn Left at the Cow
+vi: Rẽ trái ở chỗ con bò
+summary: Tuấn đi lạc ở vùng quê và nhận được lời chỉ đường kỳ lạ.
+voice: af_heart
+== story
+Tuan was driving to his friend's wedding in the countryside. | Tuấn đang lái xe đến đám cưới của bạn ở vùng quê.
+The wedding started at noon. | Đám cưới bắt đầu lúc mười hai giờ trưa.
+He was wearing his best suit. | Anh mặc bộ com-lê đẹp nhất của mình.
+Suddenly, his phone died, and the map was gone. | Đột nhiên điện thoại anh hết pin, và bản đồ biến mất.
+Tuan was lost. | Tuấn bị lạc.
+He drove for an hour, but every road looked the same. | Anh lái xe suốt một tiếng, nhưng con đường nào trông cũng giống nhau.
+Finally, he saw an old farmer on a bicycle. | Cuối cùng, anh thấy một bác nông dân già đi xe đạp.
+"Excuse me, how do I get to the village?" he asked. | "Xin lỗi bác, đi đến ngôi làng bằng đường nào ạ?" anh hỏi.
+"That's easy," said the farmer. | "Dễ thôi," bác nông dân nói.
+"Go straight and turn left at the cow." | "Đi thẳng rồi rẽ trái ở chỗ con bò."
+"At the cow?" asked Tuan. | "Ở chỗ con bò ạ?" Tuấn hỏi.
+"Yes. She is always there. You can't miss her." | "Đúng. Nó lúc nào cũng ở đó. Không nhầm được đâu."
+Tuan thanked him and drove straight ahead. | Tuấn cảm ơn bác và lái thẳng về phía trước.
+Soon he saw a brown cow by the road, so he turned left. | Chẳng mấy chốc anh thấy một con bò nâu bên đường, nên anh rẽ trái.
+He drove and drove, but there was no village. | Anh lái mãi, lái mãi, mà chẳng thấy làng đâu.
+He came back to the road and saw the cow again. | Anh quay lại con đường và lại thấy con bò.
+But now the cow was in a different place! | Nhưng giờ con bò đứng ở chỗ khác!
+"Oh no," said Tuan. "The cow is walking!" | "Ôi không," Tuấn nói. "Con bò đang đi bộ!"
+He ran out of gas right next to her. | Xe anh hết xăng ngay cạnh con bò.
+Tuan gave up and sat down on the grass in his best suit. | Tuấn bỏ cuộc và ngồi xuống cỏ trong bộ com-lê đẹp nhất.
+The cow looked at him and started to walk away. | Con bò nhìn anh rồi bắt đầu bước đi.
+Tuan had no other idea, so he followed her. | Tuấn không còn cách nào khác, nên anh đi theo nó.
+She walked up a hill and down a small road. | Nó đi lên một ngọn đồi rồi xuống một con đường nhỏ.
+Then Tuan heard music. | Rồi Tuấn nghe thấy tiếng nhạc.
+It was the wedding! | Đó chính là đám cưới!
+Everyone cheered when Tuan and the cow arrived together. | Mọi người reo hò khi Tuấn và con bò cùng đến.
+"You brought my cow back!" said the bride's father. | "Cháu đưa con bò của bác về rồi!" bố cô dâu nói.
+In the wedding photo, the cow is standing next to Tuan. | Trong ảnh cưới, con bò đứng ngay cạnh Tuấn.
+== now
+Tuan is driving to his friend's wedding in the countryside.
+The wedding starts at noon.
+He is wearing his best suit.
+Suddenly, his phone dies, and the map is gone.
+Tuan is lost.
+He drives for an hour, but every road looks the same.
+Finally, he sees an old farmer on a bicycle.
+"Excuse me, how do I get to the village?" he asks.
+"That's easy," says the farmer.
+"Go straight and turn left at the cow."
+"At the cow?" asks Tuan.
+"Yes. She is always there. You can't miss her."
+Tuan thanks him and drives straight ahead.
+Soon he sees a brown cow by the road, so he turns left.
+He drives and drives, but there is no village.
+He comes back to the road and sees the cow again.
+But now the cow is in a different place!
+"Oh no," says Tuan. "The cow is walking!"
+He runs out of gas right next to her.
+Tuan gives up and sits down on the grass in his best suit.
+The cow looks at him and starts to walk away.
+Tuan has no other idea, so he follows her.
+She walks up a hill and down a small road.
+Then Tuan hears music.
+It is the wedding!
+Everyone cheers when Tuan and the cow arrive together.
+"You brought my cow back!" says the bride's father.
+In the wedding photo, the cow is standing next to Tuan.
+== future
+Next Sunday, Tuan will be driving to his friend's wedding in the countryside.
+The wedding will start at noon.
+He will be wearing his best suit.
+Suddenly, his phone will die, and the map will be gone.
+Tuan will be lost.
+He will drive for an hour, but every road will look the same.
+Finally, he will see an old farmer on a bicycle.
+"Excuse me, how do I get to the village?" he will ask.
+"That's easy," the farmer will say.
+"Go straight and turn left at the cow."
+"At the cow?" Tuan will ask.
+"Yes. She is always there. You can't miss her."
+Tuan will thank him and drive straight ahead.
+Soon he will see a brown cow by the road, so he will turn left.
+He will drive and drive, but there will be no village.
+He will come back to the road and see the cow again.
+But then the cow will be in a different place!
+"Oh no," Tuan will say. "The cow is walking!"
+He will run out of gas right next to her.
+Tuan will give up and sit down on the grass in his best suit.
+The cow will look at him and start to walk away.
+Tuan will have no other idea, so he will follow her.
+She will walk up a hill and down a small road.
+Then Tuan will hear music.
+It will be the wedding!
+Everyone will cheer when Tuan and the cow arrive together.
+"You brought my cow back!" the bride's father will say.
+In the wedding photo, the cow will be standing next to Tuan.
+== phrases
+in the countryside | ở vùng quê | My parents live in the countryside. | It's quiet in the countryside.
+be lost | bị lạc | Excuse me, I'm lost. | We were lost for two hours.
+look the same | trông giống nhau | These two bags look the same. | All the houses look the same.
+How do I get to | Đi đến ... bằng cách nào | How do I get to the station? | How do I get to your house?
+go straight | đi thẳng | Go straight for five minutes. | Go straight, then turn right.
+turn left | rẽ trái | Turn left at the bank. | Don't turn left here.
+You can't miss it | không nhầm được đâu | It's a big red building. You can't miss it. | The shop is on the corner. You can't miss it.
+run out of | hết, cạn | We ran out of milk. | I ran out of money yesterday.
+give up | bỏ cuộc | Don't give up! | He gave up after ten minutes.
+walk away | bước đi | She walked away without a word. | Please don't walk away from me.
+== qa
+Was Tuan driving to a wedding or to work? | To a wedding. He was driving to a wedding.
+Whose wedding was it? | His friend's. It was his friend's wedding.
+Was it in the city? | No. It was in the countryside.
+When did the wedding start? | At noon. It started at noon.
+What was he wearing? | His best suit. He was wearing his best suit.
+What died? | His phone. His phone died.
+Was the map gone? | Yes. The map was gone.
+Was Tuan lost? | Yes. He was lost.
+How long did he drive? | An hour. He drove for an hour.
+Did the roads look the same or different? | The same. Every road looked the same.
+Who did he see? | An old farmer. He saw an old farmer.
+Was the farmer on a bicycle or on a horse? | On a bicycle. He was on a bicycle.
+Where did Tuan want to go? | To the village. He wanted to get to the village.
+Should he turn left or turn right at the cow? | Left. He should turn left at the cow.
+Did he thank the farmer? | Yes. He thanked him.
+What color was the cow? | Brown. It was a brown cow.
+Where was the cow? | By the road. The cow was by the road.
+Did he turn left? | Yes. He turned left.
+Did he find the village? | No. There was no village.
+What did he see again? | The cow. He saw the cow again.
+Was the cow in the same place? | No. It was in a different place.
+Why was it in a different place? | Because the cow was walking.
+What did he run out of? | Gas. He ran out of gas.
+Did he keep driving or give up? | He gave up. Tuan gave up.
+Where did he sit down? | On the grass. He sat down on the grass.
+Who started to walk away? | The cow. The cow started to walk away.
+What did Tuan do? | He followed her. He followed the cow.
+Did they walk up a hill or a mountain? | A hill. They walked up a hill.
+What did Tuan hear? | Music. He heard music.
+Where was the music from? | The wedding. It was from the wedding.
+Did everyone cheer? | Yes. Everyone cheered.
+Whose cow was it? | The bride's father's. It was his cow.
+Who is next to Tuan in the photo? | The cow. The cow is standing next to him.
+Who brought the cow back? | Tuan. Tuan brought the cow back.
+How about you? Do you get lost easily? | Say your own answer. Any answer is good!

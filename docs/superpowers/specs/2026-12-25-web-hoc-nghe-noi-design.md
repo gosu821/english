@@ -43,7 +43,7 @@ Bản đầu có **10 bài**, trình độ A2 đến B1, truyện mới hoàn to
 
 | Phần | Nội dung | Người học làm |
 |---|---|---|
-| 1. Truyện | 250–350 từ, thì quá khứ | Nghe, bật/tắt lời thoại và nghĩa tiếng Việt |
+| 1. Truyện | 210–270 từ, thì quá khứ | Nghe, bật/tắt lời thoại và nghĩa tiếng Việt |
 | 2. Cụm từ | 8–12 cụm, có nghĩa Việt và 2 câu ví dụ | Nghe, lặp lại |
 | 3. Hỏi đáp nhanh | 35–45 câu hỏi rất dễ bám truyện: có/không, A hay B, ai/gì/ở đâu | Đáp to trong khoảng lặng, rồi nghe đáp án |
 | 4. Đổi góc nhìn | Truyện kể lại 2 lần: như đang xảy ra, và như sẽ xảy ra | Nghe, rồi tự kể lại và thu âm |

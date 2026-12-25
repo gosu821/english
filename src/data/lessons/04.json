@@ -1,0 +1,1149 @@
+{
+ "id": "04",
+ "title": "The Apartment with a Roommate",
+ "titleVi": "Căn hộ có người ở ghép",
+ "summaryVi": "Hoa thuê được căn hộ rất rẻ. Nhưng vì sao nó rẻ thế?",
+ "story": [
+  {
+   "en": "Hoa was looking for an apartment.",
+   "vi": "Hoa đang tìm một căn hộ."
+  },
+  {
+   "en": "Everything in the city was too expensive.",
+   "vi": "Mọi thứ trong thành phố đều quá đắt."
+  },
+  {
+   "en": "One day, she saw an ad for a beautiful apartment.",
+   "vi": "Một hôm, cô thấy quảng cáo một căn hộ rất đẹp."
+  },
+  {
+   "en": "The rent was only two hundred dollars a month!",
+   "vi": "Tiền thuê chỉ hai trăm đô một tháng!"
+  },
+  {
+   "en": "She called the owner right away.",
+   "vi": "Cô gọi cho chủ nhà ngay lập tức."
+  },
+  {
+   "en": "\"Is there a problem with the apartment?\" she asked.",
+   "vi": "\"Căn hộ có vấn đề gì không ạ?\" cô hỏi."
+  },
+  {
+   "en": "The owner was quiet for a moment.",
+   "vi": "Ông chủ nhà im lặng một lúc."
+  },
+  {
+   "en": "\"No problem,\" he said. \"But there is a roommate.\"",
+   "vi": "\"Không có gì,\" ông nói. \"Nhưng có một người ở cùng.\""
+  },
+  {
+   "en": "Hoa didn't mind, so she moved in the next day.",
+   "vi": "Hoa thấy không sao, nên hôm sau cô dọn vào."
+  },
+  {
+   "en": "The apartment was clean and sunny.",
+   "vi": "Căn hộ sạch sẽ và nhiều nắng."
+  },
+  {
+   "en": "But she never saw the roommate.",
+   "vi": "Nhưng cô chẳng bao giờ thấy người ở cùng."
+  },
+  {
+   "en": "On the first night, she heard a strange noise.",
+   "vi": "Đêm đầu tiên, cô nghe một tiếng động lạ."
+  },
+  {
+   "en": "In the morning, all her cookies were gone.",
+   "vi": "Đến sáng, toàn bộ bánh quy của cô biến mất."
+  },
+  {
+   "en": "On the second night, someone turned on the TV.",
+   "vi": "Đêm thứ hai, có ai đó bật ti vi."
+  },
+  {
+   "en": "Hoa was afraid, and she couldn't fall asleep.",
+   "vi": "Hoa sợ, và cô không ngủ được."
+  },
+  {
+   "en": "On the third night, she stayed up and hid behind the sofa.",
+   "vi": "Đêm thứ ba, cô thức và trốn sau ghế sofa."
+  },
+  {
+   "en": "At midnight, the kitchen window opened slowly.",
+   "vi": "Nửa đêm, cửa sổ bếp từ từ mở ra."
+  },
+  {
+   "en": "Hoa turned on the light and shouted, \"Who are you?\"",
+   "vi": "Hoa bật đèn và hét lên: \"Ai đó?\""
+  },
+  {
+   "en": "It was a big, fat monkey!",
+   "vi": "Đó là một con khỉ to béo!"
+  },
+  {
+   "en": "The monkey was holding the TV remote and a banana.",
+   "vi": "Con khỉ đang cầm cái điều khiển ti vi và một quả chuối."
+  },
+  {
+   "en": "It looked at Hoa, sat down on the sofa, and turned on a cooking show.",
+   "vi": "Nó nhìn Hoa, ngồi xuống sofa, và bật chương trình nấu ăn."
+  },
+  {
+   "en": "Hoa called the owner. \"Your roommate is a monkey!\"",
+   "vi": "Hoa gọi cho chủ nhà. \"Người ở cùng ông nói là một con khỉ!\""
+  },
+  {
+   "en": "\"Yes,\" he said. \"He was here first.\"",
+   "vi": "\"Đúng rồi,\" ông nói. \"Nó ở đó trước mà.\""
+  },
+  {
+   "en": "Hoa thought about the expensive apartments in the city.",
+   "vi": "Hoa nghĩ đến những căn hộ đắt đỏ trong thành phố."
+  },
+  {
+   "en": "Then she sat down next to the monkey.",
+   "vi": "Rồi cô ngồi xuống cạnh con khỉ."
+  },
+  {
+   "en": "\"Okay,\" she said. \"But you have to wash the dishes.\"",
+   "vi": "\"Được thôi,\" cô nói. \"Nhưng mày phải rửa bát đấy.\""
+  },
+  {
+   "en": "Now they get along very well, and they watch TV together every night.",
+   "vi": "Giờ họ rất hợp nhau, và tối nào cũng xem ti vi cùng nhau."
+  }
+ ],
+ "now": [
+  "Hoa is looking for an apartment.",
+  "Everything in the city is too expensive.",
+  "One day, she sees an ad for a beautiful apartment.",
+  "The rent is only two hundred dollars a month!",
+  "She calls the owner right away.",
+  "\"Is there a problem with the apartment?\" she asks.",
+  "The owner is quiet for a moment.",
+  "\"No problem,\" he says. \"But there is a roommate.\"",
+  "Hoa doesn't mind, so she moves in the next day.",
+  "The apartment is clean and sunny.",
+  "But she never sees the roommate.",
+  "On the first night, she hears a strange noise.",
+  "In the morning, all her cookies are gone.",
+  "On the second night, someone turns on the TV.",
+  "Hoa is afraid, and she can't fall asleep.",
+  "On the third night, she stays up and hides behind the sofa.",
+  "At midnight, the kitchen window opens slowly.",
+  "Hoa turns on the light and shouts, \"Who are you?\"",
+  "It is a big, fat monkey!",
+  "The monkey is holding the TV remote and a banana.",
+  "It looks at Hoa, sits down on the sofa, and turns on a cooking show.",
+  "Hoa calls the owner. \"Your roommate is a monkey!\"",
+  "\"Yes,\" he says. \"He was here first.\"",
+  "Hoa thinks about the expensive apartments in the city.",
+  "Then she sits down next to the monkey.",
+  "\"Okay,\" she says. \"But you have to wash the dishes.\"",
+  "Now they get along very well, and they watch TV together every night."
+ ],
+ "future": [
+  "Next year, Hoa will be looking for an apartment.",
+  "Everything in the city will be too expensive.",
+  "One day, she will see an ad for a beautiful apartment.",
+  "The rent will be only two hundred dollars a month!",
+  "She will call the owner right away.",
+  "\"Is there a problem with the apartment?\" she will ask.",
+  "The owner will be quiet for a moment.",
+  "\"No problem,\" he will say. \"But there is a roommate.\"",
+  "Hoa won't mind, so she will move in the next day.",
+  "The apartment will be clean and sunny.",
+  "But she will never see the roommate.",
+  "On the first night, she will hear a strange noise.",
+  "In the morning, all her cookies will be gone.",
+  "On the second night, someone will turn on the TV.",
+  "Hoa will be afraid, and she won't be able to fall asleep.",
+  "On the third night, she will stay up and hide behind the sofa.",
+  "At midnight, the kitchen window will open slowly.",
+  "Hoa will turn on the light and shout, \"Who are you?\"",
+  "It will be a big, fat monkey!",
+  "The monkey will be holding the TV remote and a banana.",
+  "It will look at Hoa, sit down on the sofa, and turn on a cooking show.",
+  "Hoa will call the owner. \"Your roommate is a monkey!\"",
+  "\"Yes,\" he will say. \"He was here first.\"",
+  "Hoa will think about the expensive apartments in the city.",
+  "Then she will sit down next to the monkey.",
+  "\"Okay,\" she will say. \"But you have to wash the dishes.\"",
+  "After that, they will get along very well, and they will watch TV together every night."
+ ],
+ "phrases": [
+  {
+   "en": "look for",
+   "vi": "tìm kiếm",
+   "examples": [
+    "I'm looking for my keys.",
+    "She is looking for a new job."
+   ]
+  },
+  {
+   "en": "right away",
+   "vi": "ngay lập tức",
+   "examples": [
+    "Call me right away.",
+    "He answered right away."
+   ]
+  },
+  {
+   "en": "I don't mind",
+   "vi": "tôi thấy không sao",
+   "examples": [
+    "It's cold, but I don't mind.",
+    "I don't mind waiting."
+   ]
+  },
+  {
+   "en": "move in",
+   "vi": "dọn vào ở",
+   "examples": [
+    "We move in next week.",
+    "My new neighbor moved in yesterday."
+   ]
+  },
+  {
+   "en": "be gone",
+   "vi": "biến mất, hết sạch",
+   "examples": [
+    "My phone is gone!",
+    "When I came back, the pizza was gone."
+   ]
+  },
+  {
+   "en": "turn on",
+   "vi": "bật lên",
+   "examples": [
+    "Turn on the light, please.",
+    "He turned on the radio."
+   ]
+  },
+  {
+   "en": "fall asleep",
+   "vi": "ngủ thiếp đi",
+   "examples": [
+    "I fell asleep on the bus.",
+    "The baby can't fall asleep."
+   ]
+  },
+  {
+   "en": "stay up",
+   "vi": "thức khuya",
+   "examples": [
+    "Don't stay up too late.",
+    "We stayed up and talked all night."
+   ]
+  },
+  {
+   "en": "have to",
+   "vi": "phải",
+   "examples": [
+    "I have to go now.",
+    "You have to try this cake."
+   ]
+  },
+  {
+   "en": "get along",
+   "vi": "hợp nhau, hòa thuận",
+   "examples": [
+    "I get along with my boss.",
+    "The two brothers don't get along."
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Was Hoa looking for a car or an apartment?",
+   "a": "An apartment. She was looking for an apartment."
+  },
+  {
+   "q": "Were the apartments cheap?",
+   "a": "No. They were too expensive."
+  },
+  {
+   "q": "What did she see one day?",
+   "a": "An ad. She saw an ad for a beautiful apartment."
+  },
+  {
+   "q": "How much was the rent?",
+   "a": "Two hundred dollars. It was only two hundred dollars a month."
+  },
+  {
+   "q": "Did she call the owner later or right away?",
+   "a": "Right away. She called him right away."
+  },
+  {
+   "q": "Who did she call?",
+   "a": "The owner. She called the owner."
+  },
+  {
+   "q": "Did the owner say there was a problem?",
+   "a": "No. He said, no problem."
+  },
+  {
+   "q": "But who was in the apartment?",
+   "a": "A roommate. There was a roommate."
+  },
+  {
+   "q": "Did Hoa mind?",
+   "a": "No. She didn't mind."
+  },
+  {
+   "q": "When did she move in?",
+   "a": "The next day. She moved in the next day."
+  },
+  {
+   "q": "Was the apartment dirty or clean?",
+   "a": "Clean. It was clean and sunny."
+  },
+  {
+   "q": "Did she see the roommate?",
+   "a": "No. She never saw the roommate."
+  },
+  {
+   "q": "What did she hear on the first night?",
+   "a": "A strange noise. She heard a strange noise."
+  },
+  {
+   "q": "What was gone in the morning?",
+   "a": "Her cookies. All her cookies were gone."
+  },
+  {
+   "q": "What did someone turn on?",
+   "a": "The TV. Someone turned on the TV."
+  },
+  {
+   "q": "Did that happen on the second night or the fifth night?",
+   "a": "The second night. It happened on the second night."
+  },
+  {
+   "q": "Was Hoa happy or afraid?",
+   "a": "Afraid. She was afraid."
+  },
+  {
+   "q": "Could she fall asleep?",
+   "a": "No. She couldn't fall asleep."
+  },
+  {
+   "q": "What did she do on the third night?",
+   "a": "She stayed up. She stayed up and hid."
+  },
+  {
+   "q": "Where did she hide?",
+   "a": "Behind the sofa. She hid behind the sofa."
+  },
+  {
+   "q": "What opened at midnight?",
+   "a": "The kitchen window. The kitchen window opened slowly."
+  },
+  {
+   "q": "What did Hoa turn on?",
+   "a": "The light. She turned on the light."
+  },
+  {
+   "q": "Was it a man or a monkey?",
+   "a": "A monkey! It was a big, fat monkey."
+  },
+  {
+   "q": "Was the monkey thin?",
+   "a": "No. It was fat."
+  },
+  {
+   "q": "What was it holding?",
+   "a": "The remote and a banana. It was holding the TV remote and a banana."
+  },
+  {
+   "q": "Where did the monkey sit down?",
+   "a": "On the sofa. It sat down on the sofa."
+  },
+  {
+   "q": "Did it watch the news or a cooking show?",
+   "a": "A cooking show. It watched a cooking show."
+  },
+  {
+   "q": "Who did Hoa call again?",
+   "a": "The owner. She called the owner."
+  },
+  {
+   "q": "Who was in the apartment first?",
+   "a": "The monkey. The monkey was there first."
+  },
+  {
+   "q": "What did Hoa think about?",
+   "a": "The expensive apartments. She thought about the expensive apartments."
+  },
+  {
+   "q": "Did she move out?",
+   "a": "No. She stayed there."
+  },
+  {
+   "q": "What does the monkey have to wash?",
+   "a": "The dishes. It has to wash the dishes."
+  },
+  {
+   "q": "Do they get along now?",
+   "a": "Yes. They get along very well."
+  },
+  {
+   "q": "What do they do every night?",
+   "a": "They watch TV. They watch TV together every night."
+  },
+  {
+   "q": "How about you? Do you have a roommate?",
+   "a": "Say your own answer. Any answer is good!"
+  }
+ ],
+ "audio": {
+  "story": {
+   "duration": 83.05,
+   "cues": [
+    [
+     0.4,
+     2.34
+    ],
+    [
+     2.89,
+     5.13
+    ],
+    [
+     5.68,
+     8.41
+    ],
+    [
+     8.96,
+     11.52
+    ],
+    [
+     12.07,
+     13.65
+    ],
+    [
+     14.2,
+     16.87
+    ],
+    [
+     17.42,
+     19.08
+    ],
+    [
+     19.63,
+     22.4
+    ],
+    [
+     22.95,
+     25.77
+    ],
+    [
+     26.32,
+     28.09
+    ],
+    [
+     28.64,
+     30.11
+    ],
+    [
+     30.66,
+     32.95
+    ],
+    [
+     33.5,
+     35.44
+    ],
+    [
+     35.99,
+     38.48
+    ],
+    [
+     39.03,
+     41.59
+    ],
+    [
+     42.14,
+     45.22
+    ],
+    [
+     45.77,
+     48.3
+    ],
+    [
+     48.85,
+     51.71
+    ],
+    [
+     52.26,
+     53.73
+    ],
+    [
+     54.28,
+     57.36
+    ],
+    [
+     57.91,
+     62.02
+    ],
+    [
+     62.57,
+     65.69
+    ],
+    [
+     66.24,
+     68.2
+    ],
+    [
+     68.75,
+     71.99
+    ],
+    [
+     72.54,
+     74.44
+    ],
+    [
+     74.99,
+     77.77
+    ],
+    [
+     78.32,
+     82.5
+    ]
+   ]
+  },
+  "now": {
+   "duration": 83.79,
+   "cues": [
+    [
+     0.4,
+     2.28
+    ],
+    [
+     2.83,
+     4.96
+    ],
+    [
+     5.51,
+     8.5
+    ],
+    [
+     9.05,
+     11.59
+    ],
+    [
+     12.14,
+     13.78
+    ],
+    [
+     14.33,
+     17.1
+    ],
+    [
+     17.65,
+     19.38
+    ],
+    [
+     19.93,
+     22.62
+    ],
+    [
+     23.17,
+     26.07
+    ],
+    [
+     26.62,
+     28.41
+    ],
+    [
+     28.96,
+     30.52
+    ],
+    [
+     31.07,
+     33.44
+    ],
+    [
+     33.99,
+     35.97
+    ],
+    [
+     36.52,
+     39.0
+    ],
+    [
+     39.55,
+     42.04
+    ],
+    [
+     42.59,
+     45.92
+    ],
+    [
+     46.47,
+     48.97
+    ],
+    [
+     49.52,
+     52.33
+    ],
+    [
+     52.88,
+     54.35
+    ],
+    [
+     54.9,
+     57.89
+    ],
+    [
+     58.44,
+     62.56
+    ],
+    [
+     63.11,
+     66.26
+    ],
+    [
+     66.81,
+     68.8
+    ],
+    [
+     69.35,
+     72.7
+    ],
+    [
+     73.25,
+     75.15
+    ],
+    [
+     75.7,
+     78.51
+    ],
+    [
+     79.06,
+     83.24
+    ]
+   ]
+  },
+  "future": {
+   "duration": 89.87,
+   "cues": [
+    [
+     0.4,
+     3.17
+    ],
+    [
+     3.72,
+     6.11
+    ],
+    [
+     6.66,
+     9.76
+    ],
+    [
+     10.31,
+     13.06
+    ],
+    [
+     13.61,
+     15.38
+    ],
+    [
+     15.93,
+     18.85
+    ],
+    [
+     19.4,
+     21.19
+    ],
+    [
+     21.74,
+     24.77
+    ],
+    [
+     25.32,
+     28.18
+    ],
+    [
+     28.73,
+     30.63
+    ],
+    [
+     31.18,
+     32.8
+    ],
+    [
+     33.35,
+     35.85
+    ],
+    [
+     36.4,
+     38.57
+    ],
+    [
+     39.12,
+     41.73
+    ],
+    [
+     42.28,
+     45.69
+    ],
+    [
+     46.24,
+     49.55
+    ],
+    [
+     50.1,
+     52.78
+    ],
+    [
+     53.33,
+     56.24
+    ],
+    [
+     56.79,
+     58.32
+    ],
+    [
+     58.87,
+     62.11
+    ],
+    [
+     62.66,
+     66.8
+    ],
+    [
+     67.35,
+     70.6
+    ],
+    [
+     71.15,
+     73.28
+    ],
+    [
+     73.83,
+     77.28
+    ],
+    [
+     77.83,
+     79.95
+    ],
+    [
+     80.5,
+     83.53
+    ],
+    [
+     84.08,
+     89.32
+    ]
+   ]
+  },
+  "phrases": {
+   "duration": 106.82,
+   "cues": [
+    [
+     0.4,
+     1.21
+    ],
+    [
+     3.02,
+     4.58
+    ],
+    [
+     7.14,
+     8.74
+    ],
+    [
+     11.34,
+     12.0
+    ],
+    [
+     13.66,
+     14.87
+    ],
+    [
+     17.09,
+     18.37
+    ],
+    [
+     20.65,
+     21.59
+    ],
+    [
+     23.53,
+     25.21
+    ],
+    [
+     27.9,
+     29.09
+    ],
+    [
+     31.29,
+     32.01
+    ],
+    [
+     33.74,
+     35.13
+    ],
+    [
+     37.51,
+     39.37
+    ],
+    [
+     42.22,
+     42.99
+    ],
+    [
+     44.76,
+     46.0
+    ],
+    [
+     48.23,
+     50.3
+    ],
+    [
+     53.37,
+     54.14
+    ],
+    [
+     55.91,
+     57.36
+    ],
+    [
+     59.81,
+     61.2
+    ],
+    [
+     63.58,
+     64.54
+    ],
+    [
+     66.5,
+     68.13
+    ],
+    [
+     70.75,
+     72.24
+    ],
+    [
+     74.73,
+     75.5
+    ],
+    [
+     77.27,
+     78.72
+    ],
+    [
+     81.17,
+     82.96
+    ],
+    [
+     85.75,
+     86.65
+    ],
+    [
+     88.55,
+     89.83
+    ],
+    [
+     92.11,
+     93.47
+    ],
+    [
+     95.84,
+     96.61
+    ],
+    [
+     98.37,
+     99.97
+    ],
+    [
+     102.57,
+     104.19
+    ]
+   ]
+  },
+  "qa": {
+   "duration": 307.03,
+   "cues": [
+    [
+     0.4,
+     3.0
+    ],
+    [
+     7.1,
+     9.66
+    ],
+    [
+     10.56,
+     11.82
+    ],
+    [
+     15.92,
+     17.63
+    ],
+    [
+     18.53,
+     19.83
+    ],
+    [
+     23.93,
+     26.81
+    ],
+    [
+     27.71,
+     28.88
+    ],
+    [
+     32.98,
+     36.48
+    ],
+    [
+     37.38,
+     39.71
+    ],
+    [
+     43.81,
+     45.98
+    ],
+    [
+     46.88,
+     47.86
+    ],
+    [
+     51.96,
+     53.78
+    ],
+    [
+     54.68,
+     56.51
+    ],
+    [
+     60.61,
+     62.34
+    ],
+    [
+     63.24,
+     64.67
+    ],
+    [
+     68.77,
+     70.58
+    ],
+    [
+     71.48,
+     72.55
+    ],
+    [
+     76.65,
+     78.06
+    ],
+    [
+     78.96,
+     80.11
+    ],
+    [
+     84.21,
+     86.51
+    ],
+    [
+     87.41,
+     89.27
+    ],
+    [
+     93.37,
+     95.2
+    ],
+    [
+     96.1,
+     97.32
+    ],
+    [
+     101.42,
+     103.19
+    ],
+    [
+     104.09,
+     105.8
+    ],
+    [
+     109.9,
+     112.73
+    ],
+    [
+     113.63,
+     114.87
+    ],
+    [
+     118.97,
+     121.17
+    ],
+    [
+     122.07,
+     123.43
+    ],
+    [
+     127.53,
+     130.05
+    ],
+    [
+     130.95,
+     133.62
+    ],
+    [
+     137.72,
+     140.28
+    ],
+    [
+     141.18,
+     142.78
+    ],
+    [
+     146.88,
+     148.41
+    ],
+    [
+     149.31,
+     150.42
+    ],
+    [
+     154.52,
+     156.21
+    ],
+    [
+     157.11,
+     158.73
+    ],
+    [
+     162.83,
+     164.96
+    ],
+    [
+     165.86,
+     166.82
+    ],
+    [
+     170.92,
+     173.53
+    ],
+    [
+     174.43,
+     175.6
+    ],
+    [
+     179.7,
+     182.81
+    ],
+    [
+     183.71,
+     185.06
+    ],
+    [
+     189.16,
+     191.01
+    ],
+    [
+     191.91,
+     193.32
+    ],
+    [
+     197.42,
+     199.68
+    ],
+    [
+     200.58,
+     201.69
+    ],
+    [
+     205.79,
+     207.05
+    ],
+    [
+     207.95,
+     209.02
+    ],
+    [
+     213.12,
+     217.36
+    ],
+    [
+     218.26,
+     219.8
+    ],
+    [
+     223.9,
+     226.33
+    ],
+    [
+     227.23,
+     229.26
+    ],
+    [
+     233.36,
+     235.71
+    ],
+    [
+     236.61,
+     238.08
+    ],
+    [
+     242.18,
+     243.99
+    ],
+    [
+     244.89,
+     246.43
+    ],
+    [
+     250.53,
+     252.77
+    ],
+    [
+     253.67,
+     255.18
+    ],
+    [
+     259.28,
+     263.1
+    ],
+    [
+     264.0,
+     264.96
+    ],
+    [
+     269.06,
+     270.45
+    ],
+    [
+     271.35,
+     272.93
+    ],
+    [
+     277.03,
+     279.27
+    ],
+    [
+     280.17,
+     281.34
+    ],
+    [
+     285.44,
+     287.32
+    ],
+    [
+     288.22,
+     289.67
+    ],
+    [
+     293.77,
+     297.09
+    ],
+    [
+     297.99,
+     299.77
+    ],
+    [
+     303.87,
+     306.13
+    ]
+   ]
+  }
+ }
+}

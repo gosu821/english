@@ -1,0 +1,139 @@
+title: The Phone Call at Midnight
+vi: Cuộc gọi lúc nửa đêm
+summary: Một số lạ gọi nhầm cho Thu, và họ nói chuyện suốt ba năm.
+voice: af_heart
+== story
+Thu lived alone and worked at a small bakery. | Thu sống một mình và làm việc ở một tiệm bánh nhỏ.
+She went to bed early because she got up at four every morning. | Cô đi ngủ sớm vì sáng nào cô cũng dậy lúc bốn giờ.
+One night, the phone woke her up at midnight. | Một đêm, điện thoại đánh thức cô lúc nửa đêm.
+"Hi, Bob! How do I make bread?" said a man's voice. | "Chào Bob! Làm bánh mì thế nào nhỉ?" giọng một người đàn ông nói.
+"You have the wrong number," said Thu. | "Anh gọi nhầm số rồi," Thu nói.
+"Oh, I'm so sorry!" said the man. | "Ôi, tôi xin lỗi!" người đàn ông nói.
+Thu was about to hang up, but she stopped. | Thu sắp cúp máy, nhưng cô dừng lại.
+"Wait," she said. "I know how to make bread." | "Khoan đã," cô nói. "Tôi biết làm bánh mì."
+She told him everything step by step. | Cô chỉ cho anh mọi thứ, từng bước một.
+The man's name was Jack, and he was a night guard at a museum. | Người đàn ông tên là Jack, và anh là bảo vệ ca đêm ở một bảo tàng.
+The next night, the phone rang again. | Đêm hôm sau, điện thoại lại reo.
+"My bread is as hard as a rock," said Jack. | "Bánh mì của tôi cứng như đá," Jack nói.
+Thu laughed out loud. | Thu cười phá lên.
+After that, they talked on the phone every week. | Từ đó, tuần nào họ cũng nói chuyện điện thoại.
+They talked about food, dreams, and bad weather. | Họ nói về đồ ăn, ước mơ, và thời tiết xấu.
+Three years went by, but they never met in person. | Ba năm trôi qua, nhưng họ chưa bao giờ gặp trực tiếp.
+Then one winter, the bakery was in trouble. | Rồi một mùa đông, tiệm bánh gặp khó khăn.
+Nobody came to buy bread, and the owner wanted to close it. | Không ai đến mua bánh, và chủ tiệm muốn đóng cửa.
+Thu told Jack the bad news and cried. | Thu kể cho Jack tin buồn và khóc.
+The next morning, she opened the bakery for the last time. | Sáng hôm sau, cô mở cửa tiệm bánh lần cuối.
+She couldn't believe her eyes. | Cô không tin vào mắt mình.
+There was a long line of people all the way down the street! | Một hàng người dài kéo hết cả con phố!
+At the front of the line stood a tall man with a loaf of bread. | Đứng đầu hàng là một người đàn ông cao, cầm một ổ bánh mì.
+"This one is not as hard as a rock," he said. | "Ổ này không cứng như đá đâu," anh nói.
+Thu knew his voice right away. | Thu nhận ra giọng anh ngay.
+Jack had told every visitor at the museum about her bread. | Jack đã kể với mọi khách tham quan bảo tàng về bánh mì của cô.
+The bakery stayed open, and now they own it together. | Tiệm bánh tiếp tục mở, và giờ họ cùng nhau làm chủ.
+And they still don't know who Bob is. | Và họ vẫn không biết Bob là ai.
+== now
+Thu lives alone and works at a small bakery.
+She goes to bed early because she gets up at four every morning.
+One night, the phone wakes her up at midnight.
+"Hi, Bob! How do I make bread?" says a man's voice.
+"You have the wrong number," says Thu.
+"Oh, I'm so sorry!" says the man.
+Thu is about to hang up, but she stops.
+"Wait," she says. "I know how to make bread."
+She tells him everything step by step.
+The man's name is Jack, and he is a night guard at a museum.
+The next night, the phone rings again.
+"My bread is as hard as a rock," says Jack.
+Thu laughs out loud.
+After that, they talk on the phone every week.
+They talk about food, dreams, and bad weather.
+Three years go by, but they never meet in person.
+Then one winter, the bakery is in trouble.
+Nobody comes to buy bread, and the owner wants to close it.
+Thu tells Jack the bad news and cries.
+The next morning, she opens the bakery for the last time.
+She can't believe her eyes.
+There is a long line of people all the way down the street!
+At the front of the line stands a tall man with a loaf of bread.
+"This one is not as hard as a rock," he says.
+Thu knows his voice right away.
+Jack has told every visitor at the museum about her bread.
+The bakery stays open, and now they own it together.
+And they still don't know who Bob is.
+== future
+Someday, Thu will live alone and work at a small bakery.
+She will go to bed early because she will get up at four every morning.
+One night, the phone will wake her up at midnight.
+"Hi, Bob! How do I make bread?" a man's voice will say.
+"You have the wrong number," Thu will say.
+"Oh, I'm so sorry!" the man will say.
+Thu will be about to hang up, but she will stop.
+"Wait," she will say. "I know how to make bread."
+She will tell him everything step by step.
+The man's name will be Jack, and he will be a night guard at a museum.
+The next night, the phone will ring again.
+"My bread is as hard as a rock," Jack will say.
+Thu will laugh out loud.
+After that, they will talk on the phone every week.
+They will talk about food, dreams, and bad weather.
+Three years will go by, but they will never meet in person.
+Then one winter, the bakery will be in trouble.
+Nobody will come to buy bread, and the owner will want to close it.
+Thu will tell Jack the bad news and cry.
+The next morning, she will open the bakery for the last time.
+She won't believe her eyes.
+There will be a long line of people all the way down the street!
+At the front of the line will stand a tall man with a loaf of bread.
+"This one is not as hard as a rock," he will say.
+Thu will know his voice right away.
+Jack will have told every visitor at the museum about her bread.
+The bakery will stay open, and they will own it together.
+And they still won't know who Bob is.
+== phrases
+wake someone up | đánh thức ai | The rain woke me up. | Please wake me up at six.
+the wrong number | nhầm số | Sorry, you have the wrong number. | I think I called the wrong number.
+be about to | sắp sửa | I was about to call you. | The movie is about to start.
+hang up | cúp máy | Don't hang up, please! | She said goodbye and hung up.
+step by step | từng bước một | Show me step by step. | He explained it step by step.
+as hard as a rock | cứng như đá | This bed is as hard as a rock. | The old cake was as hard as a rock.
+go by | trôi qua | Time goes by so fast. | Two weeks went by without a call.
+in person | trực tiếp, mặt đối mặt | Let's meet in person. | I never met my boss in person.
+in trouble | gặp rắc rối | Help! I'm in trouble. | The company was in trouble last year.
+for the last time | lần cuối cùng | I saw him for the last time in May. | For the last time, turn off the TV!
+== qa
+Did Thu live alone? | Yes. She lived alone.
+Did she work at a bank or a bakery? | A bakery. She worked at a small bakery.
+What time did she get up? | At four. She got up at four every morning.
+Did she go to bed early or late? | Early. She went to bed early.
+What woke her up? | The phone. The phone woke her up.
+When did the phone ring? | At midnight. It rang at midnight.
+Was the man looking for Thu or for Bob? | For Bob. He was looking for Bob.
+What did he want to make? | Bread. He wanted to make bread.
+Did he have the right number? | No. He had the wrong number.
+Did Thu hang up? | No. She was about to hang up, but she stopped.
+What did Thu know? | How to make bread. She knew how to make bread.
+How did she tell him? | Step by step. She told him step by step.
+What was the man's name? | Jack. His name was Jack.
+Was Jack a cook or a night guard? | A night guard. He was a night guard.
+Where did he work? | At a museum. He worked at a museum.
+Was his bread soft or hard? | Hard. It was as hard as a rock.
+What did Thu do? | She laughed. She laughed out loud.
+How often did they talk? | Every week. They talked every week.
+What did they talk about? | Food, dreams, and bad weather.
+How many years went by? | Three. Three years went by.
+Did they meet in person? | No. They never met in person.
+What was in trouble? | The bakery. The bakery was in trouble.
+Why was it in trouble? | Because nobody came to buy bread.
+What did the owner want to do? | Close it. The owner wanted to close it.
+Who did Thu tell? | Jack. She told Jack the bad news.
+Did she open the bakery the next morning? | Yes. She opened it for the last time.
+What did she see? | A long line. She saw a long line of people.
+Who was at the front of the line? | A tall man. A tall man was at the front.
+What did he have? | A loaf of bread. He had a loaf of bread.
+Who was the tall man? | Jack. The tall man was Jack.
+Did Thu know his face or his voice? | His voice. She knew his voice right away.
+Who did Jack tell about the bread? | The visitors. He told every visitor at the museum.
+Did the bakery close? | No. It stayed open.
+Who owns the bakery now? | Thu and Jack. They own it together.
+Do they know who Bob is? | No. They still don't know.
+How about you? Who do you like to call? | Say your own answer. Any answer is good!

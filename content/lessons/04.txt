@@ -1,0 +1,135 @@
+title: The Apartment with a Roommate
+vi: Căn hộ có người ở ghép
+summary: Hoa thuê được căn hộ rất rẻ. Nhưng vì sao nó rẻ thế?
+voice: am_fenrir
+== story
+Hoa was looking for an apartment. | Hoa đang tìm một căn hộ.
+Everything in the city was too expensive. | Mọi thứ trong thành phố đều quá đắt.
+One day, she saw an ad for a beautiful apartment. | Một hôm, cô thấy quảng cáo một căn hộ rất đẹp.
+The rent was only two hundred dollars a month! | Tiền thuê chỉ hai trăm đô một tháng!
+She called the owner right away. | Cô gọi cho chủ nhà ngay lập tức.
+"Is there a problem with the apartment?" she asked. | "Căn hộ có vấn đề gì không ạ?" cô hỏi.
+The owner was quiet for a moment. | Ông chủ nhà im lặng một lúc.
+"No problem," he said. "But there is a roommate." | "Không có gì," ông nói. "Nhưng có một người ở cùng."
+Hoa didn't mind, so she moved in the next day. | Hoa thấy không sao, nên hôm sau cô dọn vào.
+The apartment was clean and sunny. | Căn hộ sạch sẽ và nhiều nắng.
+But she never saw the roommate. | Nhưng cô chẳng bao giờ thấy người ở cùng.
+On the first night, she heard a strange noise. | Đêm đầu tiên, cô nghe một tiếng động lạ.
+In the morning, all her cookies were gone. | Đến sáng, toàn bộ bánh quy của cô biến mất.
+On the second night, someone turned on the TV. | Đêm thứ hai, có ai đó bật ti vi.
+Hoa was afraid, and she couldn't fall asleep. | Hoa sợ, và cô không ngủ được.
+On the third night, she stayed up and hid behind the sofa. | Đêm thứ ba, cô thức và trốn sau ghế sofa.
+At midnight, the kitchen window opened slowly. | Nửa đêm, cửa sổ bếp từ từ mở ra.
+Hoa turned on the light and shouted, "Who are you?" | Hoa bật đèn và hét lên: "Ai đó?"
+It was a big, fat monkey! | Đó là một con khỉ to béo!
+The monkey was holding the TV remote and a banana. | Con khỉ đang cầm cái điều khiển ti vi và một quả chuối.
+It looked at Hoa, sat down on the sofa, and turned on a cooking show. | Nó nhìn Hoa, ngồi xuống sofa, và bật chương trình nấu ăn.
+Hoa called the owner. "Your roommate is a monkey!" | Hoa gọi cho chủ nhà. "Người ở cùng ông nói là một con khỉ!"
+"Yes," he said. "He was here first." | "Đúng rồi," ông nói. "Nó ở đó trước mà."
+Hoa thought about the expensive apartments in the city. | Hoa nghĩ đến những căn hộ đắt đỏ trong thành phố.
+Then she sat down next to the monkey. | Rồi cô ngồi xuống cạnh con khỉ.
+"Okay," she said. "But you have to wash the dishes." | "Được thôi," cô nói. "Nhưng mày phải rửa bát đấy."
+Now they get along very well, and they watch TV together every night. | Giờ họ rất hợp nhau, và tối nào cũng xem ti vi cùng nhau.
+== now
+Hoa is looking for an apartment.
+Everything in the city is too expensive.
+One day, she sees an ad for a beautiful apartment.
+The rent is only two hundred dollars a month!
+She calls the owner right away.
+"Is there a problem with the apartment?" she asks.
+The owner is quiet for a moment.
+"No problem," he says. "But there is a roommate."
+Hoa doesn't mind, so she moves in the next day.
+The apartment is clean and sunny.
+But she never sees the roommate.
+On the first night, she hears a strange noise.
+In the morning, all her cookies are gone.
+On the second night, someone turns on the TV.
+Hoa is afraid, and she can't fall asleep.
+On the third night, she stays up and hides behind the sofa.
+At midnight, the kitchen window opens slowly.
+Hoa turns on the light and shouts, "Who are you?"
+It is a big, fat monkey!
+The monkey is holding the TV remote and a banana.
+It looks at Hoa, sits down on the sofa, and turns on a cooking show.
+Hoa calls the owner. "Your roommate is a monkey!"
+"Yes," he says. "He was here first."
+Hoa thinks about the expensive apartments in the city.
+Then she sits down next to the monkey.
+"Okay," she says. "But you have to wash the dishes."
+Now they get along very well, and they watch TV together every night.
+== future
+Next year, Hoa will be looking for an apartment.
+Everything in the city will be too expensive.
+One day, she will see an ad for a beautiful apartment.
+The rent will be only two hundred dollars a month!
+She will call the owner right away.
+"Is there a problem with the apartment?" she will ask.
+The owner will be quiet for a moment.
+"No problem," he will say. "But there is a roommate."
+Hoa won't mind, so she will move in the next day.
+The apartment will be clean and sunny.
+But she will never see the roommate.
+On the first night, she will hear a strange noise.
+In the morning, all her cookies will be gone.
+On the second night, someone will turn on the TV.
+Hoa will be afraid, and she won't be able to fall asleep.
+On the third night, she will stay up and hide behind the sofa.
+At midnight, the kitchen window will open slowly.
+Hoa will turn on the light and shout, "Who are you?"
+It will be a big, fat monkey!
+The monkey will be holding the TV remote and a banana.
+It will look at Hoa, sit down on the sofa, and turn on a cooking show.
+Hoa will call the owner. "Your roommate is a monkey!"
+"Yes," he will say. "He was here first."
+Hoa will think about the expensive apartments in the city.
+Then she will sit down next to the monkey.
+"Okay," she will say. "But you have to wash the dishes."
+After that, they will get along very well, and they will watch TV together every night.
+== phrases
+look for | tìm kiếm | I'm looking for my keys. | She is looking for a new job.
+right away | ngay lập tức | Call me right away. | He answered right away.
+I don't mind | tôi thấy không sao | It's cold, but I don't mind. | I don't mind waiting.
+move in | dọn vào ở | We move in next week. | My new neighbor moved in yesterday.
+be gone | biến mất, hết sạch | My phone is gone! | When I came back, the pizza was gone.
+turn on | bật lên | Turn on the light, please. | He turned on the radio.
+fall asleep | ngủ thiếp đi | I fell asleep on the bus. | The baby can't fall asleep.
+stay up | thức khuya | Don't stay up too late. | We stayed up and talked all night.
+have to | phải | I have to go now. | You have to try this cake.
+get along | hợp nhau, hòa thuận | I get along with my boss. | The two brothers don't get along.
+== qa
+Was Hoa looking for a car or an apartment? | An apartment. She was looking for an apartment.
+Were the apartments cheap? | No. They were too expensive.
+What did she see one day? | An ad. She saw an ad for a beautiful apartment.
+How much was the rent? | Two hundred dollars. It was only two hundred dollars a month.
+Did she call the owner later or right away? | Right away. She called him right away.
+Who did she call? | The owner. She called the owner.
+Did the owner say there was a problem? | No. He said, no problem.
+But who was in the apartment? | A roommate. There was a roommate.
+Did Hoa mind? | No. She didn't mind.
+When did she move in? | The next day. She moved in the next day.
+Was the apartment dirty or clean? | Clean. It was clean and sunny.
+Did she see the roommate? | No. She never saw the roommate.
+What did she hear on the first night? | A strange noise. She heard a strange noise.
+What was gone in the morning? | Her cookies. All her cookies were gone.
+What did someone turn on? | The TV. Someone turned on the TV.
+Did that happen on the second night or the fifth night? | The second night. It happened on the second night.
+Was Hoa happy or afraid? | Afraid. She was afraid.
+Could she fall asleep? | No. She couldn't fall asleep.
+What did she do on the third night? | She stayed up. She stayed up and hid.
+Where did she hide? | Behind the sofa. She hid behind the sofa.
+What opened at midnight? | The kitchen window. The kitchen window opened slowly.
+What did Hoa turn on? | The light. She turned on the light.
+Was it a man or a monkey? | A monkey! It was a big, fat monkey.
+Was the monkey thin? | No. It was fat.
+What was it holding? | The remote and a banana. It was holding the TV remote and a banana.
+Where did the monkey sit down? | On the sofa. It sat down on the sofa.
+Did it watch the news or a cooking show? | A cooking show. It watched a cooking show.
+Who did Hoa call again? | The owner. She called the owner.
+Who was in the apartment first? | The monkey. The monkey was there first.
+What did Hoa think about? | The expensive apartments. She thought about the expensive apartments.
+Did she move out? | No. She stayed there.
+What does the monkey have to wash? | The dishes. It has to wash the dishes.
+Do they get along now? | Yes. They get along very well.
+What do they do every night? | They watch TV. They watch TV together every night.
+How about you? Do you have a roommate? | Say your own answer. Any answer is good!

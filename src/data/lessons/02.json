@@ -1,0 +1,1179 @@
+{
+ "id": "02",
+ "title": "The Very Spicy Soup",
+ "titleVi": "Tô súp cay xé lưỡi",
+ "summaryVi": "Lan gọi nhầm món trong một quán ăn ở nước ngoài.",
+ "story": [
+  {
+   "en": "Lan was on vacation in a new city.",
+   "vi": "Lan đang đi nghỉ ở một thành phố mới."
+  },
+  {
+   "en": "She walked all day, and she was starving.",
+   "vi": "Cô đi bộ cả ngày, và cô đói cồn cào."
+  },
+  {
+   "en": "She found a small restaurant near the river.",
+   "vi": "Cô tìm thấy một quán ăn nhỏ gần bờ sông."
+  },
+  {
+   "en": "The menu had no pictures.",
+   "vi": "Thực đơn không có hình."
+  },
+  {
+   "en": "Lan didn't understand the names of the dishes.",
+   "vi": "Lan không hiểu tên các món ăn."
+  },
+  {
+   "en": "But she was too shy to ask for help.",
+   "vi": "Nhưng cô ngại quá nên không dám nhờ giúp."
+  },
+  {
+   "en": "She pointed at number seven and smiled.",
+   "vi": "Cô chỉ vào món số bảy và mỉm cười."
+  },
+  {
+   "en": "The waiter looked worried.",
+   "vi": "Anh phục vụ trông có vẻ lo lắng."
+  },
+  {
+   "en": "\"Are you sure? It's very spicy,\" he said.",
+   "vi": "\"Chị chắc chứ? Món này cay lắm,\" anh nói."
+  },
+  {
+   "en": "Lan didn't hear him well, but she said, \"Yes, yes!\"",
+   "vi": "Lan nghe không rõ, nhưng cô đáp: \"Vâng, vâng!\""
+  },
+  {
+   "en": "Ten minutes later, the waiter brought a huge bowl of red soup.",
+   "vi": "Mười phút sau, anh phục vụ bưng ra một tô súp đỏ khổng lồ."
+  },
+  {
+   "en": "Everyone in the restaurant turned around to watch.",
+   "vi": "Mọi người trong quán đều quay lại xem."
+  },
+  {
+   "en": "Lan took one big spoonful.",
+   "vi": "Lan húp một thìa đầy."
+  },
+  {
+   "en": "At first, she felt nothing.",
+   "vi": "Lúc đầu, cô không cảm thấy gì."
+  },
+  {
+   "en": "Then her mouth was on fire!",
+   "vi": "Rồi miệng cô như bốc cháy!"
+  },
+  {
+   "en": "She drank her water, and then she drank the water of the man next to her.",
+   "vi": "Cô uống hết nước của mình, rồi uống luôn nước của người đàn ông bên cạnh."
+  },
+  {
+   "en": "Tears ran down her face.",
+   "vi": "Nước mắt chảy dài trên mặt cô."
+  },
+  {
+   "en": "The cook ran out of the kitchen with a glass of milk.",
+   "vi": "Người đầu bếp chạy từ bếp ra với một ly sữa."
+  },
+  {
+   "en": "\"Nobody ever orders number seven,\" he said.",
+   "vi": "\"Chưa từng có ai gọi món số bảy,\" ông nói."
+  },
+  {
+   "en": "\"I made it as a joke!\"",
+   "vi": "\"Tôi làm món đó để đùa thôi!\""
+  },
+  {
+   "en": "Lan drank the milk and felt better.",
+   "vi": "Lan uống sữa và thấy đỡ hơn."
+  },
+  {
+   "en": "Then she surprised everyone.",
+   "vi": "Rồi cô làm mọi người bất ngờ."
+  },
+  {
+   "en": "She picked up her spoon again and finished the whole bowl.",
+   "vi": "Cô cầm thìa lên lần nữa và ăn hết sạch cả tô."
+  },
+  {
+   "en": "People stood up and clapped.",
+   "vi": "Mọi người đứng dậy vỗ tay."
+  },
+  {
+   "en": "The cook took her picture and put it on the wall.",
+   "vi": "Người đầu bếp chụp ảnh cô và treo lên tường."
+  },
+  {
+   "en": "Today, number seven has a new name.",
+   "vi": "Ngày nay, món số bảy có tên mới."
+  },
+  {
+   "en": "It is called \"Lan's Soup.\"",
+   "vi": "Nó được gọi là \"Súp của Lan\"."
+  },
+  {
+   "en": "And now Lan always asks questions before she orders.",
+   "vi": "Và giờ Lan luôn hỏi trước khi gọi món."
+  }
+ ],
+ "now": [
+  "Lan is on vacation in a new city.",
+  "She walks all day, and she is starving.",
+  "She finds a small restaurant near the river.",
+  "The menu has no pictures.",
+  "Lan doesn't understand the names of the dishes.",
+  "But she is too shy to ask for help.",
+  "She points at number seven and smiles.",
+  "The waiter looks worried.",
+  "\"Are you sure? It's very spicy,\" he says.",
+  "Lan doesn't hear him well, but she says, \"Yes, yes!\"",
+  "Ten minutes later, the waiter brings a huge bowl of red soup.",
+  "Everyone in the restaurant turns around to watch.",
+  "Lan takes one big spoonful.",
+  "At first, she feels nothing.",
+  "Then her mouth is on fire!",
+  "She drinks her water, and then she drinks the water of the man next to her.",
+  "Tears run down her face.",
+  "The cook runs out of the kitchen with a glass of milk.",
+  "\"Nobody ever orders number seven,\" he says.",
+  "\"I made it as a joke!\"",
+  "Lan drinks the milk and feels better.",
+  "Then she surprises everyone.",
+  "She picks up her spoon again and finishes the whole bowl.",
+  "People stand up and clap.",
+  "The cook takes her picture and puts it on the wall.",
+  "Now number seven has a new name.",
+  "It is called \"Lan's Soup.\"",
+  "And from now on, Lan always asks questions before she orders."
+ ],
+ "future": [
+  "Next summer, Lan will be on vacation in a new city.",
+  "She will walk all day, and she will be starving.",
+  "She will find a small restaurant near the river.",
+  "The menu will have no pictures.",
+  "Lan won't understand the names of the dishes.",
+  "But she will be too shy to ask for help.",
+  "She will point at number seven and smile.",
+  "The waiter will look worried.",
+  "\"Are you sure? It's very spicy,\" he will say.",
+  "Lan won't hear him well, but she will say, \"Yes, yes!\"",
+  "Ten minutes later, the waiter will bring a huge bowl of red soup.",
+  "Everyone in the restaurant will turn around to watch.",
+  "Lan will take one big spoonful.",
+  "At first, she will feel nothing.",
+  "Then her mouth will be on fire!",
+  "She will drink her water, and then she will drink the water of the man next to her.",
+  "Tears will run down her face.",
+  "The cook will run out of the kitchen with a glass of milk.",
+  "\"Nobody ever orders number seven,\" he will say.",
+  "\"I made it as a joke!\"",
+  "Lan will drink the milk and feel better.",
+  "Then she will surprise everyone.",
+  "She will pick up her spoon again and finish the whole bowl.",
+  "People will stand up and clap.",
+  "The cook will take her picture and put it on the wall.",
+  "After that, number seven will have a new name.",
+  "It will be called \"Lan's Soup.\"",
+  "And Lan will always ask questions before she orders."
+ ],
+ "phrases": [
+  {
+   "en": "on vacation",
+   "vi": "đang đi nghỉ",
+   "examples": [
+    "We are on vacation this week.",
+    "He got sick on vacation."
+   ]
+  },
+  {
+   "en": "be starving",
+   "vi": "đói cồn cào",
+   "examples": [
+    "Let's eat. I'm starving!",
+    "The kids were starving after school."
+   ]
+  },
+  {
+   "en": "ask for help",
+   "vi": "nhờ giúp đỡ",
+   "examples": [
+    "It's okay to ask for help.",
+    "She asked for help with her bag."
+   ]
+  },
+  {
+   "en": "Are you sure?",
+   "vi": "Bạn chắc chứ?",
+   "examples": [
+    "Are you sure this is the right bus?",
+    "You don't want any coffee? Are you sure?"
+   ]
+  },
+  {
+   "en": "turn around",
+   "vi": "quay lại",
+   "examples": [
+    "He turned around and saw his friend.",
+    "Turn around and look at me."
+   ]
+  },
+  {
+   "en": "at first",
+   "vi": "lúc đầu",
+   "examples": [
+    "At first, I didn't like this city.",
+    "It was hard at first, but now it's easy."
+   ]
+  },
+  {
+   "en": "on fire",
+   "vi": "bốc cháy",
+   "examples": [
+    "My mouth is on fire!",
+    "Call for help! The kitchen is on fire!"
+   ]
+  },
+  {
+   "en": "feel better",
+   "vi": "thấy khá hơn",
+   "examples": [
+    "Drink this and you will feel better.",
+    "I feel better today, thank you."
+   ]
+  },
+  {
+   "en": "pick up",
+   "vi": "cầm lên",
+   "examples": [
+    "Can you pick up that pen?",
+    "She picked up the phone."
+   ]
+  },
+  {
+   "en": "as a joke",
+   "vi": "để đùa",
+   "examples": [
+    "I said it as a joke.",
+    "They wore funny hats as a joke."
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Was Lan at home or on vacation?",
+   "a": "On vacation. She was on vacation."
+  },
+  {
+   "q": "Where was she on vacation?",
+   "a": "In a new city. She was in a new city."
+  },
+  {
+   "q": "Did she walk all day?",
+   "a": "Yes. She walked all day."
+  },
+  {
+   "q": "Was she hungry?",
+   "a": "Yes. She was starving."
+  },
+  {
+   "q": "What did she find?",
+   "a": "A small restaurant. She found a small restaurant."
+  },
+  {
+   "q": "Was the restaurant near the river or near the airport?",
+   "a": "Near the river. It was near the river."
+  },
+  {
+   "q": "Did the menu have pictures?",
+   "a": "No. It had no pictures."
+  },
+  {
+   "q": "Did Lan understand the menu?",
+   "a": "No. She didn't understand it."
+  },
+  {
+   "q": "Did she ask for help?",
+   "a": "No. She didn't ask for help."
+  },
+  {
+   "q": "Why didn't she ask for help?",
+   "a": "Because she was too shy."
+  },
+  {
+   "q": "What number did she point at?",
+   "a": "Number seven. She pointed at number seven."
+  },
+  {
+   "q": "Did the waiter look happy or worried?",
+   "a": "Worried. He looked worried."
+  },
+  {
+   "q": "Was number seven sweet or spicy?",
+   "a": "Spicy. It was very spicy."
+  },
+  {
+   "q": "Did Lan hear him well?",
+   "a": "No. She didn't hear him well."
+  },
+  {
+   "q": "What did Lan say?",
+   "a": "Yes, yes! She said yes, yes."
+  },
+  {
+   "q": "How long did she wait?",
+   "a": "Ten minutes. She waited ten minutes."
+  },
+  {
+   "q": "Who brought the soup?",
+   "a": "The waiter. The waiter brought the soup."
+  },
+  {
+   "q": "Was the bowl small or huge?",
+   "a": "Huge. It was a huge bowl."
+  },
+  {
+   "q": "What color was the soup?",
+   "a": "Red. The soup was red."
+  },
+  {
+   "q": "Who turned around to watch?",
+   "a": "Everyone. Everyone turned around to watch."
+  },
+  {
+   "q": "What did she feel at first?",
+   "a": "Nothing. At first, she felt nothing."
+  },
+  {
+   "q": "Then what was on fire?",
+   "a": "Her mouth. Her mouth was on fire."
+  },
+  {
+   "q": "Did she drink only her own water?",
+   "a": "No. She drank the man's water too."
+  },
+  {
+   "q": "What ran down her face?",
+   "a": "Tears. Tears ran down her face."
+  },
+  {
+   "q": "Who ran out of the kitchen?",
+   "a": "The cook. The cook ran out of the kitchen."
+  },
+  {
+   "q": "Did he bring milk or tea?",
+   "a": "Milk. He brought a glass of milk."
+  },
+  {
+   "q": "Do people often order number seven?",
+   "a": "No. Nobody ever orders number seven."
+  },
+  {
+   "q": "Why did the cook make it?",
+   "a": "As a joke. He made it as a joke."
+  },
+  {
+   "q": "Did Lan feel better after the milk?",
+   "a": "Yes. She felt better."
+  },
+  {
+   "q": "Did she stop eating?",
+   "a": "No. She finished the whole bowl."
+  },
+  {
+   "q": "What did she pick up?",
+   "a": "Her spoon. She picked up her spoon again."
+  },
+  {
+   "q": "Did people clap or shout?",
+   "a": "They clapped. They stood up and clapped."
+  },
+  {
+   "q": "Where did the cook put her picture?",
+   "a": "On the wall. He put it on the wall."
+  },
+  {
+   "q": "What is the soup called now?",
+   "a": "Lan's Soup. It is called Lan's Soup."
+  },
+  {
+   "q": "What does Lan do before she orders now?",
+   "a": "She asks questions. She always asks questions."
+  },
+  {
+   "q": "How about you? Do you like spicy food?",
+   "a": "Say your own answer. Any answer is good!"
+  }
+ ],
+ "audio": {
+  "story": {
+   "duration": 90.0,
+   "cues": [
+    [
+     0.4,
+     3.22
+    ],
+    [
+     3.77,
+     6.24
+    ],
+    [
+     6.79,
+     9.69
+    ],
+    [
+     10.24,
+     12.12
+    ],
+    [
+     12.67,
+     15.68
+    ],
+    [
+     16.23,
+     18.66
+    ],
+    [
+     19.21,
+     21.9
+    ],
+    [
+     22.45,
+     24.07
+    ],
+    [
+     24.62,
+     27.56
+    ],
+    [
+     28.11,
+     31.65
+    ],
+    [
+     32.2,
+     36.24
+    ],
+    [
+     36.79,
+     39.79
+    ],
+    [
+     40.34,
+     42.33
+    ],
+    [
+     42.88,
+     44.78
+    ],
+    [
+     45.33,
+     47.37
+    ],
+    [
+     47.92,
+     52.47
+    ],
+    [
+     53.02,
+     54.85
+    ],
+    [
+     55.4,
+     58.69
+    ],
+    [
+     59.24,
+     62.46
+    ],
+    [
+     63.01,
+     64.93
+    ],
+    [
+     65.48,
+     67.78
+    ],
+    [
+     68.33,
+     70.34
+    ],
+    [
+     70.89,
+     74.11
+    ],
+    [
+     74.66,
+     76.47
+    ],
+    [
+     77.02,
+     79.88
+    ],
+    [
+     80.43,
+     82.72
+    ],
+    [
+     83.27,
+     85.06
+    ],
+    [
+     85.61,
+     89.45
+    ]
+   ]
+  },
+  "now": {
+   "duration": 91.47,
+   "cues": [
+    [
+     0.4,
+     3.15
+    ],
+    [
+     3.7,
+     6.16
+    ],
+    [
+     6.71,
+     9.65
+    ],
+    [
+     10.2,
+     12.06
+    ],
+    [
+     12.61,
+     15.66
+    ],
+    [
+     16.21,
+     18.62
+    ],
+    [
+     19.17,
+     21.71
+    ],
+    [
+     22.26,
+     23.96
+    ],
+    [
+     24.51,
+     27.46
+    ],
+    [
+     28.01,
+     31.61
+    ],
+    [
+     32.16,
+     36.3
+    ],
+    [
+     36.85,
+     39.9
+    ],
+    [
+     40.45,
+     42.54
+    ],
+    [
+     43.09,
+     44.95
+    ],
+    [
+     45.5,
+     47.52
+    ],
+    [
+     48.07,
+     52.49
+    ],
+    [
+     53.04,
+     54.9
+    ],
+    [
+     55.45,
+     58.86
+    ],
+    [
+     59.41,
+     62.67
+    ],
+    [
+     63.22,
+     65.14
+    ],
+    [
+     65.69,
+     68.02
+    ],
+    [
+     68.57,
+     70.64
+    ],
+    [
+     71.19,
+     74.67
+    ],
+    [
+     75.22,
+     77.11
+    ],
+    [
+     77.66,
+     80.61
+    ],
+    [
+     81.16,
+     83.53
+    ],
+    [
+     84.08,
+     85.87
+    ],
+    [
+     86.42,
+     90.92
+    ]
+   ]
+  },
+  "future": {
+   "duration": 95.2,
+   "cues": [
+    [
+     0.4,
+     3.96
+    ],
+    [
+     4.51,
+     7.54
+    ],
+    [
+     8.09,
+     11.08
+    ],
+    [
+     11.63,
+     13.74
+    ],
+    [
+     14.29,
+     17.26
+    ],
+    [
+     17.81,
+     20.45
+    ],
+    [
+     21.0,
+     23.71
+    ],
+    [
+     24.26,
+     26.01
+    ],
+    [
+     26.56,
+     29.65
+    ],
+    [
+     30.2,
+     33.81
+    ],
+    [
+     34.36,
+     38.63
+    ],
+    [
+     39.18,
+     42.4
+    ],
+    [
+     42.95,
+     45.12
+    ],
+    [
+     45.67,
+     47.72
+    ],
+    [
+     48.27,
+     50.43
+    ],
+    [
+     50.98,
+     55.82
+    ],
+    [
+     56.37,
+     58.44
+    ],
+    [
+     58.99,
+     62.44
+    ],
+    [
+     62.99,
+     66.39
+    ],
+    [
+     66.94,
+     68.86
+    ],
+    [
+     69.41,
+     71.86
+    ],
+    [
+     72.41,
+     74.52
+    ],
+    [
+     75.07,
+     78.44
+    ],
+    [
+     78.99,
+     81.06
+    ],
+    [
+     81.61,
+     84.75
+    ],
+    [
+     85.3,
+     88.18
+    ],
+    [
+     88.73,
+     90.6
+    ],
+    [
+     91.15,
+     94.65
+    ]
+   ]
+  },
+  "phrases": {
+   "duration": 134.04,
+   "cues": [
+    [
+     0.4,
+     1.81
+    ],
+    [
+     4.22,
+     5.97
+    ],
+    [
+     8.71,
+     10.55
+    ],
+    [
+     13.38,
+     14.66
+    ],
+    [
+     16.94,
+     18.54
+    ],
+    [
+     21.14,
+     23.3
+    ],
+    [
+     26.45,
+     27.8
+    ],
+    [
+     30.14,
+     31.78
+    ],
+    [
+     34.43,
+     36.5
+    ],
+    [
+     39.57,
+     40.87
+    ],
+    [
+     43.17,
+     45.07
+    ],
+    [
+     47.97,
+     50.46
+    ],
+    [
+     53.96,
+     55.37
+    ],
+    [
+     57.77,
+     59.78
+    ],
+    [
+     62.78,
+     64.66
+    ],
+    [
+     67.54,
+     68.67
+    ],
+    [
+     70.8,
+     72.76
+    ],
+    [
+     75.73,
+     78.46
+    ],
+    [
+     82.19,
+     83.51
+    ],
+    [
+     85.83,
+     87.35
+    ],
+    [
+     89.86,
+     92.68
+    ],
+    [
+     96.49,
+     97.77
+    ],
+    [
+     100.05,
+     102.02
+    ],
+    [
+     104.98,
+     107.07
+    ],
+    [
+     110.16,
+     111.1
+    ],
+    [
+     113.04,
+     114.49
+    ],
+    [
+     116.94,
+     118.56
+    ],
+    [
+     121.18,
+     122.5
+    ],
+    [
+     124.83,
+     126.3
+    ],
+    [
+     128.77,
+     130.9
+    ]
+   ]
+  },
+  "qa": {
+   "duration": 321.54,
+   "cues": [
+    [
+     0.4,
+     3.02
+    ],
+    [
+     7.12,
+     9.47
+    ],
+    [
+     10.37,
+     12.18
+    ],
+    [
+     16.28,
+     18.59
+    ],
+    [
+     19.49,
+     21.07
+    ],
+    [
+     25.17,
+     26.77
+    ],
+    [
+     27.67,
+     29.01
+    ],
+    [
+     33.11,
+     34.56
+    ],
+    [
+     35.46,
+     36.89
+    ],
+    [
+     40.99,
+     43.87
+    ],
+    [
+     44.77,
+     47.95
+    ],
+    [
+     52.05,
+     54.18
+    ],
+    [
+     55.08,
+     56.9
+    ],
+    [
+     61.0,
+     62.64
+    ],
+    [
+     63.54,
+     65.59
+    ],
+    [
+     69.69,
+     71.37
+    ],
+    [
+     72.27,
+     73.85
+    ],
+    [
+     77.95,
+     79.68
+    ],
+    [
+     80.58,
+     82.46
+    ],
+    [
+     86.56,
+     87.94
+    ],
+    [
+     88.84,
+     90.59
+    ],
+    [
+     94.69,
+     97.21
+    ],
+    [
+     98.11,
+     100.43
+    ],
+    [
+     104.53,
+     106.05
+    ],
+    [
+     106.95,
+     109.27
+    ],
+    [
+     113.37,
+     115.25
+    ],
+    [
+     116.15,
+     117.79
+    ],
+    [
+     121.89,
+     123.54
+    ],
+    [
+     124.44,
+     125.91
+    ],
+    [
+     130.01,
+     132.14
+    ],
+    [
+     133.04,
+     134.64
+    ],
+    [
+     138.74,
+     140.9
+    ],
+    [
+     141.8,
+     143.14
+    ],
+    [
+     147.24,
+     149.31
+    ],
+    [
+     150.21,
+     152.11
+    ],
+    [
+     156.21,
+     157.98
+    ],
+    [
+     158.88,
+     160.44
+    ],
+    [
+     164.54,
+     166.12
+    ],
+    [
+     167.02,
+     168.91
+    ],
+    [
+     173.01,
+     175.34
+    ],
+    [
+     176.24,
+     178.03
+    ],
+    [
+     182.13,
+     184.14
+    ],
+    [
+     185.04,
+     186.55
+    ],
+    [
+     190.65,
+     192.64
+    ],
+    [
+     193.54,
+     195.82
+    ],
+    [
+     199.92,
+     202.03
+    ],
+    [
+     202.93,
+     204.51
+    ],
+    [
+     208.61,
+     210.59
+    ],
+    [
+     211.49,
+     213.37
+    ],
+    [
+     217.47,
+     219.73
+    ],
+    [
+     220.63,
+     222.45
+    ],
+    [
+     226.55,
+     228.44
+    ],
+    [
+     229.34,
+     231.86
+    ],
+    [
+     235.96,
+     238.37
+    ],
+    [
+     239.27,
+     240.91
+    ],
+    [
+     245.01,
+     247.21
+    ],
+    [
+     248.11,
+     250.44
+    ],
+    [
+     254.54,
+     256.09
+    ],
+    [
+     256.99,
+     258.45
+    ],
+    [
+     262.55,
+     264.4
+    ],
+    [
+     265.3,
+     266.77
+    ],
+    [
+     270.87,
+     273.13
+    ],
+    [
+     274.03,
+     275.95
+    ],
+    [
+     280.05,
+     282.0
+    ],
+    [
+     282.9,
+     284.9
+    ],
+    [
+     289.0,
+     290.92
+    ],
+    [
+     291.82,
+     293.59
+    ],
+    [
+     297.69,
+     299.97
+    ],
+    [
+     300.87,
+     303.46
+    ],
+    [
+     307.56,
+     310.54
+    ],
+    [
+     311.44,
+     314.28
+    ],
+    [
+     318.38,
+     320.64
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,126 @@
+@import 'tailwindcss';
+
+/* Hai màu mang nghĩa trên toàn web: chàm = nghe, cam = nói. Xanh lá chỉ dùng cho "đã xong". */
+:root {
+  color-scheme: light;
+  --bg: #eef2ff;
+  --card: #ffffff;
+  --ink: #272463;
+  --muted: #535880;
+  --line: #c7d2fe;
+  --edge: #b4c0f5;
+  --listen: #4f46e5;
+  --listen-deep: #3730a3;
+  --on-listen: #ffffff;
+  --listen-soft: #e0e7ff;
+  --listen-ink: #4338ca;
+  --speak: #fb923c;
+  --speak-deep: #c2570c;
+  --on-speak: #3b1502;
+  --speak-soft: #ffedd5;
+  --speak-ink: #9a3412;
+  --done: #16a34a;
+  --done-soft: #dcfce7;
+  --done-ink: #166534;
+  --bad: #b91c1c;
+  --bad-soft: #fee2e2;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #12112a;
+    --card: #1e1c40;
+    --ink: #eeefff;
+    --muted: #b6b9dc;
+    --line: #3b3873;
+    --edge: #0b0a1d;
+    --listen: #8b93fb;
+    --listen-deep: #5a55c9;
+    --on-listen: #12112a;
+    --listen-soft: #2c2a62;
+    --listen-ink: #c3cbff;
+    --speak: #fb923c;
+    --speak-deep: #a84a08;
+    --on-speak: #2b0f02;
+    --speak-soft: #47280f;
+    --speak-ink: #fdc48d;
+    --done: #4ade80;
+    --done-soft: #173f2a;
+    --done-ink: #a5f3c1;
+    --bad: #fca5a5;
+    --bad-soft: #4a1c26;
+  }
+}
+
+@theme inline {
+  --font-sans: 'Be Vietnam Pro', system-ui, sans-serif;
+  --font-display: 'Baloo 2', 'Be Vietnam Pro', system-ui, sans-serif;
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-edge: var(--edge);
+  --color-listen: var(--listen);
+  --color-listen-deep: var(--listen-deep);
+  --color-on-listen: var(--on-listen);
+  --color-listen-soft: var(--listen-soft);
+  --color-listen-ink: var(--listen-ink);
+  --color-speak: var(--speak);
+  --color-speak-deep: var(--speak-deep);
+  --color-on-speak: var(--on-speak);
+  --color-speak-soft: var(--speak-soft);
+  --color-speak-ink: var(--speak-ink);
+  --color-done: var(--done);
+  --color-done-soft: var(--done-soft);
+  --color-done-ink: var(--done-ink);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+}
+
+@layer base {
+  html { background: var(--bg); -webkit-tap-highlight-color: transparent; }
+  body { font-family: var(--font-sans); color: var(--ink); min-height: 100dvh; line-height: 1.55; }
+  h1, h2, h3 { font-family: var(--font-display); line-height: 1.2; text-wrap: balance; }
+  button, a, input, select { touch-action: manipulation; }
+  button:not(:disabled) { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--listen); outline-offset: 3px; border-radius: 12px; }
+}
+
+@utility card {
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 24px;
+  box-shadow: 0 4px 0 var(--edge);
+}
+/* Nút đất nặn: bấm xuống thì lún, không đẩy nội dung xung quanh. */
+@utility clay {
+  border-radius: 18px;
+  box-shadow: 0 4px 0 var(--clay-edge, var(--edge));
+  transition: transform 90ms ease-out, box-shadow 90ms ease-out, background-color 180ms, opacity 180ms;
+  &:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 0 0 var(--clay-edge, var(--edge)); }
+  &:disabled { opacity: 0.5; cursor: not-allowed; }
+}
+
+input[type='range'].seek {
+  appearance: none;
+  width: 100%;
+  height: 28px;
+  background: transparent;
+  cursor: pointer;
+  &::-webkit-slider-runnable-track {
+    height: 10px; border-radius: 99px;
+    background: linear-gradient(to right, var(--listen) var(--at), var(--listen-soft) var(--at));
+  }
+  &::-moz-range-track { height: 10px; border-radius: 99px; background: var(--listen-soft); }
+  &::-moz-range-progress { height: 10px; border-radius: 99px; background: var(--listen); }
+  &::-webkit-slider-thumb {
+    appearance: none; width: 22px; height: 22px; margin-top: -6px; border-radius: 99px;
+    background: var(--card); border: 5px solid var(--listen);
+  }
+  &::-moz-range-thumb { width: 12px; height: 12px; border-radius: 99px; background: var(--card); border: 5px solid var(--listen); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation: none !important; transition-duration: 1ms !important; scroll-behavior: auto !important; }
+}

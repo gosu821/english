@@ -1,0 +1,141 @@
+title: The Orange Shoe
+vi: Chiếc giày màu cam
+summary: Nam đi phỏng vấn xin việc với hai chiếc giày khác màu.
+voice: af_heart
+== story
+Nam was very nervous. | Nam rất hồi hộp.
+He had a job interview at nine o'clock. | Anh có buổi phỏng vấn xin việc lúc chín giờ.
+He really needed this job. | Anh thật sự cần công việc này.
+But that morning, he woke up late. | Nhưng sáng hôm đó, anh dậy muộn.
+It was already eight thirty! | Đã tám giờ rưỡi rồi!
+Nam jumped out of bed and got dressed in the dark. | Nam bật dậy khỏi giường và mặc đồ trong bóng tối.
+He grabbed his bag and ran out the door. | Anh vớ lấy cái túi rồi chạy ra khỏi cửa.
+He caught the bus just in time. | Anh bắt kịp xe buýt vừa đúng lúc.
+On the bus, a little girl started to laugh. | Trên xe buýt, một cô bé bắt đầu cười.
+She pointed at his feet. | Cô bé chỉ vào chân anh.
+Nam looked down. | Nam nhìn xuống.
+One shoe was black, and the other shoe was bright orange! | Một chiếc giày màu đen, chiếc kia màu cam rực!
+It was his running shoe. | Đó là chiếc giày chạy bộ của anh.
+Nam's face turned red. | Mặt Nam đỏ bừng.
+He wanted to go home, but there was no time. | Anh muốn về nhà, nhưng không còn thời gian.
+At the office, the manager looked at his shoes for a long time. | Ở văn phòng, chị quản lý nhìn đôi giày của anh rất lâu.
+The room was very quiet. | Căn phòng rất im lặng.
+"Why are you wearing an orange shoe?" she asked. | "Sao anh lại đi một chiếc giày màu cam?" chị hỏi.
+Nam took a deep breath and decided to tell the truth. | Nam hít một hơi sâu và quyết định nói thật.
+"I woke up late, and I got dressed in the dark," he said. | "Tôi dậy muộn, và tôi mặc đồ trong bóng tối," anh nói.
+"I saw the shoe on the bus. I was scared, but I came anyway." | "Lên xe buýt tôi mới thấy chiếc giày. Tôi sợ, nhưng tôi vẫn đến."
+The manager smiled. | Chị quản lý mỉm cười.
+Then she put her foot on the table. | Rồi chị gác chân lên bàn.
+Her left sock was green, and her right sock was pink! | Chiếc tất trái màu xanh lá, chiếc tất phải màu hồng!
+"I woke up late too," she said. | "Tôi cũng dậy muộn," chị nói.
+They both laughed and laughed. | Cả hai cười mãi không thôi.
+Nam got the job that day. | Hôm đó Nam được nhận việc.
+Now, every Friday, everyone in the office wears two different shoes. | Giờ đây, cứ thứ Sáu, mọi người trong văn phòng lại đi hai chiếc giày khác nhau.
+== now
+Nam is very nervous.
+He has a job interview at nine o'clock.
+He really needs this job.
+But this morning, he wakes up late.
+It is already eight thirty!
+Nam jumps out of bed and gets dressed in the dark.
+He grabs his bag and runs out the door.
+He catches the bus just in time.
+On the bus, a little girl starts to laugh.
+She points at his feet.
+Nam looks down.
+One shoe is black, and the other shoe is bright orange!
+It is his running shoe.
+Nam's face turns red.
+He wants to go home, but there is no time.
+At the office, the manager looks at his shoes for a long time.
+The room is very quiet.
+"Why are you wearing an orange shoe?" she asks.
+Nam takes a deep breath and decides to tell the truth.
+"I woke up late, and I got dressed in the dark," he says.
+"I saw the shoe on the bus. I was scared, but I came anyway."
+The manager smiles.
+Then she puts her foot on the table.
+Her left sock is green, and her right sock is pink!
+"I woke up late too," she says.
+They both laugh and laugh.
+Nam gets the job today.
+Now, every Friday, everyone in the office wears two different shoes.
+== future
+Tomorrow, Nam will be very nervous.
+He will have a job interview at nine o'clock.
+He will really need this job.
+But in the morning, he will wake up late.
+It will already be eight thirty!
+Nam will jump out of bed and get dressed in the dark.
+He will grab his bag and run out the door.
+He will catch the bus just in time.
+On the bus, a little girl will start to laugh.
+She will point at his feet.
+Nam will look down.
+One shoe will be black, and the other shoe will be bright orange!
+It will be his running shoe.
+Nam's face will turn red.
+He will want to go home, but there will be no time.
+At the office, the manager will look at his shoes for a long time.
+The room will be very quiet.
+"Why are you wearing an orange shoe?" she will ask.
+Nam will take a deep breath and decide to tell the truth.
+"I woke up late, and I got dressed in the dark," he will say.
+"I saw the shoe on the bus. I was scared, but I came anyway."
+The manager will smile.
+Then she will put her foot on the table.
+Her left sock will be green, and her right sock will be pink!
+"I woke up late too," she will say.
+They will both laugh and laugh.
+Nam will get the job that day.
+After that, every Friday, everyone in the office will wear two different shoes.
+== phrases
+wake up late | dậy muộn | I woke up late this morning. | Don't wake up late tomorrow!
+get dressed | mặc quần áo | She got dressed very fast. | I need five minutes to get dressed.
+in the dark | trong bóng tối | We ate dinner in the dark. | I can't read in the dark.
+just in time | vừa kịp lúc | You came just in time for lunch. | We caught the train just in time.
+point at | chỉ vào | The boy pointed at the big dog. | Please don't point at people.
+look down | nhìn xuống | He looked down at his phone. | Don't look down. It's very high!
+turn red | đỏ mặt, chuyển đỏ | My face turned red. | The light just turned red. Stop!
+take a deep breath | hít một hơi sâu | Take a deep breath and start again. | She took a deep breath and opened the door.
+tell the truth | nói thật | Please tell me the truth. | He was scared to tell the truth.
+come anyway | vẫn cứ đến | It was raining, but they came anyway. | I was tired, but I came anyway.
+== qa
+Was Nam nervous? | Yes. He was very nervous.
+Was he calm or nervous? | Nervous. He was nervous.
+Who was nervous? | Nam. Nam was nervous.
+Did he have a job interview? | Yes. He had a job interview.
+What time was the interview? | Nine o'clock. It was at nine o'clock.
+Did he need the job? | Yes. He really needed the job.
+Did he wake up early? | No. He didn't wake up early. He woke up late.
+Was it eight thirty or nine thirty? | Eight thirty. It was already eight thirty.
+Did he get dressed in the light or in the dark? | In the dark. He got dressed in the dark.
+What did he grab? | His bag. He grabbed his bag.
+Did he miss the bus? | No. He caught the bus just in time.
+Did he catch a bus or a train? | A bus. He caught a bus.
+Who started to laugh? | A little girl. A little girl started to laugh.
+Where was the girl? | On the bus. She was on the bus.
+Did she point at his face? | No. She pointed at his feet.
+What did she point at? | His feet. She pointed at his feet.
+Did Nam look up or look down? | Down. He looked down.
+Were his shoes the same color? | No. They were different colors.
+What color was one shoe? | Black. One shoe was black.
+What color was the other shoe? | Orange. It was bright orange.
+Was it his running shoe? | Yes. It was his running shoe.
+What color did his face turn? | Red. His face turned red.
+Did he want to go home? | Yes. He wanted to go home.
+Why didn't he go home? | Because there was no time.
+Who looked at his shoes at the office? | The manager. The manager looked at his shoes.
+Was the room noisy or quiet? | Quiet. The room was very quiet.
+What did Nam take? | A deep breath. He took a deep breath.
+Did he tell a lie? | No. He told the truth.
+Was he scared? | Yes. He was scared, but he came anyway.
+Did the manager get angry? | No. She smiled.
+Where did she put her foot? | On the table. She put her foot on the table.
+What color was her left sock? | Green. Her left sock was green.
+Was her right sock pink or blue? | Pink. Her right sock was pink.
+Did the manager wake up late too? | Yes. She woke up late too.
+Did they cry or laugh? | They laughed. They both laughed.
+Did Nam get the job? | Yes. He got the job that day.
+What do they wear every Friday? | Two different shoes. Everyone wears two different shoes.
+How about you? Did you wake up late today? | Say your own answer. Any answer is good!

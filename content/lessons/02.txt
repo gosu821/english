@@ -1,0 +1,139 @@
+title: The Very Spicy Soup
+vi: Tô súp cay xé lưỡi
+summary: Lan gọi nhầm món trong một quán ăn ở nước ngoài.
+voice: am_michael
+== story
+Lan was on vacation in a new city. | Lan đang đi nghỉ ở một thành phố mới.
+She walked all day, and she was starving. | Cô đi bộ cả ngày, và cô đói cồn cào.
+She found a small restaurant near the river. | Cô tìm thấy một quán ăn nhỏ gần bờ sông.
+The menu had no pictures. | Thực đơn không có hình.
+Lan didn't understand the names of the dishes. | Lan không hiểu tên các món ăn.
+But she was too shy to ask for help. | Nhưng cô ngại quá nên không dám nhờ giúp.
+She pointed at number seven and smiled. | Cô chỉ vào món số bảy và mỉm cười.
+The waiter looked worried. | Anh phục vụ trông có vẻ lo lắng.
+"Are you sure? It's very spicy," he said. | "Chị chắc chứ? Món này cay lắm," anh nói.
+Lan didn't hear him well, but she said, "Yes, yes!" | Lan nghe không rõ, nhưng cô đáp: "Vâng, vâng!"
+Ten minutes later, the waiter brought a huge bowl of red soup. | Mười phút sau, anh phục vụ bưng ra một tô súp đỏ khổng lồ.
+Everyone in the restaurant turned around to watch. | Mọi người trong quán đều quay lại xem.
+Lan took one big spoonful. | Lan húp một thìa đầy.
+At first, she felt nothing. | Lúc đầu, cô không cảm thấy gì.
+Then her mouth was on fire! | Rồi miệng cô như bốc cháy!
+She drank her water, and then she drank the water of the man next to her. | Cô uống hết nước của mình, rồi uống luôn nước của người đàn ông bên cạnh.
+Tears ran down her face. | Nước mắt chảy dài trên mặt cô.
+The cook ran out of the kitchen with a glass of milk. | Người đầu bếp chạy từ bếp ra với một ly sữa.
+"Nobody ever orders number seven," he said. | "Chưa từng có ai gọi món số bảy," ông nói.
+"I made it as a joke!" | "Tôi làm món đó để đùa thôi!"
+Lan drank the milk and felt better. | Lan uống sữa và thấy đỡ hơn.
+Then she surprised everyone. | Rồi cô làm mọi người bất ngờ.
+She picked up her spoon again and finished the whole bowl. | Cô cầm thìa lên lần nữa và ăn hết sạch cả tô.
+People stood up and clapped. | Mọi người đứng dậy vỗ tay.
+The cook took her picture and put it on the wall. | Người đầu bếp chụp ảnh cô và treo lên tường.
+Today, number seven has a new name. | Ngày nay, món số bảy có tên mới.
+It is called "Lan's Soup." | Nó được gọi là "Súp của Lan".
+And now Lan always asks questions before she orders. | Và giờ Lan luôn hỏi trước khi gọi món.
+== now
+Lan is on vacation in a new city.
+She walks all day, and she is starving.
+She finds a small restaurant near the river.
+The menu has no pictures.
+Lan doesn't understand the names of the dishes.
+But she is too shy to ask for help.
+She points at number seven and smiles.
+The waiter looks worried.
+"Are you sure? It's very spicy," he says.
+Lan doesn't hear him well, but she says, "Yes, yes!"
+Ten minutes later, the waiter brings a huge bowl of red soup.
+Everyone in the restaurant turns around to watch.
+Lan takes one big spoonful.
+At first, she feels nothing.
+Then her mouth is on fire!
+She drinks her water, and then she drinks the water of the man next to her.
+Tears run down her face.
+The cook runs out of the kitchen with a glass of milk.
+"Nobody ever orders number seven," he says.
+"I made it as a joke!"
+Lan drinks the milk and feels better.
+Then she surprises everyone.
+She picks up her spoon again and finishes the whole bowl.
+People stand up and clap.
+The cook takes her picture and puts it on the wall.
+Now number seven has a new name.
+It is called "Lan's Soup."
+And from now on, Lan always asks questions before she orders.
+== future
+Next summer, Lan will be on vacation in a new city.
+She will walk all day, and she will be starving.
+She will find a small restaurant near the river.
+The menu will have no pictures.
+Lan won't understand the names of the dishes.
+But she will be too shy to ask for help.
+She will point at number seven and smile.
+The waiter will look worried.
+"Are you sure? It's very spicy," he will say.
+Lan won't hear him well, but she will say, "Yes, yes!"
+Ten minutes later, the waiter will bring a huge bowl of red soup.
+Everyone in the restaurant will turn around to watch.
+Lan will take one big spoonful.
+At first, she will feel nothing.
+Then her mouth will be on fire!
+She will drink her water, and then she will drink the water of the man next to her.
+Tears will run down her face.
+The cook will run out of the kitchen with a glass of milk.
+"Nobody ever orders number seven," he will say.
+"I made it as a joke!"
+Lan will drink the milk and feel better.
+Then she will surprise everyone.
+She will pick up her spoon again and finish the whole bowl.
+People will stand up and clap.
+The cook will take her picture and put it on the wall.
+After that, number seven will have a new name.
+It will be called "Lan's Soup."
+And Lan will always ask questions before she orders.
+== phrases
+on vacation | đang đi nghỉ | We are on vacation this week. | He got sick on vacation.
+be starving | đói cồn cào | Let's eat. I'm starving! | The kids were starving after school.
+ask for help | nhờ giúp đỡ | It's okay to ask for help. | She asked for help with her bag.
+Are you sure? | Bạn chắc chứ? | Are you sure this is the right bus? | You don't want any coffee? Are you sure?
+turn around | quay lại | He turned around and saw his friend. | Turn around and look at me.
+at first | lúc đầu | At first, I didn't like this city. | It was hard at first, but now it's easy.
+on fire | bốc cháy | My mouth is on fire! | Call for help! The kitchen is on fire!
+feel better | thấy khá hơn | Drink this and you will feel better. | I feel better today, thank you.
+pick up | cầm lên | Can you pick up that pen? | She picked up the phone.
+as a joke | để đùa | I said it as a joke. | They wore funny hats as a joke.
+== qa
+Was Lan at home or on vacation? | On vacation. She was on vacation.
+Where was she on vacation? | In a new city. She was in a new city.
+Did she walk all day? | Yes. She walked all day.
+Was she hungry? | Yes. She was starving.
+What did she find? | A small restaurant. She found a small restaurant.
+Was the restaurant near the river or near the airport? | Near the river. It was near the river.
+Did the menu have pictures? | No. It had no pictures.
+Did Lan understand the menu? | No. She didn't understand it.
+Did she ask for help? | No. She didn't ask for help.
+Why didn't she ask for help? | Because she was too shy.
+What number did she point at? | Number seven. She pointed at number seven.
+Did the waiter look happy or worried? | Worried. He looked worried.
+Was number seven sweet or spicy? | Spicy. It was very spicy.
+Did Lan hear him well? | No. She didn't hear him well.
+What did Lan say? | Yes, yes! She said yes, yes.
+How long did she wait? | Ten minutes. She waited ten minutes.
+Who brought the soup? | The waiter. The waiter brought the soup.
+Was the bowl small or huge? | Huge. It was a huge bowl.
+What color was the soup? | Red. The soup was red.
+Who turned around to watch? | Everyone. Everyone turned around to watch.
+What did she feel at first? | Nothing. At first, she felt nothing.
+Then what was on fire? | Her mouth. Her mouth was on fire.
+Did she drink only her own water? | No. She drank the man's water too.
+What ran down her face? | Tears. Tears ran down her face.
+Who ran out of the kitchen? | The cook. The cook ran out of the kitchen.
+Did he bring milk or tea? | Milk. He brought a glass of milk.
+Do people often order number seven? | No. Nobody ever orders number seven.
+Why did the cook make it? | As a joke. He made it as a joke.
+Did Lan feel better after the milk? | Yes. She felt better.
+Did she stop eating? | No. She finished the whole bowl.
+What did she pick up? | Her spoon. She picked up her spoon again.
+Did people clap or shout? | They clapped. They stood up and clapped.
+Where did the cook put her picture? | On the wall. He put it on the wall.
+What is the soup called now? | Lan's Soup. It is called Lan's Soup.
+What does Lan do before she orders now? | She asks questions. She always asks questions.
+How about you? Do you like spicy food? | Say your own answer. Any answer is good!

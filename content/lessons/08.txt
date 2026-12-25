@@ -1,0 +1,138 @@
+title: The Doctor's Strange Advice
+vi: Lời khuyên lạ của bác sĩ
+summary: Ông Bình cáu kỉnh suốt ngày. Bác sĩ kê cho ông một toa thuốc khác thường.
+voice: am_fenrir
+== story
+Mr. Binh was angry all the time. | Ông Bình lúc nào cũng cáu kỉnh.
+He was angry at the traffic, the weather, and even his breakfast. | Ông cáu với giao thông, thời tiết, và cả bữa sáng của mình.
+He had a headache every day. | Ngày nào ông cũng đau đầu.
+Finally, his wife made him go to the doctor. | Cuối cùng, vợ ông bắt ông đi bác sĩ.
+"What's the matter?" asked the doctor. | "Ông bị sao thế?" bác sĩ hỏi.
+"My head hurts, and I can't sleep," said Mr. Binh. | "Tôi đau đầu, và tôi không ngủ được," ông Bình nói.
+The doctor checked his eyes, his heart, and his ears. | Bác sĩ khám mắt, tim và tai của ông.
+"There is nothing wrong with your body," she said. | "Cơ thể ông không có vấn đề gì," cô nói.
+Then she wrote something on a piece of paper. | Rồi cô viết gì đó lên một mảnh giấy.
+Mr. Binh read it out loud. | Ông Bình đọc to lên.
+"Say one nice thing to three strangers every day." | "Mỗi ngày nói một điều tử tế với ba người lạ."
+"Are you kidding?" he said. | "Cô đùa đấy à?" ông nói.
+"I'm serious," said the doctor. "Come back in two weeks." | "Tôi nói nghiêm túc," bác sĩ đáp. "Hai tuần nữa ông quay lại."
+The next day, Mr. Binh got on the bus. | Hôm sau, ông Bình lên xe buýt.
+He looked at the driver and said, "Nice driving." | Ông nhìn bác tài và nói: "Lái giỏi đấy."
+It sounded angry, but the driver was so happy that he began to sing. | Nghe như đang cáu, nhưng bác tài vui đến mức bắt đầu hát.
+Then he told a young man, "I like your hat." | Rồi ông bảo một anh thanh niên: "Tôi thích cái mũ của cậu."
+The young man gave him the hat. | Anh thanh niên tặng ông luôn cái mũ.
+It was a big purple hat with a feather. | Đó là một cái mũ tím to có gắn lông chim.
+Mr. Binh wore it home, and his wife laughed until she cried. | Ông Bình đội nó về nhà, và vợ ông cười đến chảy nước mắt.
+Little by little, things changed. | Từng chút một, mọi thứ thay đổi.
+People on the street began to say hello to him. | Mọi người trên phố bắt đầu chào ông.
+He slept like a baby. | Ông ngủ ngon như em bé.
+Two weeks later, he went back to the doctor. | Hai tuần sau, ông quay lại gặp bác sĩ.
+"How is your headache?" she asked. | "Cơn đau đầu của ông sao rồi?" cô hỏi.
+"What headache?" said Mr. Binh. | "Đau đầu nào cơ?" ông Bình nói.
+Then he took off his purple hat and gave it to her. | Rồi ông bỏ chiếc mũ tím ra và tặng cô.
+"You look tired, doctor," he said. "Now it's your turn." | "Bác sĩ trông mệt đấy," ông nói. "Giờ đến lượt cô."
+== now
+Mr. Binh is angry all the time.
+He is angry at the traffic, the weather, and even his breakfast.
+He has a headache every day.
+Finally, his wife makes him go to the doctor.
+"What's the matter?" asks the doctor.
+"My head hurts, and I can't sleep," says Mr. Binh.
+The doctor checks his eyes, his heart, and his ears.
+"There is nothing wrong with your body," she says.
+Then she writes something on a piece of paper.
+Mr. Binh reads it out loud.
+"Say one nice thing to three strangers every day."
+"Are you kidding?" he says.
+"I'm serious," says the doctor. "Come back in two weeks."
+The next day, Mr. Binh gets on the bus.
+He looks at the driver and says, "Nice driving."
+It sounds angry, but the driver is so happy that he begins to sing.
+Then he tells a young man, "I like your hat."
+The young man gives him the hat.
+It is a big purple hat with a feather.
+Mr. Binh wears it home, and his wife laughs until she cries.
+Little by little, things change.
+People on the street begin to say hello to him.
+He sleeps like a baby.
+Two weeks later, he goes back to the doctor.
+"How is your headache?" she asks.
+"What headache?" says Mr. Binh.
+Then he takes off his purple hat and gives it to her.
+"You look tired, doctor," he says. "Now it's your turn."
+== future
+Next month, Mr. Binh will be angry all the time.
+He will be angry at the traffic, the weather, and even his breakfast.
+He will have a headache every day.
+Finally, his wife will make him go to the doctor.
+"What's the matter?" the doctor will ask.
+"My head hurts, and I can't sleep," Mr. Binh will say.
+The doctor will check his eyes, his heart, and his ears.
+"There is nothing wrong with your body," she will say.
+Then she will write something on a piece of paper.
+Mr. Binh will read it out loud.
+"Say one nice thing to three strangers every day."
+"Are you kidding?" he will say.
+"I'm serious," the doctor will say. "Come back in two weeks."
+The next day, Mr. Binh will get on the bus.
+He will look at the driver and say, "Nice driving."
+It will sound angry, but the driver will be so happy that he will begin to sing.
+Then he will tell a young man, "I like your hat."
+The young man will give him the hat.
+It will be a big purple hat with a feather.
+Mr. Binh will wear it home, and his wife will laugh until she cries.
+Little by little, things will change.
+People on the street will begin to say hello to him.
+He will sleep like a baby.
+Two weeks later, he will go back to the doctor.
+"How is your headache?" she will ask.
+"What headache?" Mr. Binh will say.
+Then he will take off his purple hat and give it to her.
+"You look tired, doctor," he will say. "Now it's your turn."
+== phrases
+all the time | suốt, lúc nào cũng | She talks about food all the time. | It rains here all the time.
+What's the matter? | Có chuyện gì thế? | You look sad. What's the matter? | What's the matter with your car?
+My head hurts | tôi đau đầu | My head hurts, so I'm going home. | Turn it down, please. My head hurts.
+nothing wrong with | không có vấn đề gì | There is nothing wrong with my phone. | There is nothing wrong with this food.
+out loud | thành tiếng | Read the story out loud. | Say it out loud!
+Are you kidding? | Bạn đùa à? | Ten dollars for water? Are you kidding? | Are you kidding? I love this song!
+get on the bus | lên xe buýt | We got on the bus at six. | Hurry! Get on the bus!
+little by little | từng chút một | Little by little, my English got better. | He learned to swim little by little.
+sleep like a baby | ngủ ngon như em bé | I slept like a baby last night. | After the long walk, she slept like a baby.
+It's your turn | đến lượt bạn | I washed the dishes. Now it's your turn. | It's your turn to speak.
+== qa
+Was Mr. Binh happy or angry? | Angry. He was angry all the time.
+Was he angry at the weather? | Yes. He was angry at the weather.
+Was he angry at his breakfast too? | Yes. He was even angry at his breakfast.
+What did he have every day? | A headache. He had a headache every day.
+Who made him go to the doctor? | His wife. His wife made him go.
+What did the doctor ask first? | What's the matter? She asked, what's the matter?
+What hurt, his head or his leg? | His head. His head hurt.
+Could he sleep well? | No. He couldn't sleep.
+What did the doctor check? | His eyes, his heart, and his ears.
+Was there something wrong with his body? | No. There was nothing wrong with his body.
+What did she write on? | A piece of paper. She wrote on a piece of paper.
+Did he read it quietly or out loud? | Out loud. He read it out loud.
+How many strangers did he have to talk to every day? | Three. Three strangers every day.
+Did he have to say something nice or something bad? | Something nice. He had to say one nice thing.
+Was the doctor kidding? | No. She was serious.
+When did he have to come back? | In two weeks. He had to come back in two weeks.
+What did he get on the next day? | The bus. He got on the bus.
+Who did he talk to first? | The driver. He talked to the driver first.
+What did he say to the driver? | Nice driving. He said, nice driving.
+Did the driver begin to cry or sing? | Sing. He began to sing.
+What did Mr. Binh like? | The hat. He liked the young man's hat.
+Who gave him the hat? | The young man. The young man gave him the hat.
+What color was the hat? | Purple. It was a big purple hat.
+What was on the hat? | A feather. There was a feather on the hat.
+Did his wife get angry? | No. She laughed until she cried.
+Did things change fast or little by little? | Little by little. Things changed little by little.
+What did people on the street say to him? | Hello. They said hello to him.
+How did he sleep? | Like a baby. He slept like a baby.
+Where did he go two weeks later? | Back to the doctor. He went back to the doctor.
+Did he still have a headache? | No. His headache was gone.
+What did he take off? | His hat. He took off his purple hat.
+Who did he give the hat to? | The doctor. He gave it to the doctor.
+How did the doctor look? | Tired. She looked tired.
+Whose turn was it? | The doctor's. It was the doctor's turn.
+How about you? What makes you feel better? | Say your own answer. Any answer is good!

@@ -1,0 +1,1203 @@
+{
+ "id": "01",
+ "title": "The Orange Shoe",
+ "titleVi": "Chiếc giày màu cam",
+ "summaryVi": "Nam đi phỏng vấn xin việc với hai chiếc giày khác màu.",
+ "story": [
+  {
+   "en": "Nam was very nervous.",
+   "vi": "Nam rất hồi hộp."
+  },
+  {
+   "en": "He had a job interview at nine o'clock.",
+   "vi": "Anh có buổi phỏng vấn xin việc lúc chín giờ."
+  },
+  {
+   "en": "He really needed this job.",
+   "vi": "Anh thật sự cần công việc này."
+  },
+  {
+   "en": "But that morning, he woke up late.",
+   "vi": "Nhưng sáng hôm đó, anh dậy muộn."
+  },
+  {
+   "en": "It was already eight thirty!",
+   "vi": "Đã tám giờ rưỡi rồi!"
+  },
+  {
+   "en": "Nam jumped out of bed and got dressed in the dark.",
+   "vi": "Nam bật dậy khỏi giường và mặc đồ trong bóng tối."
+  },
+  {
+   "en": "He grabbed his bag and ran out the door.",
+   "vi": "Anh vớ lấy cái túi rồi chạy ra khỏi cửa."
+  },
+  {
+   "en": "He caught the bus just in time.",
+   "vi": "Anh bắt kịp xe buýt vừa đúng lúc."
+  },
+  {
+   "en": "On the bus, a little girl started to laugh.",
+   "vi": "Trên xe buýt, một cô bé bắt đầu cười."
+  },
+  {
+   "en": "She pointed at his feet.",
+   "vi": "Cô bé chỉ vào chân anh."
+  },
+  {
+   "en": "Nam looked down.",
+   "vi": "Nam nhìn xuống."
+  },
+  {
+   "en": "One shoe was black, and the other shoe was bright orange!",
+   "vi": "Một chiếc giày màu đen, chiếc kia màu cam rực!"
+  },
+  {
+   "en": "It was his running shoe.",
+   "vi": "Đó là chiếc giày chạy bộ của anh."
+  },
+  {
+   "en": "Nam's face turned red.",
+   "vi": "Mặt Nam đỏ bừng."
+  },
+  {
+   "en": "He wanted to go home, but there was no time.",
+   "vi": "Anh muốn về nhà, nhưng không còn thời gian."
+  },
+  {
+   "en": "At the office, the manager looked at his shoes for a long time.",
+   "vi": "Ở văn phòng, chị quản lý nhìn đôi giày của anh rất lâu."
+  },
+  {
+   "en": "The room was very quiet.",
+   "vi": "Căn phòng rất im lặng."
+  },
+  {
+   "en": "\"Why are you wearing an orange shoe?\" she asked.",
+   "vi": "\"Sao anh lại đi một chiếc giày màu cam?\" chị hỏi."
+  },
+  {
+   "en": "Nam took a deep breath and decided to tell the truth.",
+   "vi": "Nam hít một hơi sâu và quyết định nói thật."
+  },
+  {
+   "en": "\"I woke up late, and I got dressed in the dark,\" he said.",
+   "vi": "\"Tôi dậy muộn, và tôi mặc đồ trong bóng tối,\" anh nói."
+  },
+  {
+   "en": "\"I saw the shoe on the bus. I was scared, but I came anyway.\"",
+   "vi": "\"Lên xe buýt tôi mới thấy chiếc giày. Tôi sợ, nhưng tôi vẫn đến.\""
+  },
+  {
+   "en": "The manager smiled.",
+   "vi": "Chị quản lý mỉm cười."
+  },
+  {
+   "en": "Then she put her foot on the table.",
+   "vi": "Rồi chị gác chân lên bàn."
+  },
+  {
+   "en": "Her left sock was green, and her right sock was pink!",
+   "vi": "Chiếc tất trái màu xanh lá, chiếc tất phải màu hồng!"
+  },
+  {
+   "en": "\"I woke up late too,\" she said.",
+   "vi": "\"Tôi cũng dậy muộn,\" chị nói."
+  },
+  {
+   "en": "They both laughed and laughed.",
+   "vi": "Cả hai cười mãi không thôi."
+  },
+  {
+   "en": "Nam got the job that day.",
+   "vi": "Hôm đó Nam được nhận việc."
+  },
+  {
+   "en": "Now, every Friday, everyone in the office wears two different shoes.",
+   "vi": "Giờ đây, cứ thứ Sáu, mọi người trong văn phòng lại đi hai chiếc giày khác nhau."
+  }
+ ],
+ "now": [
+  "Nam is very nervous.",
+  "He has a job interview at nine o'clock.",
+  "He really needs this job.",
+  "But this morning, he wakes up late.",
+  "It is already eight thirty!",
+  "Nam jumps out of bed and gets dressed in the dark.",
+  "He grabs his bag and runs out the door.",
+  "He catches the bus just in time.",
+  "On the bus, a little girl starts to laugh.",
+  "She points at his feet.",
+  "Nam looks down.",
+  "One shoe is black, and the other shoe is bright orange!",
+  "It is his running shoe.",
+  "Nam's face turns red.",
+  "He wants to go home, but there is no time.",
+  "At the office, the manager looks at his shoes for a long time.",
+  "The room is very quiet.",
+  "\"Why are you wearing an orange shoe?\" she asks.",
+  "Nam takes a deep breath and decides to tell the truth.",
+  "\"I woke up late, and I got dressed in the dark,\" he says.",
+  "\"I saw the shoe on the bus. I was scared, but I came anyway.\"",
+  "The manager smiles.",
+  "Then she puts her foot on the table.",
+  "Her left sock is green, and her right sock is pink!",
+  "\"I woke up late too,\" she says.",
+  "They both laugh and laugh.",
+  "Nam gets the job today.",
+  "Now, every Friday, everyone in the office wears two different shoes."
+ ],
+ "future": [
+  "Tomorrow, Nam will be very nervous.",
+  "He will have a job interview at nine o'clock.",
+  "He will really need this job.",
+  "But in the morning, he will wake up late.",
+  "It will already be eight thirty!",
+  "Nam will jump out of bed and get dressed in the dark.",
+  "He will grab his bag and run out the door.",
+  "He will catch the bus just in time.",
+  "On the bus, a little girl will start to laugh.",
+  "She will point at his feet.",
+  "Nam will look down.",
+  "One shoe will be black, and the other shoe will be bright orange!",
+  "It will be his running shoe.",
+  "Nam's face will turn red.",
+  "He will want to go home, but there will be no time.",
+  "At the office, the manager will look at his shoes for a long time.",
+  "The room will be very quiet.",
+  "\"Why are you wearing an orange shoe?\" she will ask.",
+  "Nam will take a deep breath and decide to tell the truth.",
+  "\"I woke up late, and I got dressed in the dark,\" he will say.",
+  "\"I saw the shoe on the bus. I was scared, but I came anyway.\"",
+  "The manager will smile.",
+  "Then she will put her foot on the table.",
+  "Her left sock will be green, and her right sock will be pink!",
+  "\"I woke up late too,\" she will say.",
+  "They will both laugh and laugh.",
+  "Nam will get the job that day.",
+  "After that, every Friday, everyone in the office will wear two different shoes."
+ ],
+ "phrases": [
+  {
+   "en": "wake up late",
+   "vi": "dậy muộn",
+   "examples": [
+    "I woke up late this morning.",
+    "Don't wake up late tomorrow!"
+   ]
+  },
+  {
+   "en": "get dressed",
+   "vi": "mặc quần áo",
+   "examples": [
+    "She got dressed very fast.",
+    "I need five minutes to get dressed."
+   ]
+  },
+  {
+   "en": "in the dark",
+   "vi": "trong bóng tối",
+   "examples": [
+    "We ate dinner in the dark.",
+    "I can't read in the dark."
+   ]
+  },
+  {
+   "en": "just in time",
+   "vi": "vừa kịp lúc",
+   "examples": [
+    "You came just in time for lunch.",
+    "We caught the train just in time."
+   ]
+  },
+  {
+   "en": "point at",
+   "vi": "chỉ vào",
+   "examples": [
+    "The boy pointed at the big dog.",
+    "Please don't point at people."
+   ]
+  },
+  {
+   "en": "look down",
+   "vi": "nhìn xuống",
+   "examples": [
+    "He looked down at his phone.",
+    "Don't look down. It's very high!"
+   ]
+  },
+  {
+   "en": "turn red",
+   "vi": "đỏ mặt, chuyển đỏ",
+   "examples": [
+    "My face turned red.",
+    "The light just turned red. Stop!"
+   ]
+  },
+  {
+   "en": "take a deep breath",
+   "vi": "hít một hơi sâu",
+   "examples": [
+    "Take a deep breath and start again.",
+    "She took a deep breath and opened the door."
+   ]
+  },
+  {
+   "en": "tell the truth",
+   "vi": "nói thật",
+   "examples": [
+    "Please tell me the truth.",
+    "He was scared to tell the truth."
+   ]
+  },
+  {
+   "en": "come anyway",
+   "vi": "vẫn cứ đến",
+   "examples": [
+    "It was raining, but they came anyway.",
+    "I was tired, but I came anyway."
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Was Nam nervous?",
+   "a": "Yes. He was very nervous."
+  },
+  {
+   "q": "Was he calm or nervous?",
+   "a": "Nervous. He was nervous."
+  },
+  {
+   "q": "Who was nervous?",
+   "a": "Nam. Nam was nervous."
+  },
+  {
+   "q": "Did he have a job interview?",
+   "a": "Yes. He had a job interview."
+  },
+  {
+   "q": "What time was the interview?",
+   "a": "Nine o'clock. It was at nine o'clock."
+  },
+  {
+   "q": "Did he need the job?",
+   "a": "Yes. He really needed the job."
+  },
+  {
+   "q": "Did he wake up early?",
+   "a": "No. He didn't wake up early. He woke up late."
+  },
+  {
+   "q": "Was it eight thirty or nine thirty?",
+   "a": "Eight thirty. It was already eight thirty."
+  },
+  {
+   "q": "Did he get dressed in the light or in the dark?",
+   "a": "In the dark. He got dressed in the dark."
+  },
+  {
+   "q": "What did he grab?",
+   "a": "His bag. He grabbed his bag."
+  },
+  {
+   "q": "Did he miss the bus?",
+   "a": "No. He caught the bus just in time."
+  },
+  {
+   "q": "Did he catch a bus or a train?",
+   "a": "A bus. He caught a bus."
+  },
+  {
+   "q": "Who started to laugh?",
+   "a": "A little girl. A little girl started to laugh."
+  },
+  {
+   "q": "Where was the girl?",
+   "a": "On the bus. She was on the bus."
+  },
+  {
+   "q": "Did she point at his face?",
+   "a": "No. She pointed at his feet."
+  },
+  {
+   "q": "What did she point at?",
+   "a": "His feet. She pointed at his feet."
+  },
+  {
+   "q": "Did Nam look up or look down?",
+   "a": "Down. He looked down."
+  },
+  {
+   "q": "Were his shoes the same color?",
+   "a": "No. They were different colors."
+  },
+  {
+   "q": "What color was one shoe?",
+   "a": "Black. One shoe was black."
+  },
+  {
+   "q": "What color was the other shoe?",
+   "a": "Orange. It was bright orange."
+  },
+  {
+   "q": "Was it his running shoe?",
+   "a": "Yes. It was his running shoe."
+  },
+  {
+   "q": "What color did his face turn?",
+   "a": "Red. His face turned red."
+  },
+  {
+   "q": "Did he want to go home?",
+   "a": "Yes. He wanted to go home."
+  },
+  {
+   "q": "Why didn't he go home?",
+   "a": "Because there was no time."
+  },
+  {
+   "q": "Who looked at his shoes at the office?",
+   "a": "The manager. The manager looked at his shoes."
+  },
+  {
+   "q": "Was the room noisy or quiet?",
+   "a": "Quiet. The room was very quiet."
+  },
+  {
+   "q": "What did Nam take?",
+   "a": "A deep breath. He took a deep breath."
+  },
+  {
+   "q": "Did he tell a lie?",
+   "a": "No. He told the truth."
+  },
+  {
+   "q": "Was he scared?",
+   "a": "Yes. He was scared, but he came anyway."
+  },
+  {
+   "q": "Did the manager get angry?",
+   "a": "No. She smiled."
+  },
+  {
+   "q": "Where did she put her foot?",
+   "a": "On the table. She put her foot on the table."
+  },
+  {
+   "q": "What color was her left sock?",
+   "a": "Green. Her left sock was green."
+  },
+  {
+   "q": "Was her right sock pink or blue?",
+   "a": "Pink. Her right sock was pink."
+  },
+  {
+   "q": "Did the manager wake up late too?",
+   "a": "Yes. She woke up late too."
+  },
+  {
+   "q": "Did they cry or laugh?",
+   "a": "They laughed. They both laughed."
+  },
+  {
+   "q": "Did Nam get the job?",
+   "a": "Yes. He got the job that day."
+  },
+  {
+   "q": "What do they wear every Friday?",
+   "a": "Two different shoes. Everyone wears two different shoes."
+  },
+  {
+   "q": "How about you? Did you wake up late today?",
+   "a": "Say your own answer. Any answer is good!"
+  }
+ ],
+ "audio": {
+  "story": {
+   "duration": 78.88,
+   "cues": [
+    [
+     0.4,
+     1.85
+    ],
+    [
+     2.4,
+     4.7
+    ],
+    [
+     5.25,
+     6.83
+    ],
+    [
+     7.38,
+     9.39
+    ],
+    [
+     9.94,
+     11.52
+    ],
+    [
+     12.07,
+     15.12
+    ],
+    [
+     15.67,
+     17.97
+    ],
+    [
+     18.52,
+     20.38
+    ],
+    [
+     20.93,
+     23.32
+    ],
+    [
+     23.87,
+     25.3
+    ],
+    [
+     25.85,
+     27.06
+    ],
+    [
+     27.61,
+     30.81
+    ],
+    [
+     31.36,
+     32.75
+    ],
+    [
+     33.3,
+     34.84
+    ],
+    [
+     35.39,
+     37.82
+    ],
+    [
+     38.37,
+     41.8
+    ],
+    [
+     42.35,
+     43.87
+    ],
+    [
+     44.42,
+     47.0
+    ],
+    [
+     47.55,
+     50.68
+    ],
+    [
+     51.23,
+     54.6
+    ],
+    [
+     55.15,
+     59.02
+    ],
+    [
+     59.57,
+     60.91
+    ],
+    [
+     61.46,
+     63.21
+    ],
+    [
+     63.76,
+     66.81
+    ],
+    [
+     67.36,
+     69.39
+    ],
+    [
+     69.94,
+     71.52
+    ],
+    [
+     72.07,
+     73.75
+    ],
+    [
+     74.3,
+     78.33
+    ]
+   ]
+  },
+  "now": {
+   "duration": 78.93,
+   "cues": [
+    [
+     0.4,
+     1.83
+    ],
+    [
+     2.38,
+     4.64
+    ],
+    [
+     5.19,
+     6.77
+    ],
+    [
+     7.32,
+     9.35
+    ],
+    [
+     9.9,
+     11.5
+    ],
+    [
+     12.05,
+     15.14
+    ],
+    [
+     15.69,
+     18.04
+    ],
+    [
+     18.59,
+     20.59
+    ],
+    [
+     21.14,
+     23.49
+    ],
+    [
+     24.04,
+     25.34
+    ],
+    [
+     25.89,
+     27.11
+    ],
+    [
+     27.66,
+     30.75
+    ],
+    [
+     31.3,
+     32.66
+    ],
+    [
+     33.21,
+     34.75
+    ],
+    [
+     35.3,
+     37.75
+    ],
+    [
+     38.3,
+     41.76
+    ],
+    [
+     42.31,
+     43.82
+    ],
+    [
+     44.37,
+     47.0
+    ],
+    [
+     47.55,
+     50.77
+    ],
+    [
+     51.32,
+     54.73
+    ],
+    [
+     55.28,
+     59.14
+    ],
+    [
+     59.69,
+     61.06
+    ],
+    [
+     61.61,
+     63.42
+    ],
+    [
+     63.97,
+     66.9
+    ],
+    [
+     67.45,
+     69.49
+    ],
+    [
+     70.04,
+     71.56
+    ],
+    [
+     72.11,
+     73.79
+    ],
+    [
+     74.34,
+     78.38
+    ]
+   ]
+  },
+  "future": {
+   "duration": 83.41,
+   "cues": [
+    [
+     0.4,
+     2.58
+    ],
+    [
+     3.13,
+     5.58
+    ],
+    [
+     6.13,
+     7.75
+    ],
+    [
+     8.3,
+     10.5
+    ],
+    [
+     11.05,
+     12.75
+    ],
+    [
+     13.3,
+     16.44
+    ],
+    [
+     16.99,
+     19.34
+    ],
+    [
+     19.89,
+     21.91
+    ],
+    [
+     22.46,
+     24.92
+    ],
+    [
+     25.47,
+     26.85
+    ],
+    [
+     27.4,
+     28.68
+    ],
+    [
+     29.23,
+     32.56
+    ],
+    [
+     33.11,
+     34.65
+    ],
+    [
+     35.2,
+     36.88
+    ],
+    [
+     37.43,
+     40.16
+    ],
+    [
+     40.71,
+     44.34
+    ],
+    [
+     44.89,
+     46.51
+    ],
+    [
+     47.06,
+     49.77
+    ],
+    [
+     50.32,
+     53.65
+    ],
+    [
+     54.2,
+     57.76
+    ],
+    [
+     58.31,
+     62.17
+    ],
+    [
+     62.72,
+     64.2
+    ],
+    [
+     64.75,
+     66.67
+    ],
+    [
+     67.22,
+     70.48
+    ],
+    [
+     71.03,
+     73.16
+    ],
+    [
+     73.71,
+     75.4
+    ],
+    [
+     75.95,
+     77.76
+    ],
+    [
+     78.31,
+     82.86
+    ]
+   ]
+  },
+  "phrases": {
+   "duration": 129.73,
+   "cues": [
+    [
+     0.4,
+     1.57
+    ],
+    [
+     3.75,
+     5.73
+    ],
+    [
+     8.71,
+     10.36
+    ],
+    [
+     13.0,
+     14.11
+    ],
+    [
+     16.22,
+     18.14
+    ],
+    [
+     21.06,
+     23.06
+    ],
+    [
+     26.07,
+     26.88
+    ],
+    [
+     28.69,
+     30.53
+    ],
+    [
+     33.36,
+     34.9
+    ],
+    [
+     37.43,
+     38.63
+    ],
+    [
+     40.82,
+     43.04
+    ],
+    [
+     46.26,
+     48.03
+    ],
+    [
+     50.8,
+     51.7
+    ],
+    [
+     53.59,
+     55.66
+    ],
+    [
+     58.73,
+     60.31
+    ],
+    [
+     62.89,
+     63.98
+    ],
+    [
+     66.06,
+     67.92
+    ],
+    [
+     70.78,
+     72.82
+    ],
+    [
+     75.87,
+     76.94
+    ],
+    [
+     79.01,
+     80.63
+    ],
+    [
+     83.25,
+     85.53
+    ],
+    [
+     88.81,
+     90.14
+    ],
+    [
+     92.46,
+     94.72
+    ],
+    [
+     97.98,
+     100.2
+    ],
+    [
+     103.42,
+     104.44
+    ],
+    [
+     106.47,
+     108.15
+    ],
+    [
+     110.84,
+     112.5
+    ],
+    [
+     115.17,
+     116.3
+    ],
+    [
+     118.43,
+     120.84
+    ],
+    [
+     124.25,
+     126.49
+    ]
+   ]
+  },
+  "qa": {
+   "duration": 329.11,
+   "cues": [
+    [
+     0.4,
+     1.55
+    ],
+    [
+     5.65,
+     7.34
+    ],
+    [
+     8.24,
+     9.75
+    ],
+    [
+     13.85,
+     15.52
+    ],
+    [
+     16.42,
+     17.53
+    ],
+    [
+     21.63,
+     23.44
+    ],
+    [
+     24.34,
+     25.92
+    ],
+    [
+     30.02,
+     32.0
+    ],
+    [
+     32.9,
+     34.42
+    ],
+    [
+     38.52,
+     41.31
+    ],
+    [
+     42.21,
+     43.51
+    ],
+    [
+     47.61,
+     49.57
+    ],
+    [
+     50.47,
+     51.78
+    ],
+    [
+     55.88,
+     58.93
+    ],
+    [
+     59.83,
+     61.73
+    ],
+    [
+     65.83,
+     68.53
+    ],
+    [
+     69.43,
+     71.82
+    ],
+    [
+     75.92,
+     78.55
+    ],
+    [
+     79.45,
+     80.49
+    ],
+    [
+     84.59,
+     86.58
+    ],
+    [
+     87.48,
+     88.69
+    ],
+    [
+     92.79,
+     95.18
+    ],
+    [
+     96.08,
+     97.83
+    ],
+    [
+     101.93,
+     103.62
+    ],
+    [
+     104.52,
+     105.78
+    ],
+    [
+     109.88,
+     112.78
+    ],
+    [
+     113.68,
+     114.77
+    ],
+    [
+     118.87,
+     120.83
+    ],
+    [
+     121.73,
+     123.16
+    ],
+    [
+     127.26,
+     128.96
+    ],
+    [
+     129.86,
+     131.08
+    ],
+    [
+     135.18,
+     137.36
+    ],
+    [
+     138.26,
+     139.98
+    ],
+    [
+     144.08,
+     145.71
+    ],
+    [
+     146.61,
+     148.25
+    ],
+    [
+     152.35,
+     154.05
+    ],
+    [
+     154.95,
+     156.38
+    ],
+    [
+     160.48,
+     162.23
+    ],
+    [
+     163.13,
+     164.65
+    ],
+    [
+     168.75,
+     170.77
+    ],
+    [
+     171.67,
+     172.95
+    ],
+    [
+     177.05,
+     178.8
+    ],
+    [
+     179.7,
+     181.35
+    ],
+    [
+     185.45,
+     187.22
+    ],
+    [
+     188.12,
+     189.46
+    ],
+    [
+     193.56,
+     195.33
+    ],
+    [
+     196.23,
+     197.58
+    ],
+    [
+     201.68,
+     203.32
+    ],
+    [
+     204.22,
+     206.07
+    ],
+    [
+     210.17,
+     213.08
+    ],
+    [
+     213.98,
+     215.75
+    ],
+    [
+     219.85,
+     222.15
+    ],
+    [
+     223.05,
+     224.27
+    ],
+    [
+     228.37,
+     230.76
+    ],
+    [
+     231.66,
+     232.83
+    ],
+    [
+     236.93,
+     238.51
+    ],
+    [
+     239.41,
+     240.37
+    ],
+    [
+     244.47,
+     247.03
+    ],
+    [
+     247.93,
+     249.55
+    ],
+    [
+     253.65,
+     255.06
+    ],
+    [
+     255.96,
+     257.34
+    ],
+    [
+     261.44,
+     264.24
+    ],
+    [
+     265.14,
+     266.72
+    ],
+    [
+     270.82,
+     273.08
+    ],
+    [
+     273.98,
+     275.81
+    ],
+    [
+     279.91,
+     281.98
+    ],
+    [
+     282.88,
+     284.78
+    ],
+    [
+     288.88,
+     290.74
+    ],
+    [
+     291.64,
+     293.09
+    ],
+    [
+     297.19,
+     299.15
+    ],
+    [
+     300.05,
+     301.44
+    ],
+    [
+     305.54,
+     307.59
+    ],
+    [
+     308.49,
+     310.19
+    ],
+    [
+     314.29,
+     317.83
+    ],
+    [
+     318.73,
+     321.23
+    ],
+    [
+     325.33,
+     328.21
+    ]
+   ]
+  }
+ }
+}

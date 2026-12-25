@@ -32,7 +32,7 @@
 ### Task 1: Nội dung và audio
 **Files:** `content/lessons/01.txt`…`10.txt`, `tools/build_lessons.py`, ra `public/audio/NN/{story,now,future,phrases,qa}.mp3`, `src/data/lessons/NN.json`; test `src/data/lessons.test.ts`.
 **Produces:** `Lesson {id,title,titleVi,summaryVi,story:{en,vi}[],now:string[],future:string[],phrases:{en,vi,examples:[string,string]}[],qa:{q,a}[],audio:Record<Track,{duration:number,cues:[number,number][]}>}`. Cue `qa` xen kẽ hỏi, đáp; cue `phrases` theo bộ ba cụm, ví dụ 1, ví dụ 2.
-- [ ] Test: 10 bài; truyện 250–350 từ; 8–12 cụm; 35–45 câu hỏi; `now`/`future` cùng số câu với truyện; cue tăng dần, đủ số; khoảng hỏi→đáp ≥ 4 giây; mỗi bài < 6 MB.
+- [ ] Test: 10 bài; truyện 210–270 từ; 8–12 cụm; 35–45 câu hỏi; `now`/`future` cùng số câu với truyện; cue tăng dần, đủ số; khoảng hỏi→đáp ≥ 4 giây; mỗi bài < 6 MB.
 - [ ] Soạn bài, tạo audio, đối chiếu audio với chữ bằng máy nhận giọng nói. Test đạt. Commit.
 
 ### Task 2: Tiến độ, trình phát, tải bài
