@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { AiError, chat, checkBaseUrl, normalizeBaseUrl, transcribe, type AiSettings } from './ai'
+import { AiError, chat, checkBaseUrl, listModels, normalizeBaseUrl, transcribe, type AiSettings } from './ai'
 
 const cfg: AiSettings = { baseUrl: 'https://api.example.com/v1', apiKey: 'k', model: 'm', sttModel: 's' }
 const msgs = [{ role: 'user' as const, content: 'hi' }]
@@ -99,4 +99,29 @@ it('gửi thu âm để nhận chữ', async () => {
   expect(url).toBe('https://api.example.com/v1/audio/transcriptions')
   expect(init.body.get('model')).toBe('s')
   expect((init.body.get('file') as File).name).toBe('speech.mp4')
+})
+
+describe('danh sách model', () => {
+  it('gọi GET /models kèm key, sắp xếp, bỏ trùng', async () => {
+    fetchMock.mockResolvedValue(Response.json({ data: [{ id: 'b' }, { id: 'a' }, { id: 'b' }, {}] }))
+    expect(await listModels(cfg)).toEqual(['a', 'b'])
+    const [url, init] = fetchMock.mock.calls[0]
+    expect(url).toBe('https://api.example.com/v1/models')
+    expect(init.method).toBe('GET')
+    expect(init.headers.Authorization).toBe('Bearer k')
+  })
+  it('đọc được các kiểu trả về khác', async () => {
+    fetchMock.mockResolvedValue(Response.json({ models: [{ name: 'llama' }] }))
+    expect(await listModels(cfg)).toEqual(['llama'])
+    fetchMock.mockResolvedValue(Response.json(['x', 'y']))
+    expect(await listModels(cfg)).toEqual(['x', 'y'])
+  })
+  it('báo lỗi khi sai key, không phải JSON, hoặc trống', async () => {
+    fetchMock.mockResolvedValue(new Response('', { status: 401 }))
+    await expect(listModels(cfg)).rejects.toMatchObject({ kind: 'auth' })
+    fetchMock.mockResolvedValue(new Response('<html>'))
+    await expect(listModels(cfg)).rejects.toMatchObject({ kind: 'address' })
+    fetchMock.mockResolvedValue(Response.json({ data: [] }))
+    await expect(listModels(cfg)).rejects.toMatchObject({ kind: 'empty' })
+  })
 })

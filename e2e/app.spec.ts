@@ -75,6 +75,7 @@ test('hỏi đáp: tới lượt mình, chế độ chờ dừng đến khi bấ
 })
 
 test('chế độ chờ vẫn được tích xong phần hỏi đáp', async ({ page }) => {
+  test.setTimeout(100_000)
   await page.goto('/#/bai/01/hoi-dap')
   await page.evaluate(() => {
     const d = Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype, 'playbackRate')!
@@ -84,12 +85,12 @@ test('chế độ chờ vẫn được tích xong phần hỏi đáp', async ({ 
   await page.getByRole('button', { name: 'Chờ tôi đáp' }).click()
   await page.getByRole('button', { name: 'Phát', exact: true }).click()
   const next = page.getByRole('button', { name: 'Đáp rồi, nghe đáp án' })
-  const done = page.getByText('Xong phần: Hỏi đáp nhanh')
-  for (let i = 0; i < 38 && !(await done.isVisible()); i++) {
-    await expect(next.or(done).first()).toBeVisible()
-    if (await next.isVisible()) await next.click()
-  }
-  await expect(done).toBeVisible()
+  // Thông báo "Xong phần" tự tắt, nên xem tiến độ đã lưu.
+  const done = () => page.evaluate(() => Boolean(JSON.parse(localStorage.getItem('progress') ?? '{}').done?.['01']?.includes('qa')))
+  await expect(async () => {
+    if (await next.isVisible()) await next.click({ timeout: 1000 })
+    expect(await done()).toBe(true)
+  }).toPass({ timeout: 80_000, intervals: [100] })
 })
 
 test('tải bài rồi ngắt mạng: mở lại, phát và tua được; bài chưa tải thì báo', async ({ page, context }) => {
@@ -126,6 +127,7 @@ test('nhập API: báo địa chỉ sai, lưu, thử kết nối, trò chuyện,
   const bodies: any[] = []
   await page.route('https://ai.test/**', (r) => {
     if (r.request().method() === 'OPTIONS') return r.fulfill({ status: 204, headers: cors })
+    if (r.request().method() === 'GET') return r.fulfill({ status: 404, headers: cors })
     const b = r.request().postDataJSON()
     bodies.push(b)
     const last = b.messages.at(-1).content
@@ -193,4 +195,44 @@ test('cài được như ứng dụng và không tràn ngang ở máy nhỏ', as
   const m = await (await page.request.get('/manifest.webmanifest')).json()
   expect(m).toMatchObject({ display: 'standalone', start_url: './' })
   for (const i of m.icons) expect((await page.request.get(`/${i.src}`)).ok()).toBe(true)
+})
+
+test('Cài đặt tự tải danh sách model để chọn', async ({ page }) => {
+  const seen: string[] = []
+  await page.route('https://ai.test/**', (r) => {
+    if (r.request().method() === 'OPTIONS') return r.fulfill({ status: 204, headers: cors })
+    if (r.request().url().endsWith('/models')) {
+      seen.push(r.request().headers().authorization)
+      return r.fulfill({ headers: cors, json: { data: [{ id: 'gpt-b' }, { id: 'gpt-a' }, { id: 'whisper-1' }] } })
+    }
+    return r.fulfill(sse('Hello!'))
+  })
+  await page.goto('/#/cai-dat')
+  await page.getByLabel('Base URL').fill('https://ai.test/v1')
+  await page.getByLabel('API key', { exact: true }).fill('k')
+  expect(seen).toEqual([])
+  await page.getByLabel('API key', { exact: true }).blur()
+  await expect(page.getByText('Có 3 model.')).toBeVisible()
+  expect(seen.at(-1)).toBe('Bearer k')
+  await page.getByLabel('Model', { exact: true }).selectOption('gpt-b')
+  await page.getByLabel(/Model nhận giọng nói/).selectOption('whisper-1')
+  await page.getByRole('button', { name: 'Lưu và thử kết nối' }).click()
+  await expect(page.getByText(/kết nối được/)).toBeVisible()
+  await page.reload()
+  await expect(page.getByLabel('Model', { exact: true })).toHaveValue('gpt-b')
+  await expect(page.getByText('Có 3 model.')).toBeVisible()
+  const n = seen.length
+  await page.getByLabel('Base URL').fill('https://other.test/v1')
+  await page.getByLabel('Base URL').blur()
+  await page.waitForTimeout(500)
+  expect(seen).toHaveLength(n)
+})
+
+test('API không có danh sách model thì gõ tay', async ({ page }) => {
+  await useApi(page)
+  await page.route('https://ai.test/**', (r) => r.fulfill(r.request().method() === 'OPTIONS' ? { status: 204, headers: cors } : { status: 404, headers: cors }))
+  await page.goto('/#/cai-dat')
+  await expect(page.getByText(/Không lấy được danh sách/)).toBeVisible()
+  await page.getByLabel('Model', { exact: true }).fill('tay')
+  await expect(page.getByLabel('Model', { exact: true })).toHaveValue('tay')
 })

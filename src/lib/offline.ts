@@ -20,7 +20,19 @@ export async function removeLesson(id: string) {
   await Promise.all(TRACKS.map((t) => cache.delete(audioUrl(id, t), { ignoreSearch: true })))
 }
 
+let running = 0
+export const isDownloading = () => running > 0
+
 export async function downloadLesson(id: string, onProgress: (ratio: number) => void) {
+  running++
+  try {
+    await fetchLesson(id, onProgress)
+  } finally {
+    running--
+  }
+}
+
+async function fetchLesson(id: string, onProgress: (ratio: number) => void) {
   const cache = await caches.open(CACHE)
   let n = 0
   try {

@@ -107,7 +107,7 @@ Giới hạn: chuyển động không che chữ, không làm chậm thao tác, k
 |---|---|---|
 | Base URL | Có | Ví dụ `https://api.example.com/v1`; tự bỏ dấu `/` thừa |
 | API key | Không | Một số máy chủ riêng không cần |
-| Model | Có | Gõ tay |
+| Model | Có | Chọn từ danh sách lấy bằng `GET {base URL}/models`; không có thì gõ tay |
 | Model nhận giọng nói | Không | Nếu có thì thu âm gửi `/audio/transcriptions` |
 
 - Chuẩn gọi: **kiểu OpenAI**, `POST {base URL}/chat/completions`, trả chữ dần. [tự quyết]
@@ -127,6 +127,7 @@ Giới hạn: chuyển động không che chữ, không làm chậm thao tác, k
 
 - React, TypeScript, Vite, Tailwind, thành phần tự viết; web tĩnh cài được (PWA).
 - Mỗi bài là một file dữ liệu có kiểu cố định; thêm bài không phải sửa giao diện. Có kiểm tra tự động: đủ phần, đủ nghĩa Việt, mốc audio khớp.
+- Bản mới tự tải về; app tự lên bản mới khi đang ở trang Hôm nay và không làm dở việc gì.
 - Giao diện web lưu sẵn khi mở lần đầu. Audio tải theo từng bài bằng nút "Tải bài", có nút xóa. Phải tua được khi phát từ bản đã tải.
 - Tiến độ và cài đặt lưu trên máy. Bản thu âm chỉ giữ tạm, rời màn hình là xóa.
 - Một phần được tính là xong khi nghe hết ít nhất 90%, hoặc với phần nói nhại là đã thu ít nhất 5 câu. Có học xong một phần trong ngày thì tính vào chuỗi ngày, theo giờ của máy.

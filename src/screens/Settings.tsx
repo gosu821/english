@@ -1,34 +1,12 @@
-import { Eye, EyeOff, LoaderCircle } from 'lucide-react'
-import { useId, useState, type InputHTMLAttributes, type ReactNode } from 'react'
+import { Eye, EyeOff, LoaderCircle, RefreshCw } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
+import { Field } from '../components/Field'
+import { ModelField } from '../components/ModelField'
 import { InstallCard } from '../components/InstallCard'
 import { Button, IconButton, Notice, PageTitle } from '../components/ui'
-import { AiError, aiStore, chat, checkBaseUrl, emptySettings, ERROR_TEXT, isReady, normalizeBaseUrl, type AiSettings } from '../lib/ai'
+import { AiError, aiStore, chat, checkBaseUrl, emptySettings, ERROR_TEXT, isReady, listModels, normalizeBaseUrl, type AiSettings } from '../lib/ai'
 import { go } from '../lib/route'
 import { useStore } from '../lib/store'
-
-function Field({ label, hint, error, side, ...p }: InputHTMLAttributes<HTMLInputElement> & { label: string; hint?: ReactNode; error?: string; side?: ReactNode }) {
-  const id = useId()
-  return (
-    <div>
-      <label htmlFor={id} className="block font-semibold">{label}</label>
-      <div className="mt-1.5 flex items-center gap-1">
-        <input
-          id={id}
-          autoComplete="off"
-          autoCapitalize="none"
-          autoCorrect="off"
-          spellCheck={false}
-          aria-invalid={Boolean(error)}
-          aria-describedby={`${id}-h`}
-          {...p}
-          className={`min-h-12 w-full min-w-0 rounded-2xl border-2 bg-bg px-4 text-base placeholder:text-muted ${error ? 'border-bad' : 'border-line'}`}
-        />
-        {side}
-      </div>
-      <p id={`${id}-h`} className={`mt-1 text-sm ${error ? 'font-semibold text-bad' : 'text-muted'}`}>{error || hint}</p>
-    </div>
-  )
-}
 
 const URL_ERROR = {
   ok: '',
@@ -46,9 +24,54 @@ export function SettingsScreen() {
 
   const urlState = checkBaseUrl(form.baseUrl, location.protocol)
   const urlError = (form.baseUrl || tried) ? URL_ERROR[urlState] : ''
+  const [models, setModels] = useState<string[]>([])
+  const [listing, setListing] = useState(false)
+  const [listNote, setListNote] = useState('')
+  const request = useRef<AbortController | null>(null)
+
+  async function loadModels(cfg: AiSettings) {
+    request.current?.abort()
+    const ctl = (request.current = new AbortController())
+    setListNote('')
+    if (checkBaseUrl(cfg.baseUrl, location.protocol) !== 'ok') return setListing(false)
+    setListing(true)
+    try {
+      const ids = await listModels({ baseUrl: cfg.baseUrl, apiKey: cfg.apiKey.trim() }, ctl.signal)
+      if (ctl.signal.aborted) return
+      setModels(ids)
+      setListNote(`Có ${ids.length} model.`)
+    } catch (e) {
+      if (ctl.signal.aborted) return
+      const err = e instanceof AiError ? e : new AiError('other')
+      setModels([])
+      setListNote(`Không lấy được danh sách, hãy gõ tên model. ${err.kind === 'address' ? '' : ERROR_TEXT[err.kind]}`)
+    }
+    setListing(false)
+  }
+
+  // Mở Cài đặt là lấy lại danh sách, nên model mới của API tự hiện ra.
+  useEffect(() => {
+    if (saved.baseUrl) void loadModels(saved)
+    return () => request.current?.abort()
+  }, [])
+
+  // Chỉ tự gọi khi rời ô nhập, để key không bị gửi tới địa chỉ đang gõ dở.
+  // Đổi sang máy chủ khác mà chưa đổi key thì không tự gửi key cũ đi.
+  const autoLoad = () => {
+    const origin = (u: string) => URL.parse(normalizeBaseUrl(u))?.origin
+    if (saved.apiKey && form.apiKey === saved.apiKey && origin(form.baseUrl) !== origin(saved.baseUrl)) return
+    void loadModels(form)
+  }
+
   const set = (k: keyof AiSettings) => (e: { target: { value: string } }) => {
     setForm({ ...form, [k]: e.target.value })
     setResult(null)
+    if (k === 'baseUrl' || k === 'apiKey') {
+      request.current?.abort()
+      setModels([])
+      setListing(false)
+      setListNote('')
+    }
   }
 
   async function save(e: React.FormEvent) {
@@ -79,17 +102,21 @@ export function SettingsScreen() {
           <h2 className="text-xl font-bold">API cho phần nói với AI</h2>
           <p className="mt-1 text-[15px] text-muted">Dùng được với API theo kiểu OpenAI. Phần bài học không cần API.</p>
         </div>
-        <Field label="Base URL" type="url" inputMode="url" placeholder="https://api.example.com/v1" value={form.baseUrl} onChange={set('baseUrl')} error={urlError} hint="Thường kết thúc bằng /v1" />
+        <Field label="Base URL" type="url" inputMode="url" placeholder="https://api.example.com/v1" value={form.baseUrl} onChange={set('baseUrl')} onBlur={autoLoad} error={urlError} hint="Thường kết thúc bằng /v1" />
         <Field
           label="API key"
           type={show ? 'text' : 'password'}
           value={form.apiKey}
           onChange={set('apiKey')}
+          onBlur={autoLoad}
           hint="Để trống nếu máy chủ của bạn không cần key."
           side={<IconButton label={show ? 'Ẩn key' : 'Hiện key'} onClick={() => setShow(!show)}>{show ? <EyeOff /> : <Eye />}</IconButton>}
         />
-        <Field label="Model" value={form.model} onChange={set('model')} error={tried && !form.model.trim() ? 'Nhập tên model.' : ''} hint="Chép đúng tên model từ nơi cấp API." />
-        <Field label="Model nhận giọng nói (không bắt buộc)" value={form.sttModel} onChange={set('sttModel')} hint="Để trống thì dùng tính năng nhận giọng của trình duyệt." />
+        <ModelField label="Model" models={models} value={form.model} onChange={set('model')} empty="Chọn model" error={tried && !form.model.trim() ? 'Chọn hoặc nhập tên model.' : ''} hint={listNote || 'Nhập Base URL và key xong, danh sách tự hiện.'} />
+        <Button disabled={listing || urlState !== 'ok'} onClick={() => void loadModels(form)} className="!min-h-11 text-sm">
+          <RefreshCw size={18} className={listing ? 'animate-spin' : ''} /> {listing ? 'Đang lấy danh sách...' : 'Tải danh sách model'}
+        </Button>
+        <ModelField label="Model nhận giọng nói (không bắt buộc)" models={models} value={form.sttModel} onChange={set('sttModel')} empty="Dùng nhận giọng của trình duyệt" hint="Chỉ chọn model chuyển giọng thành chữ, ví dụ loại whisper." />
         <Notice>Key lưu trên máy này và chỉ gửi tới Base URL ở trên. Đừng nhập key trên máy dùng chung.</Notice>
         {result && <Notice tone={result.good ? 'good' : 'bad'}>{result.text}</Notice>}
         <div className="flex flex-wrap gap-3">
@@ -100,6 +127,9 @@ export function SettingsScreen() {
               if (!confirm('Xóa Base URL, key và model khỏi máy này?')) return
               aiStore.set(emptySettings)
               setForm(emptySettings)
+              request.current?.abort()
+              setModels([])
+              setListNote('')
               setTried(false)
               setResult(null)
             }}>Xóa API khỏi máy</Button>

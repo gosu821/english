@@ -45,12 +45,12 @@ export function checkBaseUrl(url: string, pageProtocol: string): 'ok' | 'invalid
   return u.protocol === 'http:' && pageProtocol === 'https:' && !local ? 'insecure' : 'ok'
 }
 
-async function request(cfg: AiSettings, path: string, init: { body: BodyInit; headers?: Record<string, string>; signal?: AbortSignal }) {
+async function request(cfg: AiSettings, path: string, init: { method?: 'GET' | 'POST'; body?: BodyInit; headers?: Record<string, string>; signal?: AbortSignal }) {
   const headers: Record<string, string> = { ...init.headers }
   if (cfg.apiKey) headers.Authorization = `Bearer ${cfg.apiKey}`
   let res: Response
   try {
-    res = await fetch(normalizeBaseUrl(cfg.baseUrl) + path, { method: 'POST', body: init.body, headers, signal: init.signal })
+    res = await fetch(normalizeBaseUrl(cfg.baseUrl) + path, { method: init.method ?? 'POST', body: init.body, headers, signal: init.signal })
   } catch (e) {
     if ((e as Error).name === 'AbortError') throw e
     throw new AiError('network')
@@ -142,6 +142,17 @@ export async function transcribe(cfg: AiSettings, audio: Blob, signal?: AbortSig
   const res = await request(cfg, '/audio/transcriptions', { body, signal })
   const j = await res.json().catch(() => null)
   return String(j?.text ?? '').trim()
+}
+
+/** Danh sách model mà API có (`GET {base}/models`). */
+export async function listModels(cfg: Pick<AiSettings, 'baseUrl' | 'apiKey'>, signal?: AbortSignal): Promise<string[]> {
+  const res = await request({ ...emptySettings, ...cfg }, '/models', { method: 'GET', signal })
+  const j: any = await res.json().catch(() => null)
+  const list: unknown = Array.isArray(j) ? j : (j?.data ?? j?.models)
+  if (!Array.isArray(list)) throw new AiError('address')
+  const ids = list.map((m: any) => (typeof m === 'string' ? m : (m?.id ?? m?.name))).filter((id): id is string => typeof id === 'string' && id !== '')
+  if (!ids.length) throw new AiError('empty')
+  return [...new Set(ids)].sort((a, b) => a.localeCompare(b))
 }
 
 export const emptySettings: AiSettings = { baseUrl: '', apiKey: '', model: '', sttModel: '' }

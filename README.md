@@ -3,7 +3,7 @@
 Web luyện nghe và nói tiếng Anh cho người đã có tiếng Anh cơ bản. Cài được lên điện thoại, học được khi mất mạng.
 
 - 10 bài truyện mới, giọng Mỹ. Mỗi bài học 7 ngày: nghe truyện, cụm từ, hỏi đáp nhanh, kể lại ở thì khác, nói nhại.
-- Nói chuyện với AI qua API kiểu OpenAI của riêng bạn. Nhập Base URL, key, model trong Cài đặt.
+- Nói chuyện với AI qua API kiểu OpenAI của riêng bạn. Nhập Base URL và key trong Cài đặt, rồi chọn model từ danh sách.
 - Không tài khoản, không máy chủ. Tiến độ và key chỉ nằm trên máy người học.
 
 ## Chạy

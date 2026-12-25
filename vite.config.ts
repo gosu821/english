@@ -10,8 +10,9 @@ export default defineConfig({
     react(),
     tailwindcss(),
     VitePWA({
-      registerType: 'autoUpdate',
-      injectRegister: 'script-defer',
+      // Tự đăng ký trong src/lib/register.ts, để chọn lúc tải lại cho bản mới.
+      registerType: 'prompt',
+      injectRegister: false,
       manifest: {
         name: 'Nghe Nói Mỗi Ngày',
         short_name: 'Nghe Nói',
