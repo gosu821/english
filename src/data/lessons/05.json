@@ -1,0 +1,1167 @@
+{
+ "id": "05",
+ "title": "Turn Left at the Cow",
+ "titleVi": "Rẽ trái ở chỗ con bò",
+ "summaryVi": "Tuấn đi lạc ở vùng quê và nhận được lời chỉ đường kỳ lạ.",
+ "story": [
+  {
+   "en": "Tuan was driving to his friend's wedding in the countryside.",
+   "vi": "Tuấn đang lái xe đến đám cưới của bạn ở vùng quê."
+  },
+  {
+   "en": "The wedding started at noon.",
+   "vi": "Đám cưới bắt đầu lúc mười hai giờ trưa."
+  },
+  {
+   "en": "He was wearing his best suit.",
+   "vi": "Anh mặc bộ com-lê đẹp nhất của mình."
+  },
+  {
+   "en": "Suddenly, his phone died, and the map was gone.",
+   "vi": "Đột nhiên điện thoại anh hết pin, và bản đồ biến mất."
+  },
+  {
+   "en": "Tuan was lost.",
+   "vi": "Tuấn bị lạc."
+  },
+  {
+   "en": "He drove for an hour, but every road looked the same.",
+   "vi": "Anh lái xe suốt một tiếng, nhưng con đường nào trông cũng giống nhau."
+  },
+  {
+   "en": "Finally, he saw an old farmer on a bicycle.",
+   "vi": "Cuối cùng, anh thấy một bác nông dân già đi xe đạp."
+  },
+  {
+   "en": "\"Excuse me, how do I get to the village?\" he asked.",
+   "vi": "\"Xin lỗi bác, đi đến ngôi làng bằng đường nào ạ?\" anh hỏi."
+  },
+  {
+   "en": "\"That's easy,\" said the farmer.",
+   "vi": "\"Dễ thôi,\" bác nông dân nói."
+  },
+  {
+   "en": "\"Go straight and turn left at the cow.\"",
+   "vi": "\"Đi thẳng rồi rẽ trái ở chỗ con bò.\""
+  },
+  {
+   "en": "\"At the cow?\" asked Tuan.",
+   "vi": "\"Ở chỗ con bò ạ?\" Tuấn hỏi."
+  },
+  {
+   "en": "\"Yes. She is always there. You can't miss her.\"",
+   "vi": "\"Đúng. Nó lúc nào cũng ở đó. Không nhầm được đâu.\""
+  },
+  {
+   "en": "Tuan thanked him and drove straight ahead.",
+   "vi": "Tuấn cảm ơn bác và lái thẳng về phía trước."
+  },
+  {
+   "en": "Soon he saw a brown cow by the road, so he turned left.",
+   "vi": "Chẳng mấy chốc anh thấy một con bò nâu bên đường, nên anh rẽ trái."
+  },
+  {
+   "en": "He drove and drove, but there was no village.",
+   "vi": "Anh lái mãi, lái mãi, mà chẳng thấy làng đâu."
+  },
+  {
+   "en": "He came back to the road and saw the cow again.",
+   "vi": "Anh quay lại con đường và lại thấy con bò."
+  },
+  {
+   "en": "But now the cow was in a different place!",
+   "vi": "Nhưng giờ con bò đứng ở chỗ khác!"
+  },
+  {
+   "en": "\"Oh no,\" said Tuan. \"The cow is walking!\"",
+   "vi": "\"Ôi không,\" Tuấn nói. \"Con bò đang đi bộ!\""
+  },
+  {
+   "en": "He ran out of gas right next to her.",
+   "vi": "Xe anh hết xăng ngay cạnh con bò."
+  },
+  {
+   "en": "Tuan gave up and sat down on the grass in his best suit.",
+   "vi": "Tuấn bỏ cuộc và ngồi xuống cỏ trong bộ com-lê đẹp nhất."
+  },
+  {
+   "en": "The cow looked at him and started to walk away.",
+   "vi": "Con bò nhìn anh rồi bắt đầu bước đi."
+  },
+  {
+   "en": "Tuan had no other idea, so he followed her.",
+   "vi": "Tuấn không còn cách nào khác, nên anh đi theo nó."
+  },
+  {
+   "en": "She walked up a hill and down a small road.",
+   "vi": "Nó đi lên một ngọn đồi rồi xuống một con đường nhỏ."
+  },
+  {
+   "en": "Then Tuan heard music.",
+   "vi": "Rồi Tuấn nghe thấy tiếng nhạc."
+  },
+  {
+   "en": "It was the wedding!",
+   "vi": "Đó chính là đám cưới!"
+  },
+  {
+   "en": "Everyone cheered when Tuan and the cow arrived together.",
+   "vi": "Mọi người reo hò khi Tuấn và con bò cùng đến."
+  },
+  {
+   "en": "\"You brought my cow back!\" said the bride's father.",
+   "vi": "\"Cháu đưa con bò của bác về rồi!\" bố cô dâu nói."
+  },
+  {
+   "en": "In the wedding photo, the cow is standing next to Tuan.",
+   "vi": "Trong ảnh cưới, con bò đứng ngay cạnh Tuấn."
+  }
+ ],
+ "now": [
+  "Tuan is driving to his friend's wedding in the countryside.",
+  "The wedding starts at noon.",
+  "He is wearing his best suit.",
+  "Suddenly, his phone dies, and the map is gone.",
+  "Tuan is lost.",
+  "He drives for an hour, but every road looks the same.",
+  "Finally, he sees an old farmer on a bicycle.",
+  "\"Excuse me, how do I get to the village?\" he asks.",
+  "\"That's easy,\" says the farmer.",
+  "\"Go straight and turn left at the cow.\"",
+  "\"At the cow?\" asks Tuan.",
+  "\"Yes. She is always there. You can't miss her.\"",
+  "Tuan thanks him and drives straight ahead.",
+  "Soon he sees a brown cow by the road, so he turns left.",
+  "He drives and drives, but there is no village.",
+  "He comes back to the road and sees the cow again.",
+  "But now the cow is in a different place!",
+  "\"Oh no,\" says Tuan. \"The cow is walking!\"",
+  "He runs out of gas right next to her.",
+  "Tuan gives up and sits down on the grass in his best suit.",
+  "The cow looks at him and starts to walk away.",
+  "Tuan has no other idea, so he follows her.",
+  "She walks up a hill and down a small road.",
+  "Then Tuan hears music.",
+  "It is the wedding!",
+  "Everyone cheers when Tuan and the cow arrive together.",
+  "\"You brought my cow back!\" says the bride's father.",
+  "In the wedding photo, the cow is standing next to Tuan."
+ ],
+ "future": [
+  "Next Sunday, Tuan will be driving to his friend's wedding in the countryside.",
+  "The wedding will start at noon.",
+  "He will be wearing his best suit.",
+  "Suddenly, his phone will die, and the map will be gone.",
+  "Tuan will be lost.",
+  "He will drive for an hour, but every road will look the same.",
+  "Finally, he will see an old farmer on a bicycle.",
+  "\"Excuse me, how do I get to the village?\" he will ask.",
+  "\"That's easy,\" the farmer will say.",
+  "\"Go straight and turn left at the cow.\"",
+  "\"At the cow?\" Tuan will ask.",
+  "\"Yes. She is always there. You can't miss her.\"",
+  "Tuan will thank him and drive straight ahead.",
+  "Soon he will see a brown cow by the road, so he will turn left.",
+  "He will drive and drive, but there will be no village.",
+  "He will come back to the road and see the cow again.",
+  "But then the cow will be in a different place!",
+  "\"Oh no,\" Tuan will say. \"The cow is walking!\"",
+  "He will run out of gas right next to her.",
+  "Tuan will give up and sit down on the grass in his best suit.",
+  "The cow will look at him and start to walk away.",
+  "Tuan will have no other idea, so he will follow her.",
+  "She will walk up a hill and down a small road.",
+  "Then Tuan will hear music.",
+  "It will be the wedding!",
+  "Everyone will cheer when Tuan and the cow arrive together.",
+  "\"You brought my cow back!\" the bride's father will say.",
+  "In the wedding photo, the cow will be standing next to Tuan."
+ ],
+ "phrases": [
+  {
+   "en": "in the countryside",
+   "vi": "ở vùng quê",
+   "examples": [
+    "My parents live in the countryside.",
+    "It's quiet in the countryside."
+   ]
+  },
+  {
+   "en": "be lost",
+   "vi": "bị lạc",
+   "examples": [
+    "Excuse me, I'm lost.",
+    "We were lost for two hours."
+   ]
+  },
+  {
+   "en": "look the same",
+   "vi": "trông giống nhau",
+   "examples": [
+    "These two bags look the same.",
+    "All the houses look the same."
+   ]
+  },
+  {
+   "en": "How do I get to",
+   "vi": "Đi đến ... bằng cách nào",
+   "examples": [
+    "How do I get to the station?",
+    "How do I get to your house?"
+   ]
+  },
+  {
+   "en": "go straight",
+   "vi": "đi thẳng",
+   "examples": [
+    "Go straight for five minutes.",
+    "Go straight, then turn right."
+   ]
+  },
+  {
+   "en": "turn left",
+   "vi": "rẽ trái",
+   "examples": [
+    "Turn left at the bank.",
+    "Don't turn left here."
+   ]
+  },
+  {
+   "en": "You can't miss it",
+   "vi": "không nhầm được đâu",
+   "examples": [
+    "It's a big red building. You can't miss it.",
+    "The shop is on the corner. You can't miss it."
+   ]
+  },
+  {
+   "en": "run out of",
+   "vi": "hết, cạn",
+   "examples": [
+    "We ran out of milk.",
+    "I ran out of money yesterday."
+   ]
+  },
+  {
+   "en": "give up",
+   "vi": "bỏ cuộc",
+   "examples": [
+    "Don't give up!",
+    "He gave up after ten minutes."
+   ]
+  },
+  {
+   "en": "walk away",
+   "vi": "bước đi",
+   "examples": [
+    "She walked away without a word.",
+    "Please don't walk away from me."
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Was Tuan driving to a wedding or to work?",
+   "a": "To a wedding. He was driving to a wedding."
+  },
+  {
+   "q": "Whose wedding was it?",
+   "a": "His friend's. It was his friend's wedding."
+  },
+  {
+   "q": "Was it in the city?",
+   "a": "No. It was in the countryside."
+  },
+  {
+   "q": "When did the wedding start?",
+   "a": "At noon. It started at noon."
+  },
+  {
+   "q": "What was he wearing?",
+   "a": "His best suit. He was wearing his best suit."
+  },
+  {
+   "q": "What died?",
+   "a": "His phone. His phone died."
+  },
+  {
+   "q": "Was the map gone?",
+   "a": "Yes. The map was gone."
+  },
+  {
+   "q": "Was Tuan lost?",
+   "a": "Yes. He was lost."
+  },
+  {
+   "q": "How long did he drive?",
+   "a": "An hour. He drove for an hour."
+  },
+  {
+   "q": "Did the roads look the same or different?",
+   "a": "The same. Every road looked the same."
+  },
+  {
+   "q": "Who did he see?",
+   "a": "An old farmer. He saw an old farmer."
+  },
+  {
+   "q": "Was the farmer on a bicycle or on a horse?",
+   "a": "On a bicycle. He was on a bicycle."
+  },
+  {
+   "q": "Where did Tuan want to go?",
+   "a": "To the village. He wanted to get to the village."
+  },
+  {
+   "q": "Should he turn left or turn right at the cow?",
+   "a": "Left. He should turn left at the cow."
+  },
+  {
+   "q": "Did he thank the farmer?",
+   "a": "Yes. He thanked him."
+  },
+  {
+   "q": "What color was the cow?",
+   "a": "Brown. It was a brown cow."
+  },
+  {
+   "q": "Where was the cow?",
+   "a": "By the road. The cow was by the road."
+  },
+  {
+   "q": "Did he turn left?",
+   "a": "Yes. He turned left."
+  },
+  {
+   "q": "Did he find the village?",
+   "a": "No. There was no village."
+  },
+  {
+   "q": "What did he see again?",
+   "a": "The cow. He saw the cow again."
+  },
+  {
+   "q": "Was the cow in the same place?",
+   "a": "No. It was in a different place."
+  },
+  {
+   "q": "Why was it in a different place?",
+   "a": "Because the cow was walking."
+  },
+  {
+   "q": "What did he run out of?",
+   "a": "Gas. He ran out of gas."
+  },
+  {
+   "q": "Did he keep driving or give up?",
+   "a": "He gave up. Tuan gave up."
+  },
+  {
+   "q": "Where did he sit down?",
+   "a": "On the grass. He sat down on the grass."
+  },
+  {
+   "q": "Who started to walk away?",
+   "a": "The cow. The cow started to walk away."
+  },
+  {
+   "q": "What did Tuan do?",
+   "a": "He followed her. He followed the cow."
+  },
+  {
+   "q": "Did they walk up a hill or a mountain?",
+   "a": "A hill. They walked up a hill."
+  },
+  {
+   "q": "What did Tuan hear?",
+   "a": "Music. He heard music."
+  },
+  {
+   "q": "Where was the music from?",
+   "a": "The wedding. It was from the wedding."
+  },
+  {
+   "q": "Did everyone cheer?",
+   "a": "Yes. Everyone cheered."
+  },
+  {
+   "q": "Whose cow was it?",
+   "a": "The bride's father's. It was his cow."
+  },
+  {
+   "q": "Who is next to Tuan in the photo?",
+   "a": "The cow. The cow is standing next to him."
+  },
+  {
+   "q": "Who brought the cow back?",
+   "a": "Tuan. Tuan brought the cow back."
+  },
+  {
+   "q": "How about you? Do you get lost easily?",
+   "a": "Say your own answer. Any answer is good!"
+  }
+ ],
+ "audio": {
+  "story": {
+   "duration": 84.22,
+   "cues": [
+    [
+     0.4,
+     3.81
+    ],
+    [
+     4.36,
+     5.9
+    ],
+    [
+     6.45,
+     8.07
+    ],
+    [
+     8.62,
+     11.5
+    ],
+    [
+     12.05,
+     13.27
+    ],
+    [
+     13.82,
+     16.87
+    ],
+    [
+     17.42,
+     20.13
+    ],
+    [
+     20.68,
+     23.86
+    ],
+    [
+     24.41,
+     26.24
+    ],
+    [
+     26.79,
+     28.9
+    ],
+    [
+     29.45,
+     31.31
+    ],
+    [
+     31.86,
+     34.31
+    ],
+    [
+     34.86,
+     37.17
+    ],
+    [
+     37.72,
+     41.11
+    ],
+    [
+     41.66,
+     44.22
+    ],
+    [
+     44.77,
+     47.35
+    ],
+    [
+     47.9,
+     50.1
+    ],
+    [
+     50.65,
+     53.44
+    ],
+    [
+     53.99,
+     56.02
+    ],
+    [
+     56.57,
+     59.77
+    ],
+    [
+     60.32,
+     63.01
+    ],
+    [
+     63.56,
+     66.16
+    ],
+    [
+     66.71,
+     69.1
+    ],
+    [
+     69.65,
+     71.16
+    ],
+    [
+     71.71,
+     72.84
+    ],
+    [
+     73.39,
+     76.53
+    ],
+    [
+     77.08,
+     79.87
+    ],
+    [
+     80.42,
+     83.67
+    ]
+   ]
+  },
+  "now": {
+   "duration": 85.62,
+   "cues": [
+    [
+     0.4,
+     3.83
+    ],
+    [
+     4.38,
+     5.94
+    ],
+    [
+     6.49,
+     8.09
+    ],
+    [
+     8.64,
+     11.61
+    ],
+    [
+     12.16,
+     13.37
+    ],
+    [
+     13.92,
+     17.12
+    ],
+    [
+     17.67,
+     20.57
+    ],
+    [
+     21.12,
+     24.3
+    ],
+    [
+     24.85,
+     26.77
+    ],
+    [
+     27.32,
+     29.44
+    ],
+    [
+     29.99,
+     31.86
+    ],
+    [
+     32.41,
+     34.87
+    ],
+    [
+     35.42,
+     37.81
+    ],
+    [
+     38.36,
+     41.83
+    ],
+    [
+     42.38,
+     45.09
+    ],
+    [
+     45.64,
+     48.46
+    ],
+    [
+     49.01,
+     51.23
+    ],
+    [
+     51.78,
+     54.55
+    ],
+    [
+     55.1,
+     57.19
+    ],
+    [
+     57.74,
+     60.96
+    ],
+    [
+     61.51,
+     64.01
+    ],
+    [
+     64.56,
+     67.2
+    ],
+    [
+     67.75,
+     70.25
+    ],
+    [
+     70.8,
+     72.38
+    ],
+    [
+     72.93,
+     74.04
+    ],
+    [
+     74.59,
+     77.87
+    ],
+    [
+     78.42,
+     81.28
+    ],
+    [
+     81.83,
+     85.07
+    ]
+   ]
+  },
+  "future": {
+   "duration": 89.17,
+   "cues": [
+    [
+     0.4,
+     4.77
+    ],
+    [
+     5.32,
+     6.94
+    ],
+    [
+     7.49,
+     9.18
+    ],
+    [
+     9.73,
+     12.78
+    ],
+    [
+     13.33,
+     14.63
+    ],
+    [
+     15.18,
+     18.57
+    ],
+    [
+     19.12,
+     22.0
+    ],
+    [
+     22.55,
+     25.82
+    ],
+    [
+     26.37,
+     28.42
+    ],
+    [
+     28.97,
+     31.08
+    ],
+    [
+     31.63,
+     33.51
+    ],
+    [
+     34.06,
+     36.51
+    ],
+    [
+     37.06,
+     39.53
+    ],
+    [
+     40.08,
+     43.75
+    ],
+    [
+     44.3,
+     47.4
+    ],
+    [
+     47.95,
+     50.7
+    ],
+    [
+     51.25,
+     53.42
+    ],
+    [
+     53.97,
+     56.98
+    ],
+    [
+     57.53,
+     59.75
+    ],
+    [
+     60.3,
+     63.56
+    ],
+    [
+     64.11,
+     66.72
+    ],
+    [
+     67.27,
+     70.25
+    ],
+    [
+     70.8,
+     73.3
+    ],
+    [
+     73.85,
+     75.51
+    ],
+    [
+     76.06,
+     77.32
+    ],
+    [
+     77.87,
+     81.18
+    ],
+    [
+     81.73,
+     84.74
+    ],
+    [
+     85.29,
+     88.62
+    ]
+   ]
+  },
+  "phrases": {
+   "duration": 125.21,
+   "cues": [
+    [
+     0.4,
+     1.68
+    ],
+    [
+     3.96,
+     6.14
+    ],
+    [
+     9.31,
+     11.0
+    ],
+    [
+     13.68,
+     14.66
+    ],
+    [
+     16.65,
+     18.39
+    ],
+    [
+     21.14,
+     22.77
+    ],
+    [
+     25.39,
+     26.52
+    ],
+    [
+     28.65,
+     30.82
+    ],
+    [
+     34.0,
+     35.73
+    ],
+    [
+     38.46,
+     39.78
+    ],
+    [
+     42.1,
+     44.0
+    ],
+    [
+     46.9,
+     48.39
+    ],
+    [
+     50.89,
+     51.91
+    ],
+    [
+     53.93,
+     55.83
+    ],
+    [
+     58.73,
+     60.44
+    ],
+    [
+     63.14,
+     64.21
+    ],
+    [
+     66.28,
+     67.88
+    ],
+    [
+     70.48,
+     71.8
+    ],
+    [
+     74.12,
+     75.27
+    ],
+    [
+     77.43,
+     80.35
+    ],
+    [
+     84.27,
+     86.77
+    ],
+    [
+     90.26,
+     91.27
+    ],
+    [
+     93.27,
+     94.98
+    ],
+    [
+     97.68,
+     99.5
+    ],
+    [
+     102.31,
+     103.23
+    ],
+    [
+     105.14,
+     106.3
+    ],
+    [
+     108.45,
+     110.15
+    ],
+    [
+     112.86,
+     113.93
+    ],
+    [
+     115.99,
+     117.89
+    ],
+    [
+     120.79,
+     122.5
+    ]
+   ]
+  },
+  "qa": {
+   "duration": 304.29,
+   "cues": [
+    [
+     0.4,
+     2.83
+    ],
+    [
+     6.93,
+     9.53
+    ],
+    [
+     10.43,
+     11.74
+    ],
+    [
+     15.84,
+     18.31
+    ],
+    [
+     19.21,
+     20.36
+    ],
+    [
+     24.46,
+     26.34
+    ],
+    [
+     27.24,
+     28.69
+    ],
+    [
+     32.79,
+     34.99
+    ],
+    [
+     35.89,
+     36.95
+    ],
+    [
+     41.05,
+     43.81
+    ],
+    [
+     44.71,
+     45.6
+    ],
+    [
+     49.7,
+     51.6
+    ],
+    [
+     52.5,
+     53.59
+    ],
+    [
+     57.69,
+     59.35
+    ],
+    [
+     60.25,
+     61.43
+    ],
+    [
+     65.53,
+     66.93
+    ],
+    [
+     67.83,
+     69.26
+    ],
+    [
+     73.36,
+     75.71
+    ],
+    [
+     76.61,
+     78.68
+    ],
+    [
+     82.78,
+     85.23
+    ],
+    [
+     86.13,
+     87.24
+    ],
+    [
+     91.34,
+     94.16
+    ],
+    [
+     95.06,
+     97.68
+    ],
+    [
+     101.78,
+     104.51
+    ],
+    [
+     105.41,
+     106.84
+    ],
+    [
+     110.94,
+     113.61
+    ],
+    [
+     114.51,
+     116.92
+    ],
+    [
+     121.02,
+     123.26
+    ],
+    [
+     124.16,
+     125.5
+    ],
+    [
+     129.6,
+     130.99
+    ],
+    [
+     131.89,
+     133.26
+    ],
+    [
+     137.36,
+     139.19
+    ],
+    [
+     140.09,
+     141.16
+    ],
+    [
+     145.26,
+     147.8
+    ],
+    [
+     148.7,
+     149.89
+    ],
+    [
+     153.99,
+     155.48
+    ],
+    [
+     156.38,
+     157.69
+    ],
+    [
+     161.79,
+     163.43
+    ],
+    [
+     164.33,
+     165.59
+    ],
+    [
+     169.69,
+     171.95
+    ],
+    [
+     172.85,
+     174.55
+    ],
+    [
+     178.65,
+     180.47
+    ],
+    [
+     181.37,
+     183.1
+    ],
+    [
+     187.2,
+     188.99
+    ],
+    [
+     189.89,
+     191.19
+    ],
+    [
+     195.29,
+     197.12
+    ],
+    [
+     198.02,
+     199.79
+    ],
+    [
+     203.89,
+     205.99
+    ],
+    [
+     206.89,
+     208.19
+    ],
+    [
+     212.29,
+     215.02
+    ],
+    [
+     215.92,
+     217.37
+    ],
+    [
+     221.47,
+     224.33
+    ],
+    [
+     225.23,
+     226.4
+    ],
+    [
+     230.5,
+     233.08
+    ],
+    [
+     233.98,
+     236.03
+    ],
+    [
+     240.13,
+     241.99
+    ],
+    [
+     242.89,
+     244.06
+    ],
+    [
+     248.16,
+     249.95
+    ],
+    [
+     250.85,
+     252.24
+    ],
+    [
+     256.34,
+     258.39
+    ],
+    [
+     259.29,
+     260.48
+    ],
+    [
+     264.58,
+     266.12
+    ],
+    [
+     267.02,
+     268.15
+    ],
+    [
+     272.25,
+     274.81
+    ],
+    [
+     275.71,
+     277.56
+    ],
+    [
+     281.66,
+     284.59
+    ],
+    [
+     285.49,
+     286.81
+    ],
+    [
+     290.91,
+     293.19
+    ],
+    [
+     294.09,
+     296.42
+    ],
+    [
+     300.52,
+     303.4
+    ]
+   ]
+  }
+ }
+}

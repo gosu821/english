@@ -1,0 +1,1161 @@
+{
+ "id": "06",
+ "title": "The Bag at the Airport",
+ "titleVi": "Chiếc vali ở sân bay",
+ "summaryVi": "Mai lấy nhầm vali, và bên trong toàn là vịt cao su.",
+ "story": [
+  {
+   "en": "Mai flew to Chicago for an important business meeting.",
+   "vi": "Mai bay đến Chicago dự một cuộc họp công việc quan trọng."
+  },
+  {
+   "en": "She was tired after a long flight.",
+   "vi": "Cô mệt sau chuyến bay dài."
+  },
+  {
+   "en": "She picked up her black suitcase and went straight to the hotel.",
+   "vi": "Cô lấy chiếc vali đen và đi thẳng đến khách sạn."
+  },
+  {
+   "en": "In her room, she opened the suitcase.",
+   "vi": "Vào phòng, cô mở vali ra."
+  },
+  {
+   "en": "Her clothes were not there.",
+   "vi": "Quần áo của cô không có trong đó."
+  },
+  {
+   "en": "The suitcase was full of yellow rubber ducks!",
+   "vi": "Chiếc vali đầy vịt cao su màu vàng!"
+  },
+  {
+   "en": "\"This isn't mine,\" she said.",
+   "vi": "\"Đây không phải của mình,\" cô nói."
+  },
+  {
+   "en": "She called the airport, but nobody picked up.",
+   "vi": "Cô gọi cho sân bay, nhưng không ai nghe máy."
+  },
+  {
+   "en": "Her meeting was in one hour, and her notes were in the other bag.",
+   "vi": "Một tiếng nữa là họp, mà ghi chú của cô lại nằm trong vali kia."
+  },
+  {
+   "en": "Mai had to calm down and think.",
+   "vi": "Mai phải bình tĩnh lại và suy nghĩ."
+  },
+  {
+   "en": "She put ten ducks in a paper bag and went to the meeting.",
+   "vi": "Cô bỏ mười con vịt vào túi giấy rồi đến cuộc họp."
+  },
+  {
+   "en": "Five serious people were sitting at a long table.",
+   "vi": "Năm người nghiêm nghị đang ngồi quanh một chiếc bàn dài."
+  },
+  {
+   "en": "Mai put one duck in front of each person.",
+   "vi": "Mai đặt trước mặt mỗi người một con vịt."
+  },
+  {
+   "en": "They looked confused.",
+   "vi": "Họ trông bối rối."
+  },
+  {
+   "en": "\"Today I lost my suitcase,\" Mai said.",
+   "vi": "\"Hôm nay tôi mất vali,\" Mai nói."
+  },
+  {
+   "en": "\"I don't have my notes, so I will just talk to you.\"",
+   "vi": "\"Tôi không có ghi chú, nên tôi sẽ chỉ nói chuyện với quý vị.\""
+  },
+  {
+   "en": "She spoke from the heart, and she didn't read anything.",
+   "vi": "Cô nói từ trái tim, và không đọc gì cả."
+  },
+  {
+   "en": "People asked questions, and she answered them one by one.",
+   "vi": "Mọi người đặt câu hỏi, và cô trả lời từng câu một."
+  },
+  {
+   "en": "By the end, everyone was smiling.",
+   "vi": "Đến cuối buổi, ai cũng mỉm cười."
+  },
+  {
+   "en": "They said yes to her idea!",
+   "vi": "Họ đồng ý với ý tưởng của cô!"
+  },
+  {
+   "en": "That evening, her phone rang.",
+   "vi": "Tối hôm đó, điện thoại cô reo."
+  },
+  {
+   "en": "\"Hello, I think you have my ducks,\" said a man.",
+   "vi": "\"Xin chào, tôi nghĩ cô đang giữ lũ vịt của tôi,\" một người đàn ông nói."
+  },
+  {
+   "en": "They met at a coffee shop to exchange the bags.",
+   "vi": "Họ gặp nhau ở quán cà phê để đổi vali."
+  },
+  {
+   "en": "The man was a clown, and he worked at a children's hospital.",
+   "vi": "Người đàn ông là một chú hề, và anh làm việc ở bệnh viện nhi."
+  },
+  {
+   "en": "\"I'm sorry, I used ten of your ducks,\" said Mai.",
+   "vi": "\"Xin lỗi, tôi đã dùng mười con vịt của anh,\" Mai nói."
+  },
+  {
+   "en": "\"That's okay,\" he said. \"I wore your red shoes.\"",
+   "vi": "\"Không sao,\" anh nói. \"Tôi cũng đi đôi giày đỏ của cô rồi.\""
+  },
+  {
+   "en": "Now Mai takes a duck to every meeting for good luck.",
+   "vi": "Giờ Mai mang theo một con vịt đến mọi cuộc họp để lấy may."
+  }
+ ],
+ "now": [
+  "Mai flies to Chicago for an important business meeting.",
+  "She is tired after a long flight.",
+  "She picks up her black suitcase and goes straight to the hotel.",
+  "In her room, she opens the suitcase.",
+  "Her clothes are not there.",
+  "The suitcase is full of yellow rubber ducks!",
+  "\"This isn't mine,\" she says.",
+  "She calls the airport, but nobody picks up.",
+  "Her meeting is in one hour, and her notes are in the other bag.",
+  "Mai has to calm down and think.",
+  "She puts ten ducks in a paper bag and goes to the meeting.",
+  "Five serious people are sitting at a long table.",
+  "Mai puts one duck in front of each person.",
+  "They look confused.",
+  "\"Today I lost my suitcase,\" Mai says.",
+  "\"I don't have my notes, so I will just talk to you.\"",
+  "She speaks from the heart, and she doesn't read anything.",
+  "People ask questions, and she answers them one by one.",
+  "By the end, everyone is smiling.",
+  "They say yes to her idea!",
+  "In the evening, her phone rings.",
+  "\"Hello, I think you have my ducks,\" says a man.",
+  "They meet at a coffee shop to exchange the bags.",
+  "The man is a clown, and he works at a children's hospital.",
+  "\"I'm sorry, I used ten of your ducks,\" says Mai.",
+  "\"That's okay,\" he says. \"I wore your red shoes.\"",
+  "Now Mai takes a duck to every meeting for good luck."
+ ],
+ "future": [
+  "Next month, Mai will fly to Chicago for an important business meeting.",
+  "She will be tired after a long flight.",
+  "She will pick up her black suitcase and go straight to the hotel.",
+  "In her room, she will open the suitcase.",
+  "Her clothes won't be there.",
+  "The suitcase will be full of yellow rubber ducks!",
+  "\"This isn't mine,\" she will say.",
+  "She will call the airport, but nobody will pick up.",
+  "Her meeting will be in one hour, and her notes will be in the other bag.",
+  "Mai will have to calm down and think.",
+  "She will put ten ducks in a paper bag and go to the meeting.",
+  "Five serious people will be sitting at a long table.",
+  "Mai will put one duck in front of each person.",
+  "They will look confused.",
+  "\"Today I lost my suitcase,\" Mai will say.",
+  "\"I don't have my notes, so I will just talk to you.\"",
+  "She will speak from the heart, and she won't read anything.",
+  "People will ask questions, and she will answer them one by one.",
+  "By the end, everyone will be smiling.",
+  "They will say yes to her idea!",
+  "That evening, her phone will ring.",
+  "\"Hello, I think you have my ducks,\" a man will say.",
+  "They will meet at a coffee shop to exchange the bags.",
+  "The man will be a clown, and he will work at a children's hospital.",
+  "\"I'm sorry, I used ten of your ducks,\" Mai will say.",
+  "\"That's okay,\" he will say. \"I wore your red shoes.\"",
+  "After that, Mai will take a duck to every meeting for good luck."
+ ],
+ "phrases": [
+  {
+   "en": "go straight to",
+   "vi": "đi thẳng đến",
+   "examples": [
+    "I went straight to bed.",
+    "Let's go straight to the hotel."
+   ]
+  },
+  {
+   "en": "be full of",
+   "vi": "đầy",
+   "examples": [
+    "The room was full of people.",
+    "My bag is full of books."
+   ]
+  },
+  {
+   "en": "pick up (the phone)",
+   "vi": "nghe máy",
+   "examples": [
+    "I called you, but you didn't pick up.",
+    "Please pick up the phone!"
+   ]
+  },
+  {
+   "en": "calm down",
+   "vi": "bình tĩnh lại",
+   "examples": [
+    "Calm down and tell me everything.",
+    "It took me an hour to calm down."
+   ]
+  },
+  {
+   "en": "look confused",
+   "vi": "trông bối rối",
+   "examples": [
+    "You look confused. Any questions?",
+    "The students looked confused."
+   ]
+  },
+  {
+   "en": "from the heart",
+   "vi": "từ trái tim",
+   "examples": [
+    "He spoke from the heart.",
+    "This letter is from the heart."
+   ]
+  },
+  {
+   "en": "one by one",
+   "vi": "từng cái một",
+   "examples": [
+    "They came in one by one.",
+    "She opened the boxes one by one."
+   ]
+  },
+  {
+   "en": "by the end",
+   "vi": "đến cuối",
+   "examples": [
+    "By the end, I was very tired.",
+    "By the end of the day, it was done."
+   ]
+  },
+  {
+   "en": "say yes to",
+   "vi": "đồng ý với",
+   "examples": [
+    "My boss said yes to my plan.",
+    "She said yes to the job."
+   ]
+  },
+  {
+   "en": "for good luck",
+   "vi": "để lấy may",
+   "examples": [
+    "He wears a red hat for good luck.",
+    "Take this coin for good luck."
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Did Mai fly to New York or Chicago?",
+   "a": "Chicago. She flew to Chicago."
+  },
+  {
+   "q": "Why did she go there?",
+   "a": "For a meeting. She went for an important business meeting."
+  },
+  {
+   "q": "Was she tired?",
+   "a": "Yes. She was tired after a long flight."
+  },
+  {
+   "q": "What color was the suitcase?",
+   "a": "Black. It was a black suitcase."
+  },
+  {
+   "q": "Did she go to a restaurant first?",
+   "a": "No. She went straight to the hotel."
+  },
+  {
+   "q": "Where did she open the suitcase?",
+   "a": "In her room. She opened it in her room."
+  },
+  {
+   "q": "Were her clothes there?",
+   "a": "No. Her clothes were not there."
+  },
+  {
+   "q": "What was the suitcase full of?",
+   "a": "Rubber ducks. It was full of rubber ducks."
+  },
+  {
+   "q": "What color were the ducks?",
+   "a": "Yellow. They were yellow."
+  },
+  {
+   "q": "Was it her suitcase?",
+   "a": "No. It wasn't hers."
+  },
+  {
+   "q": "Who did she call?",
+   "a": "The airport. She called the airport."
+  },
+  {
+   "q": "Did anyone pick up?",
+   "a": "No. Nobody picked up."
+  },
+  {
+   "q": "When was her meeting?",
+   "a": "In one hour. It was in one hour."
+  },
+  {
+   "q": "Where were her notes?",
+   "a": "In the other bag. They were in the other bag."
+  },
+  {
+   "q": "Did she have to run away or calm down?",
+   "a": "Calm down. She had to calm down."
+  },
+  {
+   "q": "How many ducks did she take?",
+   "a": "Ten. She took ten ducks."
+  },
+  {
+   "q": "Did she put them in a box or a paper bag?",
+   "a": "A paper bag. She put them in a paper bag."
+  },
+  {
+   "q": "How many people were at the table?",
+   "a": "Five. Five people were at the table."
+  },
+  {
+   "q": "Were they funny or serious?",
+   "a": "Serious. They were serious people."
+  },
+  {
+   "q": "What did she put in front of each person?",
+   "a": "A duck. She put one duck in front of each person."
+  },
+  {
+   "q": "How did they look?",
+   "a": "Confused. They looked confused."
+  },
+  {
+   "q": "Did Mai read her notes?",
+   "a": "No. She didn't read anything."
+  },
+  {
+   "q": "How did she speak?",
+   "a": "From the heart. She spoke from the heart."
+  },
+  {
+   "q": "What did people ask?",
+   "a": "Questions. They asked questions."
+  },
+  {
+   "q": "Did she answer them one by one?",
+   "a": "Yes. She answered them one by one."
+  },
+  {
+   "q": "Did they say yes or no to her idea?",
+   "a": "Yes. They said yes to her idea."
+  },
+  {
+   "q": "What did the man on the phone want?",
+   "a": "His ducks. He wanted his ducks."
+  },
+  {
+   "q": "Where did they meet?",
+   "a": "At a coffee shop. They met at a coffee shop."
+  },
+  {
+   "q": "Was the man a doctor?",
+   "a": "No. He was a clown."
+  },
+  {
+   "q": "Where did he work?",
+   "a": "At a children's hospital. He worked at a children's hospital."
+  },
+  {
+   "q": "What did Mai say sorry for?",
+   "a": "The ducks. She used ten of his ducks."
+  },
+  {
+   "q": "What did the man wear?",
+   "a": "Her red shoes. He wore her red shoes."
+  },
+  {
+   "q": "Did they exchange the bags?",
+   "a": "Yes. They exchanged the bags."
+  },
+  {
+   "q": "What does Mai take to every meeting now?",
+   "a": "A duck. She takes a duck to every meeting."
+  },
+  {
+   "q": "Why does she take a duck?",
+   "a": "For good luck. She takes it for good luck."
+  },
+  {
+   "q": "How about you? Do you have something for good luck?",
+   "a": "Say your own answer. Any answer is good!"
+  }
+ ],
+ "audio": {
+  "story": {
+   "duration": 92.71,
+   "cues": [
+    [
+     0.4,
+     3.9
+    ],
+    [
+     4.45,
+     6.92
+    ],
+    [
+     7.47,
+     11.21
+    ],
+    [
+     11.76,
+     14.1
+    ],
+    [
+     14.65,
+     16.47
+    ],
+    [
+     17.02,
+     19.79
+    ],
+    [
+     20.34,
+     22.32
+    ],
+    [
+     22.87,
+     25.71
+    ],
+    [
+     26.26,
+     30.25
+    ],
+    [
+     30.8,
+     32.96
+    ],
+    [
+     33.51,
+     37.24
+    ],
+    [
+     37.79,
+     40.8
+    ],
+    [
+     41.35,
+     43.89
+    ],
+    [
+     44.44,
+     45.91
+    ],
+    [
+     46.46,
+     49.29
+    ],
+    [
+     49.84,
+     53.26
+    ],
+    [
+     53.81,
+     56.94
+    ],
+    [
+     57.49,
+     61.38
+    ],
+    [
+     61.93,
+     64.25
+    ],
+    [
+     64.8,
+     66.7
+    ],
+    [
+     67.25,
+     69.09
+    ],
+    [
+     69.64,
+     72.64
+    ],
+    [
+     73.19,
+     76.33
+    ],
+    [
+     76.88,
+     80.76
+    ],
+    [
+     81.31,
+     84.55
+    ],
+    [
+     85.1,
+     88.39
+    ],
+    [
+     88.94,
+     92.16
+    ]
+   ]
+  },
+  "now": {
+   "duration": 93.69,
+   "cues": [
+    [
+     0.4,
+     4.13
+    ],
+    [
+     4.68,
+     7.12
+    ],
+    [
+     7.67,
+     11.46
+    ],
+    [
+     12.01,
+     14.47
+    ],
+    [
+     15.02,
+     16.81
+    ],
+    [
+     17.36,
+     20.13
+    ],
+    [
+     20.68,
+     22.62
+    ],
+    [
+     23.17,
+     26.03
+    ],
+    [
+     26.58,
+     30.51
+    ],
+    [
+     31.06,
+     33.23
+    ],
+    [
+     33.78,
+     37.73
+    ],
+    [
+     38.28,
+     41.48
+    ],
+    [
+     42.03,
+     44.61
+    ],
+    [
+     45.16,
+     46.63
+    ],
+    [
+     47.18,
+     50.04
+    ],
+    [
+     50.59,
+     54.0
+    ],
+    [
+     54.55,
+     57.82
+    ],
+    [
+     58.37,
+     62.17
+    ],
+    [
+     62.72,
+     65.0
+    ],
+    [
+     65.55,
+     67.45
+    ],
+    [
+     68.0,
+     70.02
+    ],
+    [
+     70.57,
+     73.58
+    ],
+    [
+     74.13,
+     77.29
+    ],
+    [
+     77.84,
+     81.74
+    ],
+    [
+     82.29,
+     85.47
+    ],
+    [
+     86.02,
+     89.37
+    ],
+    [
+     89.92,
+     93.14
+    ]
+   ]
+  },
+  "future": {
+   "duration": 99.15,
+   "cues": [
+    [
+     0.4,
+     4.88
+    ],
+    [
+     5.43,
+     8.1
+    ],
+    [
+     8.65,
+     12.66
+    ],
+    [
+     13.21,
+     15.85
+    ],
+    [
+     16.4,
+     18.09
+    ],
+    [
+     18.64,
+     21.56
+    ],
+    [
+     22.11,
+     24.27
+    ],
+    [
+     24.82,
+     28.02
+    ],
+    [
+     28.57,
+     32.94
+    ],
+    [
+     33.49,
+     35.77
+    ],
+    [
+     36.32,
+     40.18
+    ],
+    [
+     40.73,
+     44.15
+    ],
+    [
+     44.7,
+     47.36
+    ],
+    [
+     47.91,
+     49.49
+    ],
+    [
+     50.04,
+     53.18
+    ],
+    [
+     53.73,
+     57.14
+    ],
+    [
+     57.69,
+     61.04
+    ],
+    [
+     61.59,
+     65.81
+    ],
+    [
+     66.36,
+     68.82
+    ],
+    [
+     69.37,
+     71.37
+    ],
+    [
+     71.92,
+     73.86
+    ],
+    [
+     74.41,
+     77.78
+    ],
+    [
+     78.33,
+     81.64
+    ],
+    [
+     82.19,
+     86.33
+    ],
+    [
+     86.88,
+     90.23
+    ],
+    [
+     90.78,
+     94.3
+    ],
+    [
+     94.85,
+     98.6
+    ]
+   ]
+  },
+  "phrases": {
+   "duration": 129.51,
+   "cues": [
+    [
+     0.4,
+     1.77
+    ],
+    [
+     4.13,
+     5.58
+    ],
+    [
+     8.03,
+     10.04
+    ],
+    [
+     13.04,
+     14.17
+    ],
+    [
+     16.3,
+     17.8
+    ],
+    [
+     20.29,
+     22.04
+    ],
+    [
+     24.79,
+     25.73
+    ],
+    [
+     27.67,
+     29.67
+    ],
+    [
+     32.68,
+     34.38
+    ],
+    [
+     37.09,
+     38.41
+    ],
+    [
+     40.74,
+     42.57
+    ],
+    [
+     45.41,
+     47.69
+    ],
+    [
+     50.97,
+     52.34
+    ],
+    [
+     54.7,
+     56.86
+    ],
+    [
+     60.01,
+     61.97
+    ],
+    [
+     64.94,
+     66.26
+    ],
+    [
+     68.58,
+     69.99
+    ],
+    [
+     72.4,
+     74.34
+    ],
+    [
+     77.28,
+     78.58
+    ],
+    [
+     80.88,
+     82.5
+    ],
+    [
+     85.13,
+     87.24
+    ],
+    [
+     90.35,
+     91.25
+    ],
+    [
+     93.14,
+     95.19
+    ],
+    [
+     98.24,
+     100.33
+    ],
+    [
+     103.42,
+     104.66
+    ],
+    [
+     106.89,
+     108.69
+    ],
+    [
+     111.48,
+     113.23
+    ],
+    [
+     115.98,
+     117.26
+    ],
+    [
+     119.54,
+     121.56
+    ],
+    [
+     124.59,
+     126.55
+    ]
+   ]
+  },
+  "qa": {
+   "duration": 321.97,
+   "cues": [
+    [
+     0.4,
+     3.05
+    ],
+    [
+     7.15,
+     9.28
+    ],
+    [
+     10.18,
+     11.69
+    ],
+    [
+     15.79,
+     18.89
+    ],
+    [
+     19.79,
+     21.13
+    ],
+    [
+     25.23,
+     27.53
+    ],
+    [
+     28.43,
+     30.16
+    ],
+    [
+     34.26,
+     36.1
+    ],
+    [
+     37.0,
+     39.11
+    ],
+    [
+     43.21,
+     45.17
+    ],
+    [
+     46.07,
+     48.1
+    ],
+    [
+     52.2,
+     54.57
+    ],
+    [
+     55.47,
+     56.98
+    ],
+    [
+     61.08,
+     62.92
+    ],
+    [
+     63.82,
+     65.52
+    ],
+    [
+     69.62,
+     71.97
+    ],
+    [
+     72.87,
+     74.45
+    ],
+    [
+     78.55,
+     79.91
+    ],
+    [
+     80.81,
+     82.41
+    ],
+    [
+     86.51,
+     87.81
+    ],
+    [
+     88.71,
+     90.14
+    ],
+    [
+     94.24,
+     96.21
+    ],
+    [
+     97.11,
+     98.62
+    ],
+    [
+     102.72,
+     104.32
+    ],
+    [
+     105.22,
+     106.71
+    ],
+    [
+     110.81,
+     112.95
+    ],
+    [
+     113.85,
+     115.26
+    ],
+    [
+     119.36,
+     121.6
+    ],
+    [
+     122.5,
+     125.16
+    ],
+    [
+     129.26,
+     131.33
+    ],
+    [
+     132.23,
+     134.07
+    ],
+    [
+     138.17,
+     139.79
+    ],
+    [
+     140.69,
+     143.33
+    ],
+    [
+     147.43,
+     149.93
+    ],
+    [
+     150.83,
+     152.81
+    ],
+    [
+     156.91,
+     159.13
+    ],
+    [
+     160.03,
+     161.8
+    ],
+    [
+     165.9,
+     167.91
+    ],
+    [
+     168.81,
+     171.05
+    ],
+    [
+     175.15,
+     177.81
+    ],
+    [
+     178.71,
+     180.04
+    ],
+    [
+     184.14,
+     186.06
+    ],
+    [
+     186.96,
+     188.6
+    ],
+    [
+     192.7,
+     194.36
+    ],
+    [
+     195.26,
+     196.71
+    ],
+    [
+     200.81,
+     202.99
+    ],
+    [
+     203.89,
+     205.41
+    ],
+    [
+     209.51,
+     211.45
+    ],
+    [
+     212.35,
+     214.5
+    ],
+    [
+     218.6,
+     220.67
+    ],
+    [
+     221.57,
+     224.07
+    ],
+    [
+     228.17,
+     230.15
+    ],
+    [
+     231.05,
+     233.06
+    ],
+    [
+     237.16,
+     239.01
+    ],
+    [
+     239.91,
+     241.26
+    ],
+    [
+     245.36,
+     247.85
+    ],
+    [
+     248.75,
+     250.39
+    ],
+    [
+     254.49,
+     255.82
+    ],
+    [
+     256.72,
+     258.04
+    ],
+    [
+     262.14,
+     265.57
+    ],
+    [
+     266.47,
+     268.33
+    ],
+    [
+     272.43,
+     274.48
+    ],
+    [
+     275.38,
+     276.81
+    ],
+    [
+     280.91,
+     283.21
+    ],
+    [
+     284.11,
+     286.03
+    ],
+    [
+     290.13,
+     291.99
+    ],
+    [
+     292.89,
+     295.23
+    ],
+    [
+     299.33,
+     301.62
+    ],
+    [
+     302.52,
+     304.16
+    ],
+    [
+     308.26,
+     310.67
+    ],
+    [
+     311.57,
+     314.71
+    ],
+    [
+     318.81,
+     321.07
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,1167 @@
+{
+ "id": "07",
+ "title": "The Man Who Said Yes",
+ "titleVi": "Người đàn ông luôn nói \"vâng\"",
+ "summaryVi": "Long không biết từ chối, cho đến ngày anh phải trông mười hai con chó.",
+ "story": [
+  {
+   "en": "Long was a kind man, but he had one big problem.",
+   "vi": "Long là người tốt bụng, nhưng anh có một vấn đề lớn."
+  },
+  {
+   "en": "He could never say no.",
+   "vi": "Anh không bao giờ nói \"không\" được."
+  },
+  {
+   "en": "His boss asked him to work late, and he said, \"Sure.\"",
+   "vi": "Sếp nhờ anh làm muộn, và anh nói: \"Được ạ.\""
+  },
+  {
+   "en": "His neighbor asked him to fix her roof, and he said, \"No problem.\"",
+   "vi": "Cô hàng xóm nhờ anh sửa mái nhà, và anh nói: \"Không thành vấn đề.\""
+  },
+  {
+   "en": "Every night, he came home exhausted.",
+   "vi": "Tối nào anh cũng về nhà kiệt sức."
+  },
+  {
+   "en": "His friends were worried about him.",
+   "vi": "Bạn bè lo cho anh."
+  },
+  {
+   "en": "\"You have to take care of yourself,\" they said.",
+   "vi": "\"Cậu phải chăm sóc bản thân chứ,\" họ nói."
+  },
+  {
+   "en": "Long said, \"You're right.\" But nothing changed.",
+   "vi": "Long nói: \"Các cậu nói đúng.\" Nhưng chẳng có gì thay đổi."
+  },
+  {
+   "en": "On Friday, a woman at work asked him to watch her dog.",
+   "vi": "Hôm thứ Sáu, một chị ở chỗ làm nhờ anh trông chó giúp."
+  },
+  {
+   "en": "Of course, he said yes.",
+   "vi": "Dĩ nhiên, anh đồng ý."
+  },
+  {
+   "en": "Then another person asked, and another, and another.",
+   "vi": "Rồi một người khác nhờ, rồi người nữa, rồi người nữa."
+  },
+  {
+   "en": "By Saturday morning, there were twelve dogs in his small apartment!",
+   "vi": "Đến sáng thứ Bảy, có mười hai con chó trong căn hộ nhỏ của anh!"
+  },
+  {
+   "en": "They ate his dinner, his socks, and half of his bed.",
+   "vi": "Chúng ăn bữa tối của anh, tất của anh, và nửa cái giường của anh."
+  },
+  {
+   "en": "Long took them all for a walk at the same time.",
+   "vi": "Long dắt tất cả đi dạo cùng một lúc."
+  },
+  {
+   "en": "It was a big mistake.",
+   "vi": "Đó là một sai lầm lớn."
+  },
+  {
+   "en": "A cat ran by, and twelve dogs ran after it.",
+   "vi": "Một con mèo chạy ngang qua, và mười hai con chó đuổi theo nó."
+  },
+  {
+   "en": "Long flew behind them like a kite.",
+   "vi": "Long bay phía sau chúng như một con diều."
+  },
+  {
+   "en": "He lost one shoe and landed in a lake.",
+   "vi": "Anh mất một chiếc giày và rơi xuống hồ."
+  },
+  {
+   "en": "He sat in the cold water with a fish on his head.",
+   "vi": "Anh ngồi trong làn nước lạnh với một con cá trên đầu."
+  },
+  {
+   "en": "At that moment, his phone rang.",
+   "vi": "Đúng lúc đó, điện thoại anh reo."
+  },
+  {
+   "en": "It was his boss.",
+   "vi": "Là sếp anh."
+  },
+  {
+   "en": "\"Long, can you come to work today?\"",
+   "vi": "\"Long, hôm nay cậu đi làm được không?\""
+  },
+  {
+   "en": "Long looked at the dogs, and then he looked at the fish.",
+   "vi": "Long nhìn lũ chó, rồi anh nhìn con cá."
+  },
+  {
+   "en": "\"I'm sorry,\" he said slowly, \"but I can't.\"",
+   "vi": "\"Tôi xin lỗi,\" anh nói chậm rãi, \"nhưng tôi không thể.\""
+  },
+  {
+   "en": "There was a long silence.",
+   "vi": "Một khoảng im lặng dài."
+  },
+  {
+   "en": "\"Okay, no problem,\" said his boss. \"Have a nice weekend!\"",
+   "vi": "\"Được, không sao,\" sếp nói. \"Cuối tuần vui vẻ nhé!\""
+  },
+  {
+   "en": "Long couldn't believe it. It was so easy!",
+   "vi": "Long không thể tin nổi. Dễ thế thôi sao!"
+  },
+  {
+   "en": "He lay back in the water and smiled at the sky.",
+   "vi": "Anh ngả người trong nước và mỉm cười với bầu trời."
+  }
+ ],
+ "now": [
+  "Long is a kind man, but he has one big problem.",
+  "He can never say no.",
+  "His boss asks him to work late, and he says, \"Sure.\"",
+  "His neighbor asks him to fix her roof, and he says, \"No problem.\"",
+  "Every night, he comes home exhausted.",
+  "His friends are worried about him.",
+  "\"You have to take care of yourself,\" they say.",
+  "Long says, \"You're right.\" But nothing changes.",
+  "On Friday, a woman at work asks him to watch her dog.",
+  "Of course, he says yes.",
+  "Then another person asks, and another, and another.",
+  "By Saturday morning, there are twelve dogs in his small apartment!",
+  "They eat his dinner, his socks, and half of his bed.",
+  "Long takes them all for a walk at the same time.",
+  "It is a big mistake.",
+  "A cat runs by, and twelve dogs run after it.",
+  "Long flies behind them like a kite.",
+  "He loses one shoe and lands in a lake.",
+  "He sits in the cold water with a fish on his head.",
+  "At this moment, his phone rings.",
+  "It is his boss.",
+  "\"Long, can you come to work today?\"",
+  "Long looks at the dogs, and then he looks at the fish.",
+  "\"I'm sorry,\" he says slowly, \"but I can't.\"",
+  "There is a long silence.",
+  "\"Okay, no problem,\" says his boss. \"Have a nice weekend!\"",
+  "Long can't believe it. It is so easy!",
+  "He lies back in the water and smiles at the sky."
+ ],
+ "future": [
+  "Next year, Long will be a kind man, but he will have one big problem.",
+  "He will never be able to say no.",
+  "His boss will ask him to work late, and he will say, \"Sure.\"",
+  "His neighbor will ask him to fix her roof, and he will say, \"No problem.\"",
+  "Every night, he will come home exhausted.",
+  "His friends will be worried about him.",
+  "\"You have to take care of yourself,\" they will say.",
+  "Long will say, \"You're right.\" But nothing will change.",
+  "On Friday, a woman at work will ask him to watch her dog.",
+  "Of course, he will say yes.",
+  "Then another person will ask, and another, and another.",
+  "By Saturday morning, there will be twelve dogs in his small apartment!",
+  "They will eat his dinner, his socks, and half of his bed.",
+  "Long will take them all for a walk at the same time.",
+  "It will be a big mistake.",
+  "A cat will run by, and twelve dogs will run after it.",
+  "Long will fly behind them like a kite.",
+  "He will lose one shoe and land in a lake.",
+  "He will sit in the cold water with a fish on his head.",
+  "At that moment, his phone will ring.",
+  "It will be his boss.",
+  "\"Long, can you come to work today?\"",
+  "Long will look at the dogs, and then he will look at the fish.",
+  "\"I'm sorry,\" he will say slowly, \"but I can't.\"",
+  "There will be a long silence.",
+  "\"Okay, no problem,\" his boss will say. \"Have a nice weekend!\"",
+  "Long won't believe it. It will be so easy!",
+  "He will lie back in the water and smile at the sky."
+ ],
+ "phrases": [
+  {
+   "en": "work late",
+   "vi": "làm việc muộn",
+   "examples": [
+    "I have to work late tonight.",
+    "She worked late every day last week."
+   ]
+  },
+  {
+   "en": "be exhausted",
+   "vi": "kiệt sức",
+   "examples": [
+    "I'm exhausted. I need to sleep.",
+    "He was exhausted after the trip."
+   ]
+  },
+  {
+   "en": "be worried about",
+   "vi": "lo lắng về",
+   "examples": [
+    "I'm worried about my exam.",
+    "Your mother is worried about you."
+   ]
+  },
+  {
+   "en": "take care of yourself",
+   "vi": "chăm sóc bản thân",
+   "examples": [
+    "Take care of yourself, okay?",
+    "You work too much. Take care of yourself."
+   ]
+  },
+  {
+   "en": "watch my dog",
+   "vi": "trông chó giúp tôi",
+   "examples": [
+    "Can you watch my dog this weekend?",
+    "My sister is watching my dog."
+   ]
+  },
+  {
+   "en": "of course",
+   "vi": "dĩ nhiên",
+   "examples": [
+    "Of course you can come!",
+    "Can I sit here? Of course."
+   ]
+  },
+  {
+   "en": "at the same time",
+   "vi": "cùng một lúc",
+   "examples": [
+    "They talked at the same time.",
+    "I can't cook and study at the same time."
+   ]
+  },
+  {
+   "en": "run after",
+   "vi": "đuổi theo",
+   "examples": [
+    "The dog ran after the ball.",
+    "She ran after the bus."
+   ]
+  },
+  {
+   "en": "I'm sorry, but I can't",
+   "vi": "xin lỗi, nhưng tôi không thể",
+   "examples": [
+    "I'm sorry, but I can't come tonight.",
+    "I'm sorry, but I can't help you today."
+   ]
+  },
+  {
+   "en": "I can't believe it",
+   "vi": "tôi không thể tin nổi",
+   "examples": [
+    "We won! I can't believe it!",
+    "I can't believe it's already December."
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Was Long kind or mean?",
+   "a": "Kind. He was a kind man."
+  },
+  {
+   "q": "Did he have a problem?",
+   "a": "Yes. He had one big problem."
+  },
+  {
+   "q": "What could he never say?",
+   "a": "No. He could never say no."
+  },
+  {
+   "q": "Who asked him to work late?",
+   "a": "His boss. His boss asked him to work late."
+  },
+  {
+   "q": "Did he say no to his boss?",
+   "a": "No. He said, sure."
+  },
+  {
+   "q": "What did his neighbor ask him to fix?",
+   "a": "Her roof. She asked him to fix her roof."
+  },
+  {
+   "q": "How did he feel every night?",
+   "a": "Exhausted. He was exhausted."
+  },
+  {
+   "q": "Who was worried about him?",
+   "a": "His friends. His friends were worried about him."
+  },
+  {
+   "q": "Who did he have to take care of?",
+   "a": "Himself. He had to take care of himself."
+  },
+  {
+   "q": "Did anything change?",
+   "a": "No. Nothing changed."
+  },
+  {
+   "q": "What did a woman at work ask him to watch?",
+   "a": "Her dog. She asked him to watch her dog."
+  },
+  {
+   "q": "Did he say yes or no?",
+   "a": "Yes. Of course, he said yes."
+  },
+  {
+   "q": "Did only one person ask?",
+   "a": "No. Many people asked."
+  },
+  {
+   "q": "How many dogs were in his apartment?",
+   "a": "Twelve. There were twelve dogs."
+  },
+  {
+   "q": "Was his apartment big or small?",
+   "a": "Small. It was a small apartment."
+  },
+  {
+   "q": "What did the dogs eat?",
+   "a": "His dinner, his socks, and half of his bed."
+  },
+  {
+   "q": "Did they eat his socks?",
+   "a": "Yes. They ate his socks."
+  },
+  {
+   "q": "Did he walk them one by one?",
+   "a": "No. He walked them all at the same time."
+  },
+  {
+   "q": "Was that a good idea or a mistake?",
+   "a": "A mistake. It was a big mistake."
+  },
+  {
+   "q": "What animal ran by?",
+   "a": "A cat. A cat ran by."
+  },
+  {
+   "q": "Who ran after the cat?",
+   "a": "The dogs. Twelve dogs ran after it."
+  },
+  {
+   "q": "Did Long fly like a bird or like a kite?",
+   "a": "Like a kite. He flew like a kite."
+  },
+  {
+   "q": "What did he lose?",
+   "a": "One shoe. He lost one shoe."
+  },
+  {
+   "q": "Where did he land?",
+   "a": "In a lake. He landed in a lake."
+  },
+  {
+   "q": "Was the water hot or cold?",
+   "a": "Cold. The water was cold."
+  },
+  {
+   "q": "What was on his head?",
+   "a": "A fish. A fish was on his head."
+  },
+  {
+   "q": "Who called him?",
+   "a": "His boss. His boss called him."
+  },
+  {
+   "q": "What did his boss want?",
+   "a": "He wanted Long to come to work."
+  },
+  {
+   "q": "Did Long say yes this time?",
+   "a": "No. He said, I'm sorry, but I can't."
+  },
+  {
+   "q": "Did he say it fast or slowly?",
+   "a": "Slowly. He said it slowly."
+  },
+  {
+   "q": "Was his boss angry?",
+   "a": "No. He said, okay, no problem."
+  },
+  {
+   "q": "Was it hard or easy to say no?",
+   "a": "Easy. It was so easy."
+  },
+  {
+   "q": "What did he smile at?",
+   "a": "The sky. He smiled at the sky."
+  },
+  {
+   "q": "Could Long believe it?",
+   "a": "No. He couldn't believe it."
+  },
+  {
+   "q": "How about you? Is it hard for you to say no?",
+   "a": "Say your own answer. Any answer is good!"
+  }
+ ],
+ "audio": {
+  "story": {
+   "duration": 87.82,
+   "cues": [
+    [
+     0.4,
+     3.64
+    ],
+    [
+     4.19,
+     5.56
+    ],
+    [
+     6.11,
+     9.33
+    ],
+    [
+     9.88,
+     14.02
+    ],
+    [
+     14.57,
+     16.87
+    ],
+    [
+     17.42,
+     19.19
+    ],
+    [
+     19.74,
+     22.37
+    ],
+    [
+     22.92,
+     25.78
+    ],
+    [
+     26.33,
+     29.95
+    ],
+    [
+     30.5,
+     32.0
+    ],
+    [
+     32.55,
+     35.53
+    ],
+    [
+     36.08,
+     39.88
+    ],
+    [
+     40.43,
+     43.48
+    ],
+    [
+     44.03,
+     46.48
+    ],
+    [
+     47.03,
+     48.46
+    ],
+    [
+     49.01,
+     52.08
+    ],
+    [
+     52.63,
+     54.62
+    ],
+    [
+     55.17,
+     57.62
+    ],
+    [
+     58.17,
+     60.88
+    ],
+    [
+     61.43,
+     63.44
+    ],
+    [
+     63.99,
+     65.03
+    ],
+    [
+     65.58,
+     67.54
+    ],
+    [
+     68.09,
+     70.97
+    ],
+    [
+     71.52,
+     74.4
+    ],
+    [
+     74.95,
+     76.38
+    ],
+    [
+     76.93,
+     80.88
+    ],
+    [
+     81.43,
+     83.86
+    ],
+    [
+     84.41,
+     87.27
+    ]
+   ]
+  },
+  "now": {
+   "duration": 88.14,
+   "cues": [
+    [
+     0.4,
+     3.56
+    ],
+    [
+     4.11,
+     5.49
+    ],
+    [
+     6.04,
+     9.27
+    ],
+    [
+     9.82,
+     13.85
+    ],
+    [
+     14.4,
+     16.81
+    ],
+    [
+     17.36,
+     19.09
+    ],
+    [
+     19.64,
+     22.22
+    ],
+    [
+     22.77,
+     25.8
+    ],
+    [
+     26.35,
+     29.97
+    ],
+    [
+     30.52,
+     32.0
+    ],
+    [
+     32.55,
+     35.55
+    ],
+    [
+     36.1,
+     40.01
+    ],
+    [
+     40.56,
+     43.59
+    ],
+    [
+     44.14,
+     46.7
+    ],
+    [
+     47.25,
+     48.68
+    ],
+    [
+     49.23,
+     52.32
+    ],
+    [
+     52.87,
+     55.0
+    ],
+    [
+     55.55,
+     58.07
+    ],
+    [
+     58.62,
+     61.39
+    ],
+    [
+     61.94,
+     63.99
+    ],
+    [
+     64.54,
+     65.5
+    ],
+    [
+     66.05,
+     68.01
+    ],
+    [
+     68.56,
+     71.44
+    ],
+    [
+     71.99,
+     74.85
+    ],
+    [
+     75.4,
+     76.77
+    ],
+    [
+     77.32,
+     81.26
+    ],
+    [
+     81.81,
+     84.25
+    ],
+    [
+     84.8,
+     87.59
+    ]
+   ]
+  },
+  "future": {
+   "duration": 94.39,
+   "cues": [
+    [
+     0.4,
+     4.99
+    ],
+    [
+     5.54,
+     7.26
+    ],
+    [
+     7.81,
+     11.51
+    ],
+    [
+     12.06,
+     16.49
+    ],
+    [
+     17.04,
+     19.58
+    ],
+    [
+     20.13,
+     22.12
+    ],
+    [
+     22.67,
+     25.48
+    ],
+    [
+     26.03,
+     29.25
+    ],
+    [
+     29.8,
+     33.54
+    ],
+    [
+     34.09,
+     35.88
+    ],
+    [
+     36.43,
+     39.5
+    ],
+    [
+     40.05,
+     44.04
+    ],
+    [
+     44.59,
+     47.83
+    ],
+    [
+     48.38,
+     51.2
+    ],
+    [
+     51.75,
+     53.28
+    ],
+    [
+     53.83,
+     57.18
+    ],
+    [
+     57.73,
+     60.08
+    ],
+    [
+     60.63,
+     63.0
+    ],
+    [
+     63.55,
+     66.49
+    ],
+    [
+     67.04,
+     69.09
+    ],
+    [
+     69.64,
+     70.83
+    ],
+    [
+     71.38,
+     73.35
+    ],
+    [
+     73.9,
+     77.03
+    ],
+    [
+     77.58,
+     80.66
+    ],
+    [
+     81.21,
+     82.63
+    ],
+    [
+     83.18,
+     87.47
+    ],
+    [
+     88.02,
+     90.56
+    ],
+    [
+     91.11,
+     93.84
+    ]
+   ]
+  },
+  "phrases": {
+   "duration": 134.21,
+   "cues": [
+    [
+     0.4,
+     1.23
+    ],
+    [
+     3.06,
+     5.05
+    ],
+    [
+     8.03,
+     10.36
+    ],
+    [
+     13.68,
+     14.81
+    ],
+    [
+     16.94,
+     19.38
+    ],
+    [
+     22.81,
+     24.71
+    ],
+    [
+     27.61,
+     28.78
+    ],
+    [
+     30.95,
+     32.83
+    ],
+    [
+     35.71,
+     37.41
+    ],
+    [
+     40.12,
+     41.42
+    ],
+    [
+     43.72,
+     45.83
+    ],
+    [
+     48.95,
+     51.27
+    ],
+    [
+     54.6,
+     55.81
+    ],
+    [
+     58.03,
+     60.31
+    ],
+    [
+     63.59,
+     65.51
+    ],
+    [
+     68.43,
+     69.25
+    ],
+    [
+     71.06,
+     72.7
+    ],
+    [
+     75.34,
+     77.22
+    ],
+    [
+     80.1,
+     81.38
+    ],
+    [
+     83.66,
+     85.43
+    ],
+    [
+     88.2,
+     90.5
+    ],
+    [
+     93.81,
+     94.68
+    ],
+    [
+     96.55,
+     98.54
+    ],
+    [
+     101.52,
+     102.95
+    ],
+    [
+     105.38,
+     107.07
+    ],
+    [
+     109.75,
+     112.08
+    ],
+    [
+     115.4,
+     117.69
+    ],
+    [
+     120.97,
+     122.21
+    ],
+    [
+     124.44,
+     126.28
+    ],
+    [
+     129.11,
+     131.16
+    ]
+   ]
+  },
+  "qa": {
+   "duration": 305.53,
+   "cues": [
+    [
+     0.4,
+     1.85
+    ],
+    [
+     5.95,
+     7.93
+    ],
+    [
+     8.83,
+     10.11
+    ],
+    [
+     14.21,
+     16.18
+    ],
+    [
+     17.08,
+     18.25
+    ],
+    [
+     22.35,
+     24.16
+    ],
+    [
+     25.06,
+     26.56
+    ],
+    [
+     30.66,
+     33.52
+    ],
+    [
+     34.42,
+     35.99
+    ],
+    [
+     40.09,
+     41.52
+    ],
+    [
+     42.42,
+     44.39
+    ],
+    [
+     48.49,
+     51.05
+    ],
+    [
+     51.95,
+     53.57
+    ],
+    [
+     57.67,
+     59.78
+    ],
+    [
+     60.68,
+     62.07
+    ],
+    [
+     66.17,
+     69.2
+    ],
+    [
+     70.1,
+     71.74
+    ],
+    [
+     75.84,
+     78.48
+    ],
+    [
+     79.38,
+     80.6
+    ],
+    [
+     84.7,
+     86.19
+    ],
+    [
+     87.09,
+     89.27
+    ],
+    [
+     93.37,
+     96.23
+    ],
+    [
+     97.13,
+     98.54
+    ],
+    [
+     102.64,
+     104.6
+    ],
+    [
+     105.5,
+     107.1
+    ],
+    [
+     111.2,
+     112.84
+    ],
+    [
+     113.74,
+     115.64
+    ],
+    [
+     119.74,
+     121.6
+    ],
+    [
+     122.5,
+     124.39
+    ],
+    [
+     128.49,
+     130.69
+    ],
+    [
+     131.59,
+     132.83
+    ],
+    [
+     136.93,
+     139.57
+    ],
+    [
+     140.47,
+     141.82
+    ],
+    [
+     145.92,
+     147.63
+    ],
+    [
+     148.53,
+     150.15
+    ],
+    [
+     154.25,
+     156.64
+    ],
+    [
+     157.54,
+     159.54
+    ],
+    [
+     163.64,
+     165.99
+    ],
+    [
+     166.89,
+     168.27
+    ],
+    [
+     172.37,
+     174.36
+    ],
+    [
+     175.26,
+     176.52
+    ],
+    [
+     180.62,
+     183.28
+    ],
+    [
+     184.18,
+     186.74
+    ],
+    [
+     190.84,
+     193.15
+    ],
+    [
+     194.05,
+     195.14
+    ],
+    [
+     199.24,
+     201.26
+    ],
+    [
+     202.16,
+     203.17
+    ],
+    [
+     207.27,
+     209.33
+    ],
+    [
+     210.23,
+     211.88
+    ],
+    [
+     215.98,
+     217.77
+    ],
+    [
+     218.67,
+     219.74
+    ],
+    [
+     223.84,
+     226.12
+    ],
+    [
+     227.02,
+     227.94
+    ],
+    [
+     232.04,
+     234.13
+    ],
+    [
+     235.03,
+     236.35
+    ],
+    [
+     240.45,
+     242.56
+    ],
+    [
+     243.46,
+     245.08
+    ],
+    [
+     249.18,
+     251.53
+    ],
+    [
+     252.43,
+     254.31
+    ],
+    [
+     258.41,
+     260.39
+    ],
+    [
+     261.29,
+     262.42
+    ],
+    [
+     266.52,
+     268.76
+    ],
+    [
+     269.66,
+     271.62
+    ],
+    [
+     275.72,
+     277.64
+    ],
+    [
+     278.54,
+     279.8
+    ],
+    [
+     283.9,
+     286.25
+    ],
+    [
+     287.15,
+     288.34
+    ],
+    [
+     292.44,
+     294.02
+    ],
+    [
+     294.92,
+     297.65
+    ],
+    [
+     301.75,
+     304.63
+    ]
+   ]
+  }
+ }
+}
