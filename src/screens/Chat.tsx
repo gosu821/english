@@ -1,4 +1,4 @@
-import { AnimatePresence, motion } from 'motion/react'
+import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { ArrowUp, BookOpen, Coffee, Lightbulb, MessageCircle, RotateCcw, Volume2, VolumeX } from 'lucide-react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { MicButton } from '../components/Recorder'
@@ -259,11 +259,13 @@ function Conversation() {
 
 /** Khuôn mặt AI: đổi dáng khi nghe, nghĩ, nói. */
 function Face({ state }: { state: 'idle' | 'listen' | 'think' | 'speak' }) {
+  const still = useReducedMotion()
+  // Lúc nói dùng miệng há riêng: co giãn nét vẽ sẽ làm méo miệng.
   const mouth = {
     idle: 'M22 42c5 4 15 4 20 0',
     listen: 'M27 43c3 2 7 2 10 0',
     think: 'M26 43h12',
-    speak: 'M24 40c4 9 12 9 16 0',
+    speak: '',
   }[state]
   return (
     <motion.svg viewBox="0 0 64 64" className="size-16" aria-hidden animate={{ rotate: state === 'listen' ? 8 : state === 'think' ? -6 : 0 }} transition={{ type: 'spring', stiffness: 220, damping: 14 }}>
@@ -274,15 +276,13 @@ function Face({ state }: { state: 'idle' | 'listen' | 'think' | 'speak' }) {
           <circle cx={state === 'think' ? 45 : 41} cy={state === 'think' ? 23 : 28} r={state === 'listen' ? 5.5 : 4.5} />
         </motion.g>
       </AnimatePresence>
-      <motion.path
-        d={mouth}
-        className="fill-none stroke-on-listen"
-        strokeWidth="4"
-        strokeLinecap="round"
-        style={{ transformOrigin: '32px 42px' }}
-        animate={state === 'speak' ? { scaleY: [1, 0.3, 1.1, 0.5, 1] } : { scaleY: 1 }}
-        transition={state === 'speak' ? { duration: 0.8, repeat: Infinity } : { duration: 0.15 }}
-      />
+      {state === 'speak' ? (
+        <ellipse cx="32" cy="43" rx="7" ry="4" className="fill-on-listen">
+          {!still && <animate attributeName="ry" values="3;7;4;6;3" dur="0.8s" repeatCount="indefinite" />}
+        </ellipse>
+      ) : (
+        <path d={mouth} className="fill-none stroke-on-listen" strokeWidth="4" strokeLinecap="round" />
+      )}
     </motion.svg>
   )
 }
