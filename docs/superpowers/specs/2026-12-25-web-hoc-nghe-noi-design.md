@@ -101,7 +101,9 @@ Giới hạn: chuyển động không che chữ, không làm chậm thao tác, k
 
 ## Nói với AI
 
-**Cài đặt API:**
+**Không có API (theo app tiếng Trung của chủ dự án):** vẫn nói được. Mặc định gọi dịch vụ công khai Pollinations (không key, khoảng 45 giây 1 câu, chỉ gửi vài lượt gần nhất, tắt được trong Cài đặt). Bận, mất mạng, quá 20 giây hoặc đã tắt thì dùng câu mẫu trong máy; câu mẫu không sửa lỗi và web nói rõ điều đó.
+
+**Cài đặt API (không bắt buộc):**
 
 | Ô | Bắt buộc | Ghi chú |
 |---|---|---|

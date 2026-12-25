@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'motion/react'
-import { ArrowUp, Bot, BookOpen, Coffee, Lightbulb, MessageCircle, RotateCcw, Volume2, VolumeX } from 'lucide-react'
+import { ArrowUp, BookOpen, Coffee, Lightbulb, MessageCircle, RotateCcw, Volume2, VolumeX } from 'lucide-react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { MicButton } from '../components/Recorder'
 import { Button, IconButton, Notice, PageTitle } from '../components/ui'
@@ -8,6 +8,7 @@ import { getLesson } from '../data'
 import { AiError, aiStore, ERROR_TEXT, isReady, transcribe } from '../lib/ai'
 import { chatStore, endChat, leaveChat, retry, send, startChat, userTurns } from '../lib/chat'
 import { finishPart } from '../lib/learn'
+import { freeStore } from '../lib/partner'
 import { currentPlan, localDate, progressStore } from '../lib/progress'
 import { SCENES } from '../lib/prompts'
 import { go } from '../lib/route'
@@ -19,23 +20,22 @@ import { rateStore } from '../lib/usePlayer'
 const voiceStore = createStore('ai-voice', true, (x) => x !== false)
 
 export function ChatScreen() {
-  const ready = isReady(useStore(aiStore))
   const { mode } = useStore(chatStore)
-  if (!ready) return <NeedApi />
   return mode ? <Conversation /> : <Picker />
 }
 
-function NeedApi() {
+/** Cho người học biết đang nói với ai, và lời nói đi đâu. */
+function PartnerNote() {
+  const ready = isReady(useStore(aiStore))
+  const free = useStore(freeStore)
+  if (ready) return null
   return (
-    <>
-      <PageTitle>Nói với AI</PageTitle>
-      <section className="card p-6 text-center">
-        <motion.div className="mx-auto mb-4 grid size-24 place-items-center rounded-[2rem] bg-speak-soft text-speak-ink" animate={{ y: [0, -7, 0] }} transition={{ duration: 2.6, repeat: Infinity, ease: 'easeInOut' }}><Bot size={48} /></motion.div>
-        <h2 className="text-2xl font-bold">Cần nhập API trước</h2>
-        <p className="mx-auto mt-2 max-w-sm text-muted">Nhập Base URL, key và model của bạn. Sau đó bạn có thể kể truyện, đóng vai, hoặc nói chuyện tự do với AI.</p>
-        <Button tone="listen" className="mt-5" onClick={() => go('cai-dat')}>Nhập API</Button>
-      </section>
-    </>
+    <p className="mb-4 rounded-2xl bg-speak-soft px-4 py-3 text-[15px] text-speak-ink">
+      {free
+        ? 'Không cần API: dùng AI miễn phí (Pollinations), câu bạn nói được gửi tới họ. Khi nó bận thì dùng câu mẫu.'
+        : 'Đang dùng câu mẫu trong máy: không gửi gì đi, chưa sửa được lỗi.'}{' '}
+      <a href="#/cai-dat" className="font-semibold underline">Cài đặt</a>
+    </p>
   )
 }
 
@@ -45,6 +45,7 @@ function Picker() {
   return (
     <>
       <PageTitle>Nói với AI</PageTitle>
+      <PartnerNote />
       <div className="space-y-3">
         <button type="button" className={item} onClick={() => startChat({ kind: 'retell', lesson: lesson.id })}>
           <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-speak-soft text-speak-ink"><BookOpen /></span>
@@ -78,7 +79,7 @@ function Conversation() {
   const ear = useRef<{ stop(): void; abort(): void } | null>(null)
   const alive = useRef(true)
   const end = useRef<HTMLDivElement>(null)
-  const useApiEar = Boolean(settings.sttModel)
+  const useApiEar = isReady(settings) && Boolean(settings.sttModel)
   const canTalk = useApiEar || canRecognize()
 
   const say = useCallback((text: string) => {
@@ -200,6 +201,10 @@ function Conversation() {
         )}
         {heard && <li className="flex justify-end"><p lang="en" className="max-w-[85%] rounded-3xl rounded-br-md border-2 border-dashed border-speak px-4 py-2.5 text-[17px] text-speak-ink">{heard}</p></li>}
       </ol>
+
+      {chat.canned && !chat.tips && (
+        <p className="mt-3 text-center text-sm text-muted">AI miễn phí đang bận hoặc đã tắt, câu này là câu mẫu.</p>
+      )}
 
       {chat.error && (
         <div className="mt-4 space-y-3">

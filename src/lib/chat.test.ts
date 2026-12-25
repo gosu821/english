@@ -1,7 +1,8 @@
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
-import { AiError, aiStore } from './ai'
+import { AiError, aiStore, emptySettings } from './ai'
 import * as ai from './ai'
 import { chatStore, endChat, retry, send, startChat } from './chat'
+import { FREE_AI, freeStore } from './partner'
 
 const call = vi.spyOn(ai, 'chat')
 beforeEach(() => {
@@ -48,4 +49,39 @@ it('mở cuộc mới giữa chừng thì câu trả lời cũ không lẫn vào
   await p
   expect(chatStore.get().messages).toHaveLength(1)
   expect(chatStore.get().phase).toBe('idle')
+})
+
+it('chưa có API: thử AI miễn phí, chỉ gửi vài lượt gần nhất', async () => {
+  aiStore.set(emptySettings)
+  call.mockResolvedValue('Nice! And then?')
+  for (let i = 0; i < 6; i++) await send(`turn ${i}`)
+  const [cfg, sent] = call.mock.calls.at(-1)!
+  expect(cfg).toEqual(FREE_AI)
+  expect(sent).toHaveLength(9)
+  expect(chatStore.get()).toMatchObject({ canned: false, error: null })
+})
+
+it('AI miễn phí bận hoặc treo thì dùng câu mẫu, không báo lỗi', async () => {
+  aiStore.set(emptySettings)
+  call.mockRejectedValueOnce(new AiError('quota'))
+  await send('He woke up late')
+  expect(chatStore.get()).toMatchObject({ canned: true, error: null, phase: 'idle' })
+  expect(chatStore.get().messages.at(-1)!.content).toContain('?')
+  vi.useFakeTimers()
+  call.mockImplementationOnce((_c, _m, _t, signal) => new Promise((_r, reject) => signal!.addEventListener('abort', () => reject(new DOMException('', 'AbortError')))))
+  const p = send('Then he ran')
+  await vi.advanceTimersByTimeAsync(21000)
+  await p
+  vi.useRealTimers()
+  expect(chatStore.get()).toMatchObject({ canned: true, phase: 'idle' })
+})
+
+it('tắt AI miễn phí thì không gửi gì ra ngoài', async () => {
+  aiStore.set(emptySettings)
+  freeStore.set(false)
+  await send('Hello there my friend')
+  await endChat()
+  expect(call).not.toHaveBeenCalled()
+  expect(chatStore.get().tips).toHaveLength(3)
+  freeStore.set(true)
 })

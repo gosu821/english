@@ -5,6 +5,7 @@ import { ModelField } from '../components/ModelField'
 import { InstallCard } from '../components/InstallCard'
 import { Button, IconButton, Notice, PageTitle } from '../components/ui'
 import { AiError, aiStore, chat, checkBaseUrl, emptySettings, ERROR_TEXT, isReady, listModels, normalizeBaseUrl, type AiSettings } from '../lib/ai'
+import { freeStore } from '../lib/partner'
 import { go } from '../lib/route'
 import { useStore } from '../lib/store'
 
@@ -16,6 +17,7 @@ const URL_ERROR = {
 
 export function SettingsScreen() {
   const saved = useStore(aiStore)
+  const free = useStore(freeStore)
   const [form, setForm] = useState<AiSettings>(saved)
   const [show, setShow] = useState(false)
   const [tried, setTried] = useState(false)
@@ -97,10 +99,17 @@ export function SettingsScreen() {
   return (
     <>
       <PageTitle>Cài đặt</PageTitle>
+      <label className="card mb-5 flex cursor-pointer items-start gap-3 p-5">
+        <input type="checkbox" checked={free} onChange={(e) => freeStore.set(e.target.checked)} className="mt-1 size-6 shrink-0 accent-listen" />
+        <span>
+          <span className="block font-semibold">Dùng AI miễn phí khi chưa nhập API</span>
+          <span className="block text-[15px] text-muted">Dịch vụ công khai Pollinations, khoảng 45 giây 1 câu. Câu bạn nói được gửi tới họ, đừng nói chuyện riêng tư. Tắt đi thì chỉ dùng câu mẫu trong máy.</span>
+        </span>
+      </label>
       <form onSubmit={save} noValidate className="card space-y-5 p-5">
         <div>
           <h2 className="text-xl font-bold">API cho phần nói với AI</h2>
-          <p className="mt-1 text-[15px] text-muted">Dùng được với API theo kiểu OpenAI. Phần bài học không cần API.</p>
+          <p className="mt-1 text-[15px] text-muted">Không bắt buộc. Có API riêng (kiểu OpenAI) thì nói nhanh và được sửa lỗi kỹ hơn.</p>
         </div>
         <Field label="Base URL" type="url" inputMode="url" placeholder="https://api.example.com/v1" value={form.baseUrl} onChange={set('baseUrl')} onBlur={autoLoad} error={urlError} hint="Thường kết thúc bằng /v1" />
         <Field

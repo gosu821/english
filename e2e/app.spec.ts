@@ -134,7 +134,7 @@ test('nhập API: báo địa chỉ sai, lưu, thử kết nối, trò chuyện,
     return r.fulfill(sse(last.includes('conversation is over') ? 'Ý một\nÝ hai\nÝ ba' : last === 'He was late' ? 'Oh, he was late! What did he wear?' : 'Hello!'))
   })
   await page.goto('/#/ai')
-  await page.getByRole('button', { name: 'Nhập API' }).click()
+  await page.getByRole('link', { name: 'Cài đặt' }).last().click()
   await page.getByLabel('Base URL').fill('abc')
   await expect(page.getByText(/Địa chỉ chưa đúng/)).toBeVisible()
   await page.getByLabel('Base URL').fill('https://ai.test/v1/chat/completions/')
@@ -235,4 +235,35 @@ test('API không có danh sách model thì gõ tay', async ({ page }) => {
   await expect(page.getByText(/Không lấy được danh sách/)).toBeVisible()
   await page.getByLabel('Model', { exact: true }).fill('tay')
   await expect(page.getByLabel('Model', { exact: true })).toHaveValue('tay')
+})
+
+test('không có API: AI miễn phí bận thì nói bằng câu mẫu; tắt đi thì không gửi ra ngoài', async ({ page }) => {
+  let calls = 0
+  await page.route('https://text.pollinations.ai/**', (r) => {
+    if (r.request().method() === 'OPTIONS') return r.fulfill({ status: 204, headers: cors })
+    calls++
+    return r.fulfill(calls === 1 ? sse('Cool! What did you eat?') : { status: 402, headers: cors, json: { error: { message: 'Free limit reached' } } })
+  })
+  await page.goto('/#/bai/01/ke-lai')
+  await page.getByRole('button', { name: 'Đến lượt bạn kể' }).click()
+  await page.getByRole('button', { name: 'Kể với AI' }).click()
+  const say = async (t: string) => {
+    await page.getByLabel('Gõ câu tiếng Anh').fill(t)
+    await page.getByRole('button', { name: 'Gửi' }).click()
+  }
+  await say('Nam was very nervous')
+  await expect(page.getByText('Cool! What did you eat?')).toBeVisible()
+  await say('He woke up late')
+  await expect(page.getByText(/câu này là câu mẫu/)).toBeVisible()
+  await page.getByRole('button', { name: 'Kết thúc' }).click()
+  await expect(page.getByText(/chưa sửa được lỗi/)).toBeVisible()
+  await page.goto('/#/cai-dat')
+  await page.getByRole('checkbox', { name: /Dùng AI miễn phí/ }).uncheck()
+  const before = calls
+  await page.goto('/#/ai')
+  await page.getByRole('button', { name: 'Nói chuyện khác' }).click()
+  await page.getByRole('button', { name: 'Gọi món ở quán' }).click()
+  await say('I want a coffee please')
+  await expect(page.getByText(/What size would you like|anything to eat/)).toBeVisible()
+  expect(calls).toBe(before)
 })

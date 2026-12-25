@@ -5,12 +5,10 @@ import { PlayerBar } from '../../components/PlayerBar'
 import { RecorderPanel } from '../../components/Recorder'
 import { Button, Chip } from '../../components/ui'
 import type { Lesson } from '../../data'
-import { aiStore, isReady } from '../../lib/ai'
 import { startChat } from '../../lib/chat'
 import { finishPart } from '../../lib/learn'
 import { audioUrl } from '../../lib/offline'
 import { go } from '../../lib/route'
-import { useStore } from '../../lib/store'
 import { useRecorder } from '../../lib/useRecorder'
 import { COVERED, forgetHeard, heardRatio, usePlayer } from '../../lib/usePlayer'
 
@@ -60,7 +58,6 @@ function Version({ lesson, track }: { lesson: Lesson; track: 'now' | 'future' })
 }
 
 function Retell({ lesson }: { lesson: Lesson }) {
-  const ready = isReady(useStore(aiStore))
   const [short, setShort] = useState(false)
   const r = useRecorder((clip) => {
     setShort(clip.seconds < MIN_SECONDS)
@@ -82,16 +79,15 @@ function Retell({ lesson }: { lesson: Lesson }) {
         </div>
       </section>
       <section className="card flex flex-wrap items-center justify-between gap-4 p-5">
-        <p className="min-w-48 flex-1">{ready ? 'Kể cho AI nghe. AI sẽ hỏi để giúp bạn kể tiếp.' : 'Muốn có người nghe và hỏi lại? Nhập API trong Cài đặt để kể với AI.'}</p>
+        <p className="min-w-48 flex-1">Kể cho AI nghe. AI sẽ hỏi để giúp bạn kể tiếp.</p>
         <Button
-          tone={ready ? 'speak' : 'plain'}
+          tone="speak"
           onClick={() => {
-            if (!ready) return go('cai-dat')
             startChat({ kind: 'retell', lesson: lesson.id })
             go('ai')
           }}
         >
-          <MessageCircle size={20} /> {ready ? 'Kể với AI' : 'Mở Cài đặt'}
+          <MessageCircle size={20} /> Kể với AI
         </Button>
       </section>
     </div>
