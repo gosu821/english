@@ -81,8 +81,23 @@ Mỗi bài học trong **7 ngày**. Ngày 1: phần 1, 2. Ngày 2–3: phần 1,
 
 - Giao diện tiếng Việt, nội dung học tiếng Anh. Thiết kế cho điện thoại trước, máy tính vẫn dùng tốt.
 - Nút phát: lặp câu, câu trước/sau, tốc độ 0.75x–1.25x.
-- Chữ to, nút tối thiểu 44px, sáng/tối theo máy. Một màu nhấn. Màu và font do người làm chọn.
+- Chữ to, nút tối thiểu 44px, sáng/tối theo máy. Một màu nhấn.
 - Tên tạm: **"Nghe Nói Mỗi Ngày"** [tự quyết].
+
+## Hình thức và chuyển động
+
+Chủ dự án yêu cầu: web phải **đẹp**, dùng skill `ui-ux-pro-max` để làm giao diện, motion và animation. Người làm phải dùng skill này để chọn màu, font, kiểu dáng và chuyển động trước khi viết giao diện.
+
+Chuyển động đề xuất [tự quyết]:
+
+- Lời thoại sáng lên theo câu đang đọc và tự cuộn theo.
+- Khoảng lặng "Đáp to lên!": vòng tròn đếm ngược 4 giây.
+- Thu âm: sóng âm chạy theo giọng thật của người học.
+- AI: biểu tượng đổi dáng khi nghe, nghĩ, nói.
+- Xong một phần: dấu tích vẽ ra, chuỗi ngày nhảy số. Xong cả bài: ăn mừng ngắn.
+- Chuyển màn hình và bấm nút: nhẹ, 150–300 ms.
+
+Giới hạn: chuyển động không che chữ, không làm chậm thao tác, không giật trên điện thoại tầm trung. Máy bật "giảm chuyển động" thì tắt phần không cần thiết.
 
 ## Nói với AI
 
@@ -133,4 +148,4 @@ Mỗi bài học trong **7 ngày**. Ngày 1: phần 1, 2. Ngày 2–3: phần 1,
 
 ## Để người làm tự chọn
 
-Màu, font, biểu tượng, cốt truyện cụ thể, cách chia file mã, lời nhắc cho AI.
+Màu, font, biểu tượng (theo skill `ui-ux-pro-max`), cốt truyện cụ thể, cách chia file mã, lời nhắc cho AI.
