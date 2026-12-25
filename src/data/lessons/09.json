@@ -1,0 +1,1179 @@
+{
+ "id": "09",
+ "title": "The Phone Call at Midnight",
+ "titleVi": "Cuộc gọi lúc nửa đêm",
+ "summaryVi": "Một số lạ gọi nhầm cho Thu, và họ nói chuyện suốt ba năm.",
+ "story": [
+  {
+   "en": "Thu lived alone and worked at a small bakery.",
+   "vi": "Thu sống một mình và làm việc ở một tiệm bánh nhỏ."
+  },
+  {
+   "en": "She went to bed early because she got up at four every morning.",
+   "vi": "Cô đi ngủ sớm vì sáng nào cô cũng dậy lúc bốn giờ."
+  },
+  {
+   "en": "One night, the phone woke her up at midnight.",
+   "vi": "Một đêm, điện thoại đánh thức cô lúc nửa đêm."
+  },
+  {
+   "en": "\"Hi, Bob! How do I make bread?\" said a man's voice.",
+   "vi": "\"Chào Bob! Làm bánh mì thế nào nhỉ?\" giọng một người đàn ông nói."
+  },
+  {
+   "en": "\"You have the wrong number,\" said Thu.",
+   "vi": "\"Anh gọi nhầm số rồi,\" Thu nói."
+  },
+  {
+   "en": "\"Oh, I'm so sorry!\" said the man.",
+   "vi": "\"Ôi, tôi xin lỗi!\" người đàn ông nói."
+  },
+  {
+   "en": "Thu was about to hang up, but she stopped.",
+   "vi": "Thu sắp cúp máy, nhưng cô dừng lại."
+  },
+  {
+   "en": "\"Wait,\" she said. \"I know how to make bread.\"",
+   "vi": "\"Khoan đã,\" cô nói. \"Tôi biết làm bánh mì.\""
+  },
+  {
+   "en": "She told him everything step by step.",
+   "vi": "Cô chỉ cho anh mọi thứ, từng bước một."
+  },
+  {
+   "en": "The man's name was Jack, and he was a night guard at a museum.",
+   "vi": "Người đàn ông tên là Jack, và anh là bảo vệ ca đêm ở một bảo tàng."
+  },
+  {
+   "en": "The next night, the phone rang again.",
+   "vi": "Đêm hôm sau, điện thoại lại reo."
+  },
+  {
+   "en": "\"My bread is as hard as a rock,\" said Jack.",
+   "vi": "\"Bánh mì của tôi cứng như đá,\" Jack nói."
+  },
+  {
+   "en": "Thu laughed out loud.",
+   "vi": "Thu cười phá lên."
+  },
+  {
+   "en": "After that, they talked on the phone every week.",
+   "vi": "Từ đó, tuần nào họ cũng nói chuyện điện thoại."
+  },
+  {
+   "en": "They talked about food, dreams, and bad weather.",
+   "vi": "Họ nói về đồ ăn, ước mơ, và thời tiết xấu."
+  },
+  {
+   "en": "Three years went by, but they never met in person.",
+   "vi": "Ba năm trôi qua, nhưng họ chưa bao giờ gặp trực tiếp."
+  },
+  {
+   "en": "Then one winter, the bakery was in trouble.",
+   "vi": "Rồi một mùa đông, tiệm bánh gặp khó khăn."
+  },
+  {
+   "en": "Nobody came to buy bread, and the owner wanted to close it.",
+   "vi": "Không ai đến mua bánh, và chủ tiệm muốn đóng cửa."
+  },
+  {
+   "en": "Thu told Jack the bad news and cried.",
+   "vi": "Thu kể cho Jack tin buồn và khóc."
+  },
+  {
+   "en": "The next morning, she opened the bakery for the last time.",
+   "vi": "Sáng hôm sau, cô mở cửa tiệm bánh lần cuối."
+  },
+  {
+   "en": "She couldn't believe her eyes.",
+   "vi": "Cô không tin vào mắt mình."
+  },
+  {
+   "en": "There was a long line of people all the way down the street!",
+   "vi": "Một hàng người dài kéo hết cả con phố!"
+  },
+  {
+   "en": "At the front of the line stood a tall man with a loaf of bread.",
+   "vi": "Đứng đầu hàng là một người đàn ông cao, cầm một ổ bánh mì."
+  },
+  {
+   "en": "\"This one is not as hard as a rock,\" he said.",
+   "vi": "\"Ổ này không cứng như đá đâu,\" anh nói."
+  },
+  {
+   "en": "Thu knew his voice right away.",
+   "vi": "Thu nhận ra giọng anh ngay."
+  },
+  {
+   "en": "Jack had told every visitor at the museum about her bread.",
+   "vi": "Jack đã kể với mọi khách tham quan bảo tàng về bánh mì của cô."
+  },
+  {
+   "en": "The bakery stayed open, and now they own it together.",
+   "vi": "Tiệm bánh tiếp tục mở, và giờ họ cùng nhau làm chủ."
+  },
+  {
+   "en": "And they still don't know who Bob is.",
+   "vi": "Và họ vẫn không biết Bob là ai."
+  }
+ ],
+ "now": [
+  "Thu lives alone and works at a small bakery.",
+  "She goes to bed early because she gets up at four every morning.",
+  "One night, the phone wakes her up at midnight.",
+  "\"Hi, Bob! How do I make bread?\" says a man's voice.",
+  "\"You have the wrong number,\" says Thu.",
+  "\"Oh, I'm so sorry!\" says the man.",
+  "Thu is about to hang up, but she stops.",
+  "\"Wait,\" she says. \"I know how to make bread.\"",
+  "She tells him everything step by step.",
+  "The man's name is Jack, and he is a night guard at a museum.",
+  "The next night, the phone rings again.",
+  "\"My bread is as hard as a rock,\" says Jack.",
+  "Thu laughs out loud.",
+  "After that, they talk on the phone every week.",
+  "They talk about food, dreams, and bad weather.",
+  "Three years go by, but they never meet in person.",
+  "Then one winter, the bakery is in trouble.",
+  "Nobody comes to buy bread, and the owner wants to close it.",
+  "Thu tells Jack the bad news and cries.",
+  "The next morning, she opens the bakery for the last time.",
+  "She can't believe her eyes.",
+  "There is a long line of people all the way down the street!",
+  "At the front of the line stands a tall man with a loaf of bread.",
+  "\"This one is not as hard as a rock,\" he says.",
+  "Thu knows his voice right away.",
+  "Jack has told every visitor at the museum about her bread.",
+  "The bakery stays open, and now they own it together.",
+  "And they still don't know who Bob is."
+ ],
+ "future": [
+  "Someday, Thu will live alone and work at a small bakery.",
+  "She will go to bed early because she will get up at four every morning.",
+  "One night, the phone will wake her up at midnight.",
+  "\"Hi, Bob! How do I make bread?\" a man's voice will say.",
+  "\"You have the wrong number,\" Thu will say.",
+  "\"Oh, I'm so sorry!\" the man will say.",
+  "Thu will be about to hang up, but she will stop.",
+  "\"Wait,\" she will say. \"I know how to make bread.\"",
+  "She will tell him everything step by step.",
+  "The man's name will be Jack, and he will be a night guard at a museum.",
+  "The next night, the phone will ring again.",
+  "\"My bread is as hard as a rock,\" Jack will say.",
+  "Thu will laugh out loud.",
+  "After that, they will talk on the phone every week.",
+  "They will talk about food, dreams, and bad weather.",
+  "Three years will go by, but they will never meet in person.",
+  "Then one winter, the bakery will be in trouble.",
+  "Nobody will come to buy bread, and the owner will want to close it.",
+  "Thu will tell Jack the bad news and cry.",
+  "The next morning, she will open the bakery for the last time.",
+  "She won't believe her eyes.",
+  "There will be a long line of people all the way down the street!",
+  "At the front of the line will stand a tall man with a loaf of bread.",
+  "\"This one is not as hard as a rock,\" he will say.",
+  "Thu will know his voice right away.",
+  "Jack will have told every visitor at the museum about her bread.",
+  "The bakery will stay open, and they will own it together.",
+  "And they still won't know who Bob is."
+ ],
+ "phrases": [
+  {
+   "en": "wake someone up",
+   "vi": "đánh thức ai",
+   "examples": [
+    "The rain woke me up.",
+    "Please wake me up at six."
+   ]
+  },
+  {
+   "en": "the wrong number",
+   "vi": "nhầm số",
+   "examples": [
+    "Sorry, you have the wrong number.",
+    "I think I called the wrong number."
+   ]
+  },
+  {
+   "en": "be about to",
+   "vi": "sắp sửa",
+   "examples": [
+    "I was about to call you.",
+    "The movie is about to start."
+   ]
+  },
+  {
+   "en": "hang up",
+   "vi": "cúp máy",
+   "examples": [
+    "Don't hang up, please!",
+    "She said goodbye and hung up."
+   ]
+  },
+  {
+   "en": "step by step",
+   "vi": "từng bước một",
+   "examples": [
+    "Show me step by step.",
+    "He explained it step by step."
+   ]
+  },
+  {
+   "en": "as hard as a rock",
+   "vi": "cứng như đá",
+   "examples": [
+    "This bed is as hard as a rock.",
+    "The old cake was as hard as a rock."
+   ]
+  },
+  {
+   "en": "go by",
+   "vi": "trôi qua",
+   "examples": [
+    "Time goes by so fast.",
+    "Two weeks went by without a call."
+   ]
+  },
+  {
+   "en": "in person",
+   "vi": "trực tiếp, mặt đối mặt",
+   "examples": [
+    "Let's meet in person.",
+    "I never met my boss in person."
+   ]
+  },
+  {
+   "en": "in trouble",
+   "vi": "gặp rắc rối",
+   "examples": [
+    "Help! I'm in trouble.",
+    "The company was in trouble last year."
+   ]
+  },
+  {
+   "en": "for the last time",
+   "vi": "lần cuối cùng",
+   "examples": [
+    "I saw him for the last time in May.",
+    "For the last time, turn off the TV!"
+   ]
+  }
+ ],
+ "qa": [
+  {
+   "q": "Did Thu live alone?",
+   "a": "Yes. She lived alone."
+  },
+  {
+   "q": "Did she work at a bank or a bakery?",
+   "a": "A bakery. She worked at a small bakery."
+  },
+  {
+   "q": "What time did she get up?",
+   "a": "At four. She got up at four every morning."
+  },
+  {
+   "q": "Did she go to bed early or late?",
+   "a": "Early. She went to bed early."
+  },
+  {
+   "q": "What woke her up?",
+   "a": "The phone. The phone woke her up."
+  },
+  {
+   "q": "When did the phone ring?",
+   "a": "At midnight. It rang at midnight."
+  },
+  {
+   "q": "Was the man looking for Thu or for Bob?",
+   "a": "For Bob. He was looking for Bob."
+  },
+  {
+   "q": "What did he want to make?",
+   "a": "Bread. He wanted to make bread."
+  },
+  {
+   "q": "Did he have the right number?",
+   "a": "No. He had the wrong number."
+  },
+  {
+   "q": "Did Thu hang up?",
+   "a": "No. She was about to hang up, but she stopped."
+  },
+  {
+   "q": "What did Thu know?",
+   "a": "How to make bread. She knew how to make bread."
+  },
+  {
+   "q": "How did she tell him?",
+   "a": "Step by step. She told him step by step."
+  },
+  {
+   "q": "What was the man's name?",
+   "a": "Jack. His name was Jack."
+  },
+  {
+   "q": "Was Jack a cook or a night guard?",
+   "a": "A night guard. He was a night guard."
+  },
+  {
+   "q": "Where did he work?",
+   "a": "At a museum. He worked at a museum."
+  },
+  {
+   "q": "Was his bread soft or hard?",
+   "a": "Hard. It was as hard as a rock."
+  },
+  {
+   "q": "What did Thu do?",
+   "a": "She laughed. She laughed out loud."
+  },
+  {
+   "q": "How often did they talk?",
+   "a": "Every week. They talked every week."
+  },
+  {
+   "q": "What did they talk about?",
+   "a": "Food, dreams, and bad weather."
+  },
+  {
+   "q": "How many years went by?",
+   "a": "Three. Three years went by."
+  },
+  {
+   "q": "Did they meet in person?",
+   "a": "No. They never met in person."
+  },
+  {
+   "q": "What was in trouble?",
+   "a": "The bakery. The bakery was in trouble."
+  },
+  {
+   "q": "Why was it in trouble?",
+   "a": "Because nobody came to buy bread."
+  },
+  {
+   "q": "What did the owner want to do?",
+   "a": "Close it. The owner wanted to close it."
+  },
+  {
+   "q": "Who did Thu tell?",
+   "a": "Jack. She told Jack the bad news."
+  },
+  {
+   "q": "Did she open the bakery the next morning?",
+   "a": "Yes. She opened it for the last time."
+  },
+  {
+   "q": "What did she see?",
+   "a": "A long line. She saw a long line of people."
+  },
+  {
+   "q": "Who was at the front of the line?",
+   "a": "A tall man. A tall man was at the front."
+  },
+  {
+   "q": "What did he have?",
+   "a": "A loaf of bread. He had a loaf of bread."
+  },
+  {
+   "q": "Who was the tall man?",
+   "a": "Jack. The tall man was Jack."
+  },
+  {
+   "q": "Did Thu know his face or his voice?",
+   "a": "His voice. She knew his voice right away."
+  },
+  {
+   "q": "Who did Jack tell about the bread?",
+   "a": "The visitors. He told every visitor at the museum."
+  },
+  {
+   "q": "Did the bakery close?",
+   "a": "No. It stayed open."
+  },
+  {
+   "q": "Who owns the bakery now?",
+   "a": "Thu and Jack. They own it together."
+  },
+  {
+   "q": "Do they know who Bob is?",
+   "a": "No. They still don't know."
+  },
+  {
+   "q": "How about you? Who do you like to call?",
+   "a": "Say your own answer. Any answer is good!"
+  }
+ ],
+ "audio": {
+  "story": {
+   "duration": 89.29,
+   "cues": [
+    [
+     0.4,
+     3.09
+    ],
+    [
+     3.64,
+     6.99
+    ],
+    [
+     7.54,
+     9.91
+    ],
+    [
+     10.46,
+     13.59
+    ],
+    [
+     14.14,
+     16.19
+    ],
+    [
+     16.74,
+     18.96
+    ],
+    [
+     19.51,
+     21.77
+    ],
+    [
+     22.32,
+     24.92
+    ],
+    [
+     25.47,
+     27.65
+    ],
+    [
+     28.2,
+     31.8
+    ],
+    [
+     32.35,
+     34.42
+    ],
+    [
+     34.97,
+     37.7
+    ],
+    [
+     38.25,
+     39.58
+    ],
+    [
+     40.13,
+     42.71
+    ],
+    [
+     43.26,
+     46.12
+    ],
+    [
+     46.67,
+     49.72
+    ],
+    [
+     50.27,
+     52.83
+    ],
+    [
+     53.38,
+     56.83
+    ],
+    [
+     57.38,
+     59.69
+    ],
+    [
+     60.24,
+     63.5
+    ],
+    [
+     64.05,
+     65.63
+    ],
+    [
+     66.18,
+     69.17
+    ],
+    [
+     69.72,
+     73.09
+    ],
+    [
+     73.64,
+     76.43
+    ],
+    [
+     76.98,
+     78.62
+    ],
+    [
+     79.17,
+     82.46
+    ],
+    [
+     83.01,
+     86.15
+    ],
+    [
+     86.7,
+     88.74
+    ]
+   ]
+  },
+  "now": {
+   "duration": 90.04,
+   "cues": [
+    [
+     0.4,
+     3.19
+    ],
+    [
+     3.74,
+     7.35
+    ],
+    [
+     7.9,
+     10.33
+    ],
+    [
+     10.88,
+     14.02
+    ],
+    [
+     14.57,
+     16.57
+    ],
+    [
+     17.12,
+     19.34
+    ],
+    [
+     19.89,
+     22.11
+    ],
+    [
+     22.66,
+     25.22
+    ],
+    [
+     25.77,
+     28.01
+    ],
+    [
+     28.56,
+     32.12
+    ],
+    [
+     32.67,
+     34.85
+    ],
+    [
+     35.4,
+     38.07
+    ],
+    [
+     38.62,
+     39.9
+    ],
+    [
+     40.45,
+     43.07
+    ],
+    [
+     43.62,
+     46.39
+    ],
+    [
+     46.94,
+     50.04
+    ],
+    [
+     50.59,
+     53.15
+    ],
+    [
+     53.7,
+     57.2
+    ],
+    [
+     57.75,
+     60.07
+    ],
+    [
+     60.62,
+     63.97
+    ],
+    [
+     64.52,
+     66.1
+    ],
+    [
+     66.65,
+     69.66
+    ],
+    [
+     70.21,
+     73.68
+    ],
+    [
+     74.23,
+     77.03
+    ],
+    [
+     77.58,
+     79.29
+    ],
+    [
+     79.84,
+     83.21
+    ],
+    [
+     83.76,
+     86.89
+    ],
+    [
+     87.44,
+     89.49
+    ]
+   ]
+  },
+  "future": {
+   "duration": 94.16,
+   "cues": [
+    [
+     0.4,
+     3.54
+    ],
+    [
+     4.09,
+     7.67
+    ],
+    [
+     8.22,
+     10.72
+    ],
+    [
+     11.27,
+     14.55
+    ],
+    [
+     15.1,
+     17.28
+    ],
+    [
+     17.83,
+     20.28
+    ],
+    [
+     20.83,
+     23.33
+    ],
+    [
+     23.88,
+     26.63
+    ],
+    [
+     27.18,
+     29.46
+    ],
+    [
+     30.01,
+     33.85
+    ],
+    [
+     34.4,
+     36.62
+    ],
+    [
+     37.17,
+     40.09
+    ],
+    [
+     40.64,
+     42.01
+    ],
+    [
+     42.56,
+     45.22
+    ],
+    [
+     45.77,
+     48.7
+    ],
+    [
+     49.25,
+     52.7
+    ],
+    [
+     53.25,
+     55.96
+    ],
+    [
+     56.51,
+     60.37
+    ],
+    [
+     60.92,
+     63.27
+    ],
+    [
+     63.82,
+     67.23
+    ],
+    [
+     67.78,
+     69.34
+    ],
+    [
+     69.89,
+     73.07
+    ],
+    [
+     73.62,
+     77.35
+    ],
+    [
+     77.9,
+     80.89
+    ],
+    [
+     81.44,
+     83.3
+    ],
+    [
+     83.85,
+     87.34
+    ],
+    [
+     87.89,
+     91.07
+    ],
+    [
+     91.62,
+     93.61
+    ]
+   ]
+  },
+  "phrases": {
+   "duration": 127.85,
+   "cues": [
+    [
+     0.4,
+     1.49
+    ],
+    [
+     3.58,
+     5.13
+    ],
+    [
+     7.69,
+     9.33
+    ],
+    [
+     11.98,
+     13.11
+    ],
+    [
+     15.24,
+     17.35
+    ],
+    [
+     20.46,
+     22.21
+    ],
+    [
+     24.96,
+     26.11
+    ],
+    [
+     28.26,
+     30.08
+    ],
+    [
+     32.89,
+     34.68
+    ],
+    [
+     37.47,
+     38.41
+    ],
+    [
+     40.35,
+     41.85
+    ],
+    [
+     44.34,
+     46.05
+    ],
+    [
+     48.75,
+     49.93
+    ],
+    [
+     52.1,
+     53.74
+    ],
+    [
+     56.38,
+     58.13
+    ],
+    [
+     60.88,
+     62.25
+    ],
+    [
+     64.61,
+     66.85
+    ],
+    [
+     70.09,
+     72.42
+    ],
+    [
+     75.74,
+     76.77
+    ],
+    [
+     78.79,
+     80.8
+    ],
+    [
+     83.8,
+     85.7
+    ],
+    [
+     88.6,
+     89.62
+    ],
+    [
+     91.65,
+     93.23
+    ],
+    [
+     95.81,
+     97.73
+    ],
+    [
+     100.65,
+     101.61
+    ],
+    [
+     103.57,
+     105.23
+    ],
+    [
+     107.89,
+     110.01
+    ],
+    [
+     113.12,
+     114.4
+    ],
+    [
+     116.68,
+     118.98
+    ],
+    [
+     122.29,
+     124.57
+    ]
+   ]
+  },
+  "qa": {
+   "duration": 319.02,
+   "cues": [
+    [
+     0.4,
+     1.68
+    ],
+    [
+     5.78,
+     7.27
+    ],
+    [
+     8.17,
+     10.24
+    ],
+    [
+     14.34,
+     17.05
+    ],
+    [
+     17.95,
+     19.36
+    ],
+    [
+     23.46,
+     26.34
+    ],
+    [
+     27.24,
+     29.05
+    ],
+    [
+     33.15,
+     35.29
+    ],
+    [
+     36.19,
+     37.25
+    ],
+    [
+     41.35,
+     43.4
+    ],
+    [
+     44.3,
+     45.6
+    ],
+    [
+     49.7,
+     52.01
+    ],
+    [
+     52.91,
+     55.19
+    ],
+    [
+     59.29,
+     61.61
+    ],
+    [
+     62.51,
+     63.79
+    ],
+    [
+     67.89,
+     69.75
+    ],
+    [
+     70.65,
+     72.14
+    ],
+    [
+     76.24,
+     78.01
+    ],
+    [
+     78.91,
+     80.0
+    ],
+    [
+     84.1,
+     86.81
+    ],
+    [
+     87.71,
+     88.8
+    ],
+    [
+     92.9,
+     95.87
+    ],
+    [
+     96.77,
+     98.07
+    ],
+    [
+     102.17,
+     105.15
+    ],
+    [
+     106.05,
+     107.33
+    ],
+    [
+     111.43,
+     113.29
+    ],
+    [
+     114.19,
+     116.13
+    ],
+    [
+     120.23,
+     122.81
+    ],
+    [
+     123.71,
+     124.76
+    ],
+    [
+     128.86,
+     131.55
+    ],
+    [
+     132.45,
+     134.22
+    ],
+    [
+     138.32,
+     140.58
+    ],
+    [
+     141.48,
+     142.59
+    ],
+    [
+     146.69,
+     148.82
+    ],
+    [
+     149.72,
+     151.26
+    ],
+    [
+     155.36,
+     157.75
+    ],
+    [
+     158.65,
+     160.01
+    ],
+    [
+     164.11,
+     166.18
+    ],
+    [
+     167.08,
+     168.53
+    ],
+    [
+     172.63,
+     174.66
+    ],
+    [
+     175.56,
+     177.05
+    ],
+    [
+     181.15,
+     183.07
+    ],
+    [
+     183.97,
+     185.06
+    ],
+    [
+     189.16,
+     191.63
+    ],
+    [
+     192.53,
+     193.92
+    ],
+    [
+     198.02,
+     200.22
+    ],
+    [
+     201.12,
+     202.74
+    ],
+    [
+     206.84,
+     209.31
+    ],
+    [
+     210.21,
+     211.41
+    ],
+    [
+     215.51,
+     217.77
+    ],
+    [
+     218.67,
+     220.89
+    ],
+    [
+     224.99,
+     227.23
+    ],
+    [
+     228.13,
+     229.19
+    ],
+    [
+     233.29,
+     236.49
+    ],
+    [
+     237.39,
+     238.97
+    ],
+    [
+     243.07,
+     246.04
+    ],
+    [
+     246.94,
+     247.96
+    ],
+    [
+     252.06,
+     254.9
+    ],
+    [
+     255.8,
+     257.08
+    ],
+    [
+     261.18,
+     263.19
+    ],
+    [
+     264.09,
+     266.15
+    ],
+    [
+     270.25,
+     272.92
+    ],
+    [
+     273.82,
+     275.57
+    ],
+    [
+     279.67,
+     283.11
+    ],
+    [
+     284.01,
+     285.26
+    ],
+    [
+     289.36,
+     290.96
+    ],
+    [
+     291.86,
+     293.46
+    ],
+    [
+     297.56,
+     299.97
+    ],
+    [
+     300.87,
+     302.28
+    ],
+    [
+     306.38,
+     308.07
+    ],
+    [
+     308.97,
+     311.14
+    ],
+    [
+     315.24,
+     318.12
+    ]
+   ]
+  }
+ }
+}
